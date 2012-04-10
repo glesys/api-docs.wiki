@@ -1,3 +1,4 @@
+
 #Table of contents
 
 ##server
@@ -19,6 +20,7 @@
 - [allowedarguments](#server_allowedarguments)
 - [resourceusage](#server_resourceusage)
 - [costs](#server_costs)
+
 ##ip
 - [listfree](#ip_listfree)
 - [listown](#ip_listown)
@@ -29,6 +31,7 @@
 - [remove](#ip_remove)
 - [setptr](#ip_setptr)
 - [resetptr](#ip_resetptr)
+
 ##domain
 - [list](#domain_list)
 - [add](#domain_add)
@@ -39,6 +42,7 @@
 - [listrecords](#domain_listrecords)
 - [addrecord](#domain_addrecord)
 - [deleterecord](#domain_deleterecord)
+
 ##archive
 - [details](#archive_details)
 - [delete](#archive_delete)
@@ -47,6 +51,7 @@
 - [changepassword](#archive_changepassword)
 - [resize](#archive_resize)
 - [allowedarguments](#archive_allowedarguments)
+
 ##email
 - [overview](#email_overview)
 - [list](#email_list)
@@ -56,17 +61,21 @@
 - [quota](#email_quota)
 - [createalias](#email_createalias)
 - [editalias](#email_editalias)
+
 ##invoice
 - [settings](#invoice_settings)
 - [billingperiod](#invoice_billingperiod)
 - [list](#invoice_list)
 - [next](#invoice_next)
 - [paymenthistory](#invoice_paymenthistory)
+
 ##changelog
 - [api](#changelog_api)
 - [controlpanel](#changelog_controlpanel)
+
 ##customer
 - [contactinfo](#customer_contactinfo)
+
 ##livechat
 - [newsession](#livechat_newsession)
 - [getmessages](#livechat_getmessages)
@@ -74,6 +83,23 @@
 - [postmessage](#livechat_postmessage)
 - [status](#livechat_status)
 - [sessioninfo](#livechat_sessioninfo)
+
 ##account
 - [changepassword](#account_changepassword)
 - [info](#account_info)
+
+        
+
+
+    
+                
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+            
