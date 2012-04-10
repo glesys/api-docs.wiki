@@ -1,6 +1,4 @@
 
-<pre>
-<a name="top"></a>
 #Table of contents
 
 ##server
@@ -94,7 +92,7 @@
 #Documentation
 
 ##server
-<a name="server_list"></a>
+
 [Back to table of contents.](#top)
 
 ##server/list
@@ -112,7 +110,7 @@ Description: Get a list of all servers on this account.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/list/`
 
 
-<a name="server_details"></a>
+
 [Back to table of contents.](#top)
 
 ##server/details
@@ -131,7 +129,7 @@ Description: Get detailed information about a server such as hostname, hardware 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/details/`
 
 
-<a name="server_status"></a>
+
 [Back to table of contents.](#top)
 
 ##server/status
@@ -152,7 +150,7 @@ Description: Get status information about a server.
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/status/`
 
 
-<a name="server_reboot"></a>
+
 [Back to table of contents.](#top)
 
 ##server/reboot
@@ -170,7 +168,7 @@ Description: Reboots a server. Does the same thing as server/stop with type set 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/reboot/`
 
 
-<a name="server_stop"></a>
+
 [Back to table of contents.](#top)
 
 ##server/stop
@@ -188,7 +186,7 @@ Description: Shutdown, power off or reboot a server. Not all shutdown types are 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/stop/`
 
 
-<a name="server_start"></a>
+
 [Back to table of contents.](#top)
 
 ##server/start
@@ -206,7 +204,7 @@ Description: Power up (boot) a server.
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/start/`
 
 
-<a name="server_create"></a>
+
 [Back to table of contents.](#top)
 
 ##server/create
@@ -227,7 +225,7 @@ Description: Create a new virtual server.
 Example: `curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]&transfer=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/create/`
 
 
-<a name="server_destroy"></a>
+
 [Back to table of contents.](#top)
 
 ##server/destroy
@@ -247,7 +245,7 @@ Description: Destroy a server and remove all files
 Example: `curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/destroy/`
 
 
-<a name="server_edit"></a>
+
 [Back to table of contents.](#top)
 
 ##server/edit
@@ -267,7 +265,7 @@ Description: Edit the configuration of a server.
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/edit/`
 
 
-<a name="server_clone"></a>
+
 [Back to table of contents.](#top)
 
 ##server/clone
@@ -290,7 +288,7 @@ Description: Create an copy (clone) of another server.
 Example: `curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/clone/`
 
 
-<a name="server_limits"></a>
+
 [Back to table of contents.](#top)
 
 ##server/limits
@@ -312,7 +310,7 @@ Description: Only for OpenVZ. Get the beancounter limits for a server.
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/limits/`
 
 
-<a name="server_resetlimit"></a>
+
 [Back to table of contents.](#top)
 
 ##server/resetlimit
@@ -332,7 +330,7 @@ Description: Only for OpenVZ. Resets the failcount
 Example: `curl -X POST -d serverid=[data]&type=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetlimit/`
 
 
-<a name="server_console"></a>
+
 [Back to table of contents.](#top)
 
 ##server/console
@@ -353,7 +351,7 @@ Description: Get all the connection information you
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/console/`
 
 
-<a name="server_resetpassword"></a>
+
 [Back to table of contents.](#top)
 
 ##server/resetpassword
@@ -371,7 +369,7 @@ Description: Reset the root-password of a OpenVZ-server to a password of your ch
 Example: `curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetpassword/`
 
 
-<a name="server_templates"></a>
+
 [Back to table of contents.](#top)
 
 ##server/templates
@@ -391,7 +389,7 @@ Description: Get a list of all operating system
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/templates/`
 
 
-<a name="server_allowedarguments"></a>
+
 [Back to table of contents.](#top)
 
 ##server/allowedarguments
@@ -410,7 +408,7 @@ Description: Lists the allowed arguments for some
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/allowedarguments/`
 
 
-<a name="server_resourceusage"></a>
+
 [Back to table of contents.](#top)
 
 ##server/resourceusage
@@ -428,7 +426,7 @@ Description: Return resource usage over time for server.
 Example: `curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resourceusage/`
 
 
-<a name="server_costs"></a>
+
 [Back to table of contents.](#top)
 
 ##server/costs
@@ -446,7 +444,7 @@ Description: TODO
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
 
 ##ip
-<a name="ip_listfree"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/listfree
@@ -465,7 +463,7 @@ Description: Get a list of all ip adresses that are
 Example: `curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/listfree/`
 
 
-<a name="ip_listown"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/listown
@@ -486,7 +484,7 @@ Description: List all ip adresses that are reserved
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listown/`
 
 
-<a name="ip_details"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/details
@@ -506,7 +504,7 @@ Description: Get detailed information about an
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/details/`
 
 
-<a name="ip_take"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/take
@@ -527,7 +525,7 @@ Description: Take an free ip and add it to this account.
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/take/`
 
 
-<a name="ip_release"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/release
@@ -548,7 +546,7 @@ Description: Return an unused ip-address to the pool
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/release/`
 
 
-<a name="ip_add"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/add
@@ -573,7 +571,7 @@ Description: Add an ip-adress to an server. The ip has to
 Example: `curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/add/`
 
 
-<a name="ip_remove"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/remove
@@ -595,7 +593,7 @@ Description: Remove an ip from a server. This does not
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/remove/`
 
 
-<a name="ip_setptr"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/setptr
@@ -613,7 +611,7 @@ Description: Sets PTR data for an IP. Use ip/listown or ip/details to get curren
 Example: `curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/setptr/`
 
 
-<a name="ip_resetptr"></a>
+
 [Back to table of contents.](#top)
 
 ##ip/resetptr
@@ -631,7 +629,7 @@ Description: Resets PTR to default value
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/resetptr/`
 
 ##domain
-<a name="domain_list"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/list
@@ -650,7 +648,7 @@ Description: Get a list of all domains on this account. The glesysnameserver-ite
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/list/`
 
 
-<a name="domain_add"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/add
@@ -669,7 +667,7 @@ Description: Add a domain to our dns-system. Some default records will be create
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/add/`
 
 
-<a name="domain_details"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/details
@@ -687,7 +685,7 @@ Description: TODO
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
 
 
-<a name="domain_edit"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/edit
@@ -705,7 +703,7 @@ Description: edit soa for a domain in our dns-system
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/edit/`
 
 
-<a name="domain_delete"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/delete
@@ -723,7 +721,7 @@ Description: Delete a domain from the dns system
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/delete/`
 
 
-<a name="domain_updaterecord"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/updaterecord
@@ -741,7 +739,7 @@ Description: Update a records dns information
 Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/updaterecord/`
 
 
-<a name="domain_listrecords"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/listrecords
@@ -759,7 +757,7 @@ Description: List records for a given domain.
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/`
 
 
-<a name="domain_addrecord"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/addrecord
@@ -777,7 +775,7 @@ Description: TODO
 Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
 
 
-<a name="domain_deleterecord"></a>
+
 [Back to table of contents.](#top)
 
 ##domain/deleterecord
@@ -795,7 +793,7 @@ Description: removes a dns record from a domain
 Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/`
 
 ##archive
-<a name="archive_details"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/details
@@ -813,7 +811,7 @@ Description: Get detailed information about an archive volume.
 Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/details/`
 
 
-<a name="archive_delete"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/delete
@@ -831,7 +829,7 @@ Description: Delete a archive volume. All files on the volume
 Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/delete/`
 
 
-<a name="archive_list"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/list
@@ -849,7 +847,7 @@ Description: Lists all active disks on this account.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/list/`
 
 
-<a name="archive_create"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/create
@@ -867,7 +865,7 @@ Description: Create a new backup volume. Size is in gigabytes.
 Example: `curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/create/`
 
 
-<a name="archive_changepassword"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/changepassword
@@ -885,7 +883,7 @@ Description: Change the password for an archive user.
 Example: `curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changepassword/`
 
 
-<a name="archive_resize"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/resize
@@ -906,7 +904,7 @@ Description: Resize an archive volume. It is only
 Example: `curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/resize/`
 
 
-<a name="archive_allowedarguments"></a>
+
 [Back to table of contents.](#top)
 
 ##archive/allowedarguments
@@ -925,7 +923,7 @@ Description: Lists the allowed arguments for some
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/allowedarguments/`
 
 ##email
-<a name="email_overview"></a>
+
 [Back to table of contents.](#top)
 
 ##email/overview
@@ -943,7 +941,7 @@ Description: Returns a overview of all domains and count of emailaccounts and al
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/overview/`
 
 
-<a name="email_list"></a>
+
 [Back to table of contents.](#top)
 
 ##email/list
@@ -964,7 +962,7 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/list/`
 
 
-<a name="email_editaccount"></a>
+
 [Back to table of contents.](#top)
 
 ##email/editaccount
@@ -982,7 +980,7 @@ Description: TODO
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
 
 
-<a name="email_delete"></a>
+
 [Back to table of contents.](#top)
 
 ##email/delete
@@ -1000,7 +998,7 @@ Description: Delete an email-account or alias.
 Example: `curl -X POST -d email=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/delete/`
 
 
-<a name="email_createaccount"></a>
+
 [Back to table of contents.](#top)
 
 ##email/createaccount
@@ -1018,7 +1016,7 @@ Description: Create an email account.
 Example: `curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createaccount/`
 
 
-<a name="email_quota"></a>
+
 [Back to table of contents.](#top)
 
 ##email/quota
@@ -1036,7 +1034,7 @@ Description: Gets quota information about an account. How much is being used and
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/quota/`
 
 
-<a name="email_createalias"></a>
+
 [Back to table of contents.](#top)
 
 ##email/createalias
@@ -1054,7 +1052,7 @@ Description: Create an email alias.
 Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createalias/`
 
 
-<a name="email_editalias"></a>
+
 [Back to table of contents.](#top)
 
 ##email/editalias
@@ -1072,7 +1070,7 @@ Description: Edit an email alias.
 Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editalias/`
 
 ##invoice
-<a name="invoice_settings"></a>
+
 [Back to table of contents.](#top)
 
 ##invoice/settings
@@ -1090,7 +1088,7 @@ Description: Change invoice method and invoice email address.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
 
 
-<a name="invoice_billingperiod"></a>
+
 [Back to table of contents.](#top)
 
 ##invoice/billingperiod
@@ -1108,7 +1106,7 @@ Description: TODO
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
 
 
-<a name="invoice_list"></a>
+
 [Back to table of contents.](#top)
 
 ##invoice/list
@@ -1126,7 +1124,7 @@ Description: List all invoices of the customer that own this account.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/list/`
 
 
-<a name="invoice_next"></a>
+
 [Back to table of contents.](#top)
 
 ##invoice/next
@@ -1145,7 +1143,7 @@ Description: Shows an estimation of what the next invoice will look like.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/next/`
 
 
-<a name="invoice_paymenthistory"></a>
+
 [Back to table of contents.](#top)
 
 ##invoice/paymenthistory
@@ -1163,7 +1161,7 @@ Description: TODO
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
 
 ##changelog
-<a name="changelog_api"></a>
+
 [Back to table of contents.](#top)
 
 ##changelog/api
@@ -1181,7 +1179,7 @@ Description: Returns the changelog for api (https://api.glesys.com)
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/api/`
 
 
-<a name="changelog_controlpanel"></a>
+
 [Back to table of contents.](#top)
 
 ##changelog/controlpanel
@@ -1199,7 +1197,7 @@ Description: Returns the changelog for glesys controlpanel (https://customer.gle
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/controlpanel/`
 
 ##customer
-<a name="customer_contactinfo"></a>
+
 [Back to table of contents.](#top)
 
 ##customer/contactinfo
@@ -1218,7 +1216,7 @@ Description: List and change contact and invoicing information about this custom
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/customer/contactinfo/`
 
 ##livechat
-<a name="livechat_newsession"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/newsession
@@ -1242,7 +1240,7 @@ Description: Creates a new livechat session. You will get a sessionid and a sess
 Example: `curl -X POST -d name=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/newsession/`
 
 
-<a name="livechat_getmessages"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/getmessages
@@ -1262,7 +1260,7 @@ Description: Gets all messages in the current chat session. If you set the optio
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/getmessages/`
 
 
-<a name="livechat_closesession"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/closesession
@@ -1280,7 +1278,7 @@ Description: Closes the current session.
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/closesession/`
 
 
-<a name="livechat_postmessage"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/postmessage
@@ -1298,7 +1296,7 @@ Description: Posts a message to the current session.
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/postmessage/`
 
 
-<a name="livechat_status"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/status
@@ -1316,7 +1314,7 @@ Description: Get information about if the livechat is opened or closed.
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/livechat/status/`
 
 
-<a name="livechat_sessioninfo"></a>
+
 [Back to table of contents.](#top)
 
 ##livechat/sessioninfo
@@ -1334,7 +1332,7 @@ Description: This function can be used to know if the current session is active 
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/sessioninfo/`
 
 ##account
-<a name="account_changepassword"></a>
+
 [Back to table of contents.](#top)
 
 ##account/changepassword
@@ -1352,7 +1350,7 @@ Description: TODO
 Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/`
 
 
-<a name="account_info"></a>
+
 [Back to table of contents.](#top)
 
 ##account/info
