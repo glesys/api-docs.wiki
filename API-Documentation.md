@@ -119,9 +119,9 @@ Url: https://api.glesys.com/server/details
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid 
 
-Optional arguments: 0
+Optional arguments: includestate 
 
 Description: Get detailed information about a server such as hostname, hardware configuration (cpu, memory and disk), ip adresses, cost, transfer, os and more.
         'state' in the output will be set to null if the input parameter 'includestate' is set to false. If it is set to true it will return 'running', 'stopped' or 'locked'. The default value for 'includestate' is false, for performance reasons.
@@ -138,9 +138,9 @@ Url: https://api.glesys.com/server/status
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid 
 
-Optional arguments: 0
+Optional arguments: statustype 
 
 Description: Get status information about a server.
         This information may contain on/off-status, cpu/memory/hdd-usage,
@@ -159,7 +159,7 @@ Url: https://api.glesys.com/server/reboot
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid 
 
 Optional arguments: None
 
@@ -177,9 +177,9 @@ Url: https://api.glesys.com/server/stop
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid 
 
-Optional arguments: 0
+Optional arguments: type 
 
 Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms. Only Xen supports a hard power off.
 
@@ -195,7 +195,7 @@ Url: https://api.glesys.com/server/start
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid 
 
 Optional arguments: None
 
@@ -213,9 +213,9 @@ Url: https://api.glesys.com/server/create
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: datacenter platform hostname templatename disksize memorysize cpucores rootpassword transfer 
 
-Optional arguments: 0
+Optional arguments: description ip 
 
 Description: Create a new virtual server. 
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
@@ -234,7 +234,7 @@ Url: https://api.glesys.com/server/destroy
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid keepip 
 
 Optional arguments: None
 
@@ -254,9 +254,9 @@ Url: https://api.glesys.com/server/edit
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid 
 
-Optional arguments: 0
+Optional arguments: disksize memorysize cpucores transfer hostname description 
 
 Description: Edit the configuration of a server. 
         You can change such parameters as amount of cpu cores, memory, hdd and transfer. 
@@ -274,9 +274,9 @@ Url: https://api.glesys.com/server/clone
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid hostname 
 
-Optional arguments: 0
+Optional arguments: disksize memorysize cpucores transfer description datacenter 
 
 Description: Create an copy (clone) of another server.
         This copies all files on the server. It will not boot the clone when
@@ -297,7 +297,7 @@ Url: https://api.glesys.com/server/limits
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid 
 
 Optional arguments: None
 
@@ -319,7 +319,7 @@ Url: https://api.glesys.com/server/resetlimit
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid type 
 
 Optional arguments: None
 
@@ -339,7 +339,7 @@ Url: https://api.glesys.com/server/console
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid 
 
 Optional arguments: None
 
@@ -360,7 +360,7 @@ Url: https://api.glesys.com/server/resetpassword
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid rootpassword 
 
 Optional arguments: None
 
@@ -400,7 +400,7 @@ Method: Both Https POST and GET
 
 Required arguments: None
 
-Optional arguments: 0
+Optional arguments: serverid 
 
 Description: Lists the allowed arguments for some
         of the functions in this module such as disksize, cpucores etc.
@@ -417,7 +417,7 @@ Url: https://api.glesys.com/server/resourceusage
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid resource resolution 
 
 Optional arguments: None
 
@@ -435,7 +435,7 @@ Url: https://api.glesys.com/server/costs
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: serverid 
 
 Optional arguments: None
 
@@ -453,7 +453,7 @@ Url: https://api.glesys.com/ip/listfree
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: ipversion datacenter platform 
 
 Optional arguments: None
 
@@ -474,7 +474,7 @@ Method: Both Https POST and GET
 
 Required arguments: None
 
-Optional arguments: 0
+Optional arguments: used serverid ipversion datacenter platform 
 
 Description: List all ip adresses that are reserved
         on this account. This is both ip-adresses that are beeing used by 
@@ -493,7 +493,7 @@ Url: https://api.glesys.com/ip/details
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: ipaddress 
 
 Optional arguments: None
 
@@ -513,7 +513,7 @@ Url: https://api.glesys.com/ip/take
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: ipaddress 
 
 Optional arguments: None
 
@@ -534,7 +534,7 @@ Url: https://api.glesys.com/ip/release
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: ipaddress 
 
 Optional arguments: None
 
@@ -555,7 +555,7 @@ Url: https://api.glesys.com/ip/add
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: serverid ipaddress 
 
 Optional arguments: None
 
@@ -580,9 +580,9 @@ Url: https://api.glesys.com/ip/remove
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: ipaddress 
 
-Optional arguments: 0
+Optional arguments: release 
 
 Description: Remove an ip from a server. This does not 
         release it back to GleSYS pool of free ips. It just removes it from 
@@ -602,7 +602,7 @@ Url: https://api.glesys.com/ip/setptr
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: ipaddress data 
 
 Optional arguments: None
 
@@ -620,7 +620,7 @@ Url: https://api.glesys.com/ip/resetptr
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: ipaddress 
 
 Optional arguments: None
 
@@ -657,9 +657,9 @@ Url: https://api.glesys.com/domain/add
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: domainname 
 
-Optional arguments: 0
+Optional arguments: primarynameserver responsibleperson ttl refresh retry expire minimum createrecords 
 
 Description: Add a domain to our dns-system. Some default records will be created on the domain.
         If the optional argument create_records is set to 0, only NS and SOA records will be created by default.
@@ -676,7 +676,7 @@ Url: https://api.glesys.com/domain/details
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: domainname 
 
 Optional arguments: None
 
@@ -694,9 +694,9 @@ Url: https://api.glesys.com/domain/edit
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: domainname 
 
-Optional arguments: 0
+Optional arguments: primarynameserver responsibleperson ttl refresh retry expire minimum 
 
 Description: edit soa for a domain in our dns-system
 
@@ -712,7 +712,7 @@ Url: https://api.glesys.com/domain/delete
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: domainname 
 
 Optional arguments: None
 
@@ -730,9 +730,9 @@ Url: https://api.glesys.com/domain/updaterecord
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: recordid 
 
-Optional arguments: 0
+Optional arguments: ttl host type data 
 
 Description: Update a records dns information
 
@@ -748,7 +748,7 @@ Url: https://api.glesys.com/domain/listrecords
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: domainname 
 
 Optional arguments: None
 
@@ -766,9 +766,9 @@ Url: https://api.glesys.com/domain/addrecord
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: domainname host type data 
 
-Optional arguments: 0
+Optional arguments: ttl 
 
 Description: TODO
 
@@ -784,7 +784,7 @@ Url: https://api.glesys.com/domain/deleterecord
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: recordid 
 
 Optional arguments: None
 
@@ -802,7 +802,7 @@ Url: https://api.glesys.com/archive/details
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: username 
 
 Optional arguments: None
 
@@ -820,7 +820,7 @@ Url: https://api.glesys.com/archive/delete
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: username 
 
 Optional arguments: None
 
@@ -856,7 +856,7 @@ Url: https://api.glesys.com/archive/create
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: username password size 
 
 Optional arguments: None
 
@@ -874,7 +874,7 @@ Url: https://api.glesys.com/archive/changepassword
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: username password 
 
 Optional arguments: None
 
@@ -892,7 +892,7 @@ Url: https://api.glesys.com/archive/resize
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: username size 
 
 Optional arguments: None
 
@@ -950,9 +950,9 @@ Url: https://api.glesys.com/email/list
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: domainname 
 
-Optional arguments: 0
+Optional arguments: filter 
 
 Description: Gets a list of all accounts and aliases of a domain with full details. It is also
         possible to filter the results by setting the optional filter parameter to an existing alias or account. Example:
@@ -971,9 +971,9 @@ Url: https://api.glesys.com/email/editaccount
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: emailaccount 
 
-Optional arguments: 0
+Optional arguments: antispamlevel antivirus password autorespond autorespondsaveemail autorespondmessage 
 
 Description: TODO
 
@@ -989,7 +989,7 @@ Url: https://api.glesys.com/email/delete
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: email 
 
 Optional arguments: None
 
@@ -1007,9 +1007,9 @@ Url: https://api.glesys.com/email/createaccount
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: emailaccount password 
 
-Optional arguments: 0
+Optional arguments: antispamlevel antivirus autorespond autorespondsaveemail autorespondmessage 
 
 Description: Create an email account.
 
@@ -1025,7 +1025,7 @@ Url: https://api.glesys.com/email/quota
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: emailaccount 
 
 Optional arguments: None
 
@@ -1043,7 +1043,7 @@ Url: https://api.glesys.com/email/createalias
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: emailalias goto 
 
 Optional arguments: None
 
@@ -1061,7 +1061,7 @@ Url: https://api.glesys.com/email/editalias
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: emailalias goto 
 
 Optional arguments: None
 
@@ -1081,7 +1081,7 @@ Method: Only Https POST
 
 Required arguments: None
 
-Optional arguments: 0
+Optional arguments: invoicemethod invoiceemailaddress vatnumber 
 
 Description: Change invoice method and invoice email address.
 
@@ -1099,7 +1099,7 @@ Method: Only Https POST
 
 Required arguments: None
 
-Optional arguments: 0
+Optional arguments: account interval 
 
 Description: TODO
 
@@ -1208,7 +1208,7 @@ Method: Only Https POST
 
 Required arguments: None
 
-Optional arguments: 0
+Optional arguments: companyname contactperson invoicereference address zipcode city country nationalidnumber phonenumber email invoiceaddress invoicezipcode invoicecity invoicecountry separateinvoiceaddress 
 
 Description: List and change contact and invoicing information about this customer.
         You can also set if you want an separate invoice address or not.
@@ -1225,7 +1225,7 @@ Url: https://api.glesys.com/livechat/newsession
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: name 
 
 Optional arguments: None
 
@@ -1249,9 +1249,9 @@ Url: https://api.glesys.com/livechat/getmessages
 
 Method: Both Https POST and GET
 
-Required arguments: 0
+Required arguments: sessionid sessionkey 
 
-Optional arguments: 0
+Optional arguments: onlynew 
 
 Description: Gets all messages in the current chat session. If you set the optional parameter
                                            onlynew to true, you will only get new messages. All calls to getmessages marks
@@ -1269,7 +1269,7 @@ Url: https://api.glesys.com/livechat/closesession
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: sessionid sessionkey 
 
 Optional arguments: None
 
@@ -1287,7 +1287,7 @@ Url: https://api.glesys.com/livechat/postmessage
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: sessionid sessionkey message 
 
 Optional arguments: None
 
@@ -1323,7 +1323,7 @@ Url: https://api.glesys.com/livechat/sessioninfo
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: sessionid sessionkey 
 
 Optional arguments: None
 
@@ -1341,7 +1341,7 @@ Url: https://api.glesys.com/account/changepassword
 
 Method: Only Https POST
 
-Required arguments: 0
+Required arguments: password 
 
 Optional arguments: None
 
