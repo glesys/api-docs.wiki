@@ -1,0 +1,39 @@
+#account module
+
+<a name='top'></a>
+[Back to module list](apimodules)1. [changepassword](#accountchangepassword)
+1. [info](#accountinfo)
+
+
+<a name='accountchangepassword'></a>
+[Back to table of contents.](#top)
+##account/changepassword
+
+Url: `https://api.glesys.com/account/changepassword`
+
+Method: Only Https POST
+
+Required arguments: ***password***
+
+Optional arguments: None
+
+Description: TODO
+
+Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/`
+
+<a name='accountinfo'></a>
+[Back to table of contents.](#top)
+##account/info
+
+Url: `https://api.glesys.com/account/info`
+
+Method: Both Https POST and GET
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Provides information about the currently logged in account.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/account/info/`
+
