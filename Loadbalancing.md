@@ -1,5 +1,7 @@
 #Basic Round Robin load blancing with GleSYS API
 
+Author: @emil-nasso
+
 One of the easiest ways to loadbalance a webservice is by using [DNS Round Robin](http://en.wikipedia.org/wiki/Round-robin_DNS). In its simplest form its just two servers with their own ip addresses. The domain in use has two A-records with identical hosts but these to different ip addresses. The traffic will then be distributed between these two servers.
 
 One of the problem with this simple method is that if one of the web servers goes down, half of the users wont be able to use the service.
