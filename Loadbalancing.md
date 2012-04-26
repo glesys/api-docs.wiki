@@ -1,20 +1,93 @@
-#Basic Round Robin load blancing with GleSYS API
 
-Author: [Emil Andersson](/emil-nasso)
+<a name="top"></a>
+#API modules
 
-One of the easiest ways to loadbalance a webservice is by using [DNS Round Robin](http://en.wikipedia.org/wiki/Round-robin_DNS). In its simplest form its just two servers with their own ip addresses. The domain in use has two A-records with identical hosts but these to different ip addresses. The traffic will then be distributed between these two servers.
+* server
+1. [list](/serverlist)
+1. [details](/serverdetails)
+1. [status](/serverstatus)
+1. [reboot](/serverreboot)
+1. [stop](/serverstop)
+1. [start](/serverstart)
+1. [create](/servercreate)
+1. [destroy](/serverdestroy)
+1. [edit](/serveredit)
+1. [clone](/serverclone)
+1. [limits](/serverlimits)
+1. [resetlimit](/serverresetlimit)
+1. [console](/serverconsole)
+1. [resetpassword](/serverresetpassword)
+1. [templates](/servertemplates)
+1. [allowedarguments](/serverallowedarguments)
+1. [resourceusage](/serverresourceusage)
+1. [costs](/servercosts)
 
-One of the problem with this simple method is that if one of the web servers goes down, half of the users wont be able to use the service.
+* ip
+1. [listfree](/iplistfree)
+1. [listown](/iplistown)
+1. [details](/ipdetails)
+1. [take](/iptake)
+1. [release](/iprelease)
+1. [add](/ipadd)
+1. [remove](/ipremove)
+1. [setptr](/ipsetptr)
+1. [resetptr](/ipresetptr)
 
-This basic BASH-script tries to solve this problem. This script should be seen as an example for what can be done using GleSYS API. It is not intended to be used in an production environment.
+* domain
+1. [list](/domainlist)
+1. [add](/domainadd)
+1. [details](/domaindetails)
+1. [edit](/domainedit)
+1. [delete](/domaindelete)
+1. [updaterecord](/domainupdaterecord)
+1. [listrecords](/domainlistrecords)
+1. [addrecord](/domainaddrecord)
+1. [deleterecord](/domaindeleterecord)
 
-The script is run on both the webservers. To check if the other server is still working a page is requested and if a predetermined string is found it is regarded as up. If the string is not found on the page, the server is regarded as down.
+* archive
+1. [details](/archivedetails)
+1. [delete](/archivedelete)
+1. [list](/archivelist)
+1. [create](/archivecreate)
+1. [changepassword](/archivechangepassword)
+1. [resize](/archiveresize)
+1. [allowedarguments](/archiveallowedarguments)
 
-* If the other server is up, nothing happends.
-* If the other server is down, this server updates the DNS-records and removes the server that is not working from the records. It the continues polling the downed server.
-    * If the server is still down, nothing happens.
-    * If the comes up again the records is reset to it original state (one record per server).
+* email
+1. [overview](/emailoverview)
+1. [list](/emaillist)
+1. [editaccount](/emaileditaccount)
+1. [delete](/emaildelete)
+1. [createaccount](/emailcreateaccount)
+1. [quota](/emailquota)
+1. [createalias](/emailcreatealias)
+1. [editalias](/emaileditalias)
 
-For this to work the script has to be run on both servers and the `THIS` and `THAT` variables has to be set so that the servers are referencing each other.
+* invoice
+1. [settings](/invoicesettings)
+1. [billingperiod](/invoicebillingperiod)
+1. [list](/invoicelist)
+1. [next](/invoicenext)
+1. [paymenthistory](/invoicepaymenthistory)
 
-Feel free to add to this example but think both two and three times before using it in production. :)
+* changelog
+1. [api](/changelogapi)
+1. [controlpanel](/changelogcontrolpanel)
+
+* customer
+1. [contactinfo](/customercontactinfo)
+
+* livechat
+1. [newsession](/livechatnewsession)
+1. [getmessages](/livechatgetmessages)
+1. [closesession](/livechatclosesession)
+1. [postmessage](/livechatpostmessage)
+1. [status](/livechatstatus)
+1. [sessioninfo](/livechatsessioninfo)
+
+* account
+1. [changepassword](/accountchangepassword)
+1. [info](/accountinfo)
+
+* paymentcard
+1. [list](/paymentcardlist)
