@@ -1,93 +1,394 @@
 
+
+#server module
 <a name="top"></a>
-#API modules
 
-* server
-1. [list](/serverlist)
-1. [details](/serverdetails)
-1. [status](/serverstatus)
-1. [reboot](/serverreboot)
-1. [stop](/serverstop)
-1. [start](/serverstart)
-1. [create](/servercreate)
-1. [destroy](/serverdestroy)
-1. [edit](/serveredit)
-1. [clone](/serverclone)
-1. [limits](/serverlimits)
-1. [resetlimit](/serverresetlimit)
-1. [console](/serverconsole)
-1. [resetpassword](/serverresetpassword)
-1. [templates](/servertemplates)
-1. [allowedarguments](/serverallowedarguments)
-1. [resourceusage](/serverresourceusage)
-1. [costs](/servercosts)
+1. [list](#serverlist)
+1. [details](#serverdetails)
+1. [status](#serverstatus)
+1. [reboot](#serverreboot)
+1. [stop](#serverstop)
+1. [start](#serverstart)
+1. [create](#servercreate)
+1. [destroy](#serverdestroy)
+1. [edit](#serveredit)
+1. [clone](#serverclone)
+1. [limits](#serverlimits)
+1. [resetlimit](#serverresetlimit)
+1. [console](#serverconsole)
+1. [resetpassword](#serverresetpassword)
+1. [templates](#servertemplates)
+1. [allowedarguments](#serverallowedarguments)
+1. [resourceusage](#serverresourceusage)
+1. [costs](#servercosts)
 
-* ip
-1. [listfree](/iplistfree)
-1. [listown](/iplistown)
-1. [details](/ipdetails)
-1. [take](/iptake)
-1. [release](/iprelease)
-1. [add](/ipadd)
-1. [remove](/ipremove)
-1. [setptr](/ipsetptr)
-1. [resetptr](/ipresetptr)
 
-* domain
-1. [list](/domainlist)
-1. [add](/domainadd)
-1. [details](/domaindetails)
-1. [edit](/domainedit)
-1. [delete](/domaindelete)
-1. [updaterecord](/domainupdaterecord)
-1. [listrecords](/domainlistrecords)
-1. [addrecord](/domainaddrecord)
-1. [deleterecord](/domaindeleterecord)
 
-* archive
-1. [details](/archivedetails)
-1. [delete](/archivedelete)
-1. [list](/archivelist)
-1. [create](/archivecreate)
-1. [changepassword](/archivechangepassword)
-1. [resize](/archiveresize)
-1. [allowedarguments](/archiveallowedarguments)
+<a name="serverlist"></a>
+[Back to table of contents.](#top)
 
-* email
-1. [overview](/emailoverview)
-1. [list](/emaillist)
-1. [editaccount](/emaileditaccount)
-1. [delete](/emaildelete)
-1. [createaccount](/emailcreateaccount)
-1. [quota](/emailquota)
-1. [createalias](/emailcreatealias)
-1. [editalias](/emaileditalias)
+##server/list
 
-* invoice
-1. [settings](/invoicesettings)
-1. [billingperiod](/invoicebillingperiod)
-1. [list](/invoicelist)
-1. [next](/invoicenext)
-1. [paymenthistory](/invoicepaymenthistory)
+Url: `https://api.glesys.com/server/list`
 
-* changelog
-1. [api](/changelogapi)
-1. [controlpanel](/changelogcontrolpanel)
+Method: Both Https POST and GET
 
-* customer
-1. [contactinfo](/customercontactinfo)
+Required arguments: None
 
-* livechat
-1. [newsession](/livechatnewsession)
-1. [getmessages](/livechatgetmessages)
-1. [closesession](/livechatclosesession)
-1. [postmessage](/livechatpostmessage)
-1. [status](/livechatstatus)
-1. [sessioninfo](/livechatsessioninfo)
+Optional arguments: None
 
-* account
-1. [changepassword](/accountchangepassword)
-1. [info](/accountinfo)
+Description: Get a list of all servers on this account.
 
-* paymentcard
-1. [list](/paymentcardlist)
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/list/`
+
+
+
+<a name="serverdetails"></a>
+[Back to table of contents.](#top)
+
+##server/details
+
+Url: `https://api.glesys.com/server/details`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid***
+
+Optional arguments: ***includestate***
+
+Description: Get detailed information about a server such as hostname, hardware configuration (cpu, memory and disk), ip adresses, cost, transfer, os and more.
+        'state' in the output will be set to null if the input parameter 'includestate' is set to false. If it is set to true it will return 'running', 'stopped' or 'locked'. The default value for 'includestate' is false, for performance reasons.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/details/`
+
+
+
+<a name="serverstatus"></a>
+[Back to table of contents.](#top)
+
+##server/status
+
+Url: `https://api.glesys.com/server/status`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid***
+
+Optional arguments: ***statustype***
+
+Description: Get status information about a server.
+        This information may contain on/off-status, cpu/memory/hdd-usage,
+        bandwidth consumption and uptime. Not all information is supported
+        by all platforms.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/status/`
+
+
+
+<a name="serverreboot"></a>
+[Back to table of contents.](#top)
+
+##server/reboot
+
+Url: `https://api.glesys.com/server/reboot`
+
+Method: Only Https POST
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Reboots a server. Does the same thing as server/stop with type set to reboot.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/reboot/`
+
+
+
+<a name="serverstop"></a>
+[Back to table of contents.](#top)
+
+##server/stop
+
+Url: `https://api.glesys.com/server/stop`
+
+Method: Only Https POST
+
+Required arguments: ***serverid***
+
+Optional arguments: ***type***
+
+Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms. Only Xen supports a hard power off.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/stop/`
+
+
+
+<a name="serverstart"></a>
+[Back to table of contents.](#top)
+
+##server/start
+
+Url: `https://api.glesys.com/server/start`
+
+Method: Only Https POST
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Power up (boot) a server.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/start/`
+
+
+
+<a name="servercreate"></a>
+[Back to table of contents.](#top)
+
+##server/create
+
+Url: `https://api.glesys.com/server/create`
+
+Method: Only Https POST
+
+Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword*** , ***transfer***
+
+Optional arguments: ***description*** , ***ip***
+
+Description: Create a new virtual server. 
+        An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
+        instead of an ip address, one will be choosen for you, automatically.
+        If you dont supply the ip argument, one will be choosen for you.
+
+Example: `curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]&transfer=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/create/`
+
+
+
+<a name="serverdestroy"></a>
+[Back to table of contents.](#top)
+
+##server/destroy
+
+Url: `https://api.glesys.com/server/destroy`
+
+Method: Only Https POST
+
+Required arguments: ***serverid*** , ***keepip***
+
+Optional arguments: None
+
+Description: Destroy a server and remove all files 
+        on it. This change is final and cannot be undone. You will NOT
+        be asked for confirmation.
+
+Example: `curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/destroy/`
+
+
+
+<a name="serveredit"></a>
+[Back to table of contents.](#top)
+
+##server/edit
+
+Url: `https://api.glesys.com/server/edit`
+
+Method: Only Https POST
+
+Required arguments: ***serverid***
+
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***hostname*** , ***description***
+
+Description: Edit the configuration of a server. 
+        You can change such parameters as amount of cpu cores, memory, hdd and transfer. 
+        Most arguments are optional so you can change all, none or just a few of the parameters at a time.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/edit/`
+
+
+
+<a name="serverclone"></a>
+[Back to table of contents.](#top)
+
+##server/clone
+
+Url: `https://api.glesys.com/server/clone`
+
+Method: Only Https POST
+
+Required arguments: ***serverid*** , ***hostname***
+
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***description*** , ***datacenter***
+
+Description: Create an copy (clone) of another server.
+        This copies all files on the server. It will not boot the clone when
+        the cloning is done. This has to be done manually. The ip-adresses 
+        are not moved from the original servers. The clone will not have any
+        ip-address so if one is needed it should be added by the ip/add-function.
+        Cloning is only supported on the OpenVZ-platform.
+
+Example: `curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/clone/`
+
+
+
+<a name="serverlimits"></a>
+[Back to table of contents.](#top)
+
+##server/limits
+
+Url: `https://api.glesys.com/server/limits`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Only for OpenVZ. Get the beancounter limits for a server.
+        The limits lets you know if you have exceeded any of the limits that are 
+        set for your server. These are limitations such as allocated memory, open files and more.
+        More information about the parameters returned by this function can be found at http://wiki.openvz.org/UBC .
+        You can reset the failcount of a limit using the function server/resetlimit.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/limits/`
+
+
+
+<a name="serverresetlimit"></a>
+[Back to table of contents.](#top)
+
+##server/resetlimit
+
+Url: `https://api.glesys.com/server/resetlimit`
+
+Method: Only Https POST
+
+Required arguments: ***serverid*** , ***type***
+
+Optional arguments: None
+
+Description: Only for OpenVZ. Resets the failcount
+        for a beancounters limit to zero. See the documentation for server/limits
+        for more information.
+
+Example: `curl -X POST -d serverid=[data]&type=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetlimit/`
+
+
+
+<a name="serverconsole"></a>
+[Back to table of contents.](#top)
+
+##server/console
+
+Url: `https://api.glesys.com/server/console`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Get all the connection information you 
+        need to be able to connect to an server with VNC. This gives you console
+        access and could be useful if you have locked yourself out using a
+        firewall, or in a number of other situations.
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/console/`
+
+
+
+<a name="serverresetpassword"></a>
+[Back to table of contents.](#top)
+
+##server/resetpassword
+
+Url: `https://api.glesys.com/server/resetpassword`
+
+Method: Only Https POST
+
+Required arguments: ***serverid*** , ***rootpassword***
+
+Optional arguments: None
+
+Description: Reset the root-password of a OpenVZ-server to a password of your choice.
+
+Example: `curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetpassword/`
+
+
+
+<a name="servertemplates"></a>
+[Back to table of contents.](#top)
+
+##server/templates
+
+Url: `https://api.glesys.com/server/templates`
+
+Method: Both Https POST and GET
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of all operating system 
+        templates that are available when creating a server using the 
+        server/create-function.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/templates/`
+
+
+
+<a name="serverallowedarguments"></a>
+[Back to table of contents.](#top)
+
+##server/allowedarguments
+
+Url: `https://api.glesys.com/server/allowedarguments`
+
+Method: Both Https POST and GET
+
+Required arguments: None
+
+Optional arguments: ***serverid***
+
+Description: Lists the allowed arguments for some
+        of the functions in this module such as disksize, cpucores etc.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/allowedarguments/`
+
+
+
+<a name="serverresourceusage"></a>
+[Back to table of contents.](#top)
+
+##server/resourceusage
+
+Url: `https://api.glesys.com/server/resourceusage`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid*** , ***resource*** , ***resolution***
+
+Optional arguments: None
+
+Description: Return resource usage over time for server. 
+
+Example: `curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resourceusage/`
+
+
+
+<a name="servercosts"></a>
+[Back to table of contents.](#top)
+
+##server/costs
+
+Url: `https://api.glesys.com/server/costs`
+
+Method: Both Https POST and GET
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: TODO
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
+
