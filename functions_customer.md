@@ -1,7 +1,9 @@
 #customer module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [contactinfo](#customercontactinfo)
+[Back to module list](apimodules)
+
+1. [contactinfo](#customercontactinfo)
 
 
 <a name='customercontactinfo'></a>

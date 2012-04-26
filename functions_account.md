@@ -1,7 +1,9 @@
 #account module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [changepassword](#accountchangepassword)
+[Back to module list](apimodules)
+
+1. [changepassword](#accountchangepassword)
 1. [info](#accountinfo)
 
 

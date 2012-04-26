@@ -1,7 +1,9 @@
 #invoice module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [settings](#invoicesettings)
+[Back to module list](apimodules)
+
+1. [settings](#invoicesettings)
 1. [billingperiod](#invoicebillingperiod)
 1. [list](#invoicelist)
 1. [next](#invoicenext)

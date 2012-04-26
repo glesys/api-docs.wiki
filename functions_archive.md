@@ -1,7 +1,9 @@
 #archive module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [details](#archivedetails)
+[Back to module list](apimodules)
+
+1. [details](#archivedetails)
 1. [delete](#archivedelete)
 1. [list](#archivelist)
 1. [create](#archivecreate)

@@ -1,7 +1,9 @@
 #ip module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [listfree](#iplistfree)
+[Back to module list](apimodules)
+
+1. [listfree](#iplistfree)
 1. [listown](#iplistown)
 1. [details](#ipdetails)
 1. [take](#iptake)

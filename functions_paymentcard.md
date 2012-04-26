@@ -1,7 +1,9 @@
 #paymentcard module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [list](#paymentcardlist)
+[Back to module list](apimodules)
+
+1. [list](#paymentcardlist)
 
 
 <a name='paymentcardlist'></a>

@@ -1,7 +1,9 @@
 #livechat module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [newsession](#livechatnewsession)
+[Back to module list](apimodules)
+
+1. [newsession](#livechatnewsession)
 1. [getmessages](#livechatgetmessages)
 1. [closesession](#livechatclosesession)
 1. [postmessage](#livechatpostmessage)

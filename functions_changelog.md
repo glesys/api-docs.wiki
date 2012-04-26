@@ -1,7 +1,9 @@
 #changelog module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [api](#changelogapi)
+[Back to module list](apimodules)
+
+1. [api](#changelogapi)
 1. [controlpanel](#changelogcontrolpanel)
 
 

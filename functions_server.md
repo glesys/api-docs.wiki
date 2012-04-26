@@ -1,7 +1,9 @@
 #server module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [list](#serverlist)
+[Back to module list](apimodules)
+
+1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)
 1. [reboot](#serverreboot)

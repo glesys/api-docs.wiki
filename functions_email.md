@@ -1,7 +1,9 @@
 #email module
 
 <a name='top'></a>
-[Back to module list](apimodules)1. [overview](#emailoverview)
+[Back to module list](apimodules)
+
+1. [overview](#emailoverview)
 1. [list](#emaillist)
 1. [editaccount](#emaileditaccount)
 1. [delete](#emaildelete)
