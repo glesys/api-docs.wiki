@@ -1,14 +1,13 @@
 #changelog module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [api](#changelogapi)
 1. [controlpanel](#changelogcontrolpanel)
 
 
 <a name='changelogapi'></a>
-[Back to table of contents.](#top)
 ##changelog/api
 
 Url: `https://api.glesys.com/changelog/api`
@@ -23,8 +22,9 @@ Description: Returns the changelog for api (https://api.glesys.com)
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/api/`
 
-<a name='changelogcontrolpanel'></a>
 [Back to table of contents.](#top)
+
+<a name='changelogcontrolpanel'></a>
 ##changelog/controlpanel
 
 Url: `https://api.glesys.com/changelog/controlpanel`
@@ -38,4 +38,6 @@ Optional arguments: None
 Description: Returns the changelog for glesys controlpanel (https://customer.glesys.com)
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/controlpanel/`
+
+[Back to table of contents.](#top)
 

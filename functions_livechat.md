@@ -1,7 +1,7 @@
 #livechat module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [newsession](#livechatnewsession)
 1. [getmessages](#livechatgetmessages)
@@ -12,7 +12,6 @@
 
 
 <a name='livechatnewsession'></a>
-[Back to table of contents.](#top)
 ##livechat/newsession
 
 Url: `https://api.glesys.com/livechat/newsession`
@@ -33,8 +32,9 @@ Description: Creates a new livechat session. You will get a sessionid and a sess
 
 Example: `curl -X POST -d name=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/newsession/`
 
-<a name='livechatgetmessages'></a>
 [Back to table of contents.](#top)
+
+<a name='livechatgetmessages'></a>
 ##livechat/getmessages
 
 Url: `https://api.glesys.com/livechat/getmessages`
@@ -51,8 +51,9 @@ Description: Gets all messages in the current chat session. If you set the optio
 
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/getmessages/`
 
-<a name='livechatclosesession'></a>
 [Back to table of contents.](#top)
+
+<a name='livechatclosesession'></a>
 ##livechat/closesession
 
 Url: `https://api.glesys.com/livechat/closesession`
@@ -67,8 +68,9 @@ Description: Closes the current session.
 
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/closesession/`
 
-<a name='livechatpostmessage'></a>
 [Back to table of contents.](#top)
+
+<a name='livechatpostmessage'></a>
 ##livechat/postmessage
 
 Url: `https://api.glesys.com/livechat/postmessage`
@@ -83,8 +85,9 @@ Description: Posts a message to the current session.
 
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/postmessage/`
 
-<a name='livechatstatus'></a>
 [Back to table of contents.](#top)
+
+<a name='livechatstatus'></a>
 ##livechat/status
 
 Url: `https://api.glesys.com/livechat/status`
@@ -99,8 +102,9 @@ Description: Get information about if the livechat is opened or closed.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/livechat/status/`
 
-<a name='livechatsessioninfo'></a>
 [Back to table of contents.](#top)
+
+<a name='livechatsessioninfo'></a>
 ##livechat/sessioninfo
 
 Url: `https://api.glesys.com/livechat/sessioninfo`
@@ -114,4 +118,6 @@ Optional arguments: None
 Description: This function can be used to know if the current session is active or not.
 
 Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/sessioninfo/`
+
+[Back to table of contents.](#top)
 

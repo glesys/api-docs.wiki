@@ -1,7 +1,7 @@
 #archive module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [details](#archivedetails)
 1. [delete](#archivedelete)
@@ -13,7 +13,6 @@
 
 
 <a name='archivedetails'></a>
-[Back to table of contents.](#top)
 ##archive/details
 
 Url: `https://api.glesys.com/archive/details`
@@ -28,8 +27,9 @@ Description: Get detailed information about an archive volume.
 
 Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/details/`
 
-<a name='archivedelete'></a>
 [Back to table of contents.](#top)
+
+<a name='archivedelete'></a>
 ##archive/delete
 
 Url: `https://api.glesys.com/archive/delete`
@@ -44,8 +44,9 @@ Description: Delete a archive volume. All files on the volume
 
 Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/delete/`
 
-<a name='archivelist'></a>
 [Back to table of contents.](#top)
+
+<a name='archivelist'></a>
 ##archive/list
 
 Url: `https://api.glesys.com/archive/list`
@@ -60,8 +61,9 @@ Description: Lists all active disks on this account.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/list/`
 
-<a name='archivecreate'></a>
 [Back to table of contents.](#top)
+
+<a name='archivecreate'></a>
 ##archive/create
 
 Url: `https://api.glesys.com/archive/create`
@@ -76,8 +78,9 @@ Description: Create a new backup volume. Size is in gigabytes.
 
 Example: `curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/create/`
 
-<a name='archivechangepassword'></a>
 [Back to table of contents.](#top)
+
+<a name='archivechangepassword'></a>
 ##archive/changepassword
 
 Url: `https://api.glesys.com/archive/changepassword`
@@ -92,8 +95,9 @@ Description: Change the password for an archive user.
 
 Example: `curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changepassword/`
 
-<a name='archiveresize'></a>
 [Back to table of contents.](#top)
+
+<a name='archiveresize'></a>
 ##archive/resize
 
 Url: `https://api.glesys.com/archive/resize`
@@ -111,8 +115,9 @@ Description: Resize an archive volume. It is only
 
 Example: `curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/resize/`
 
-<a name='archiveallowedarguments'></a>
 [Back to table of contents.](#top)
+
+<a name='archiveallowedarguments'></a>
 ##archive/allowedarguments
 
 Url: `https://api.glesys.com/archive/allowedarguments`
@@ -127,4 +132,6 @@ Description: Lists the allowed arguments for some
         of the functions in this module such as archivesize.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/allowedarguments/`
+
+[Back to table of contents.](#top)
 

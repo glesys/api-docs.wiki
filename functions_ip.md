@@ -1,7 +1,7 @@
 #ip module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [listfree](#iplistfree)
 1. [listown](#iplistown)
@@ -15,7 +15,6 @@
 
 
 <a name='iplistfree'></a>
-[Back to table of contents.](#top)
 ##ip/listfree
 
 Url: `https://api.glesys.com/ip/listfree`
@@ -31,8 +30,9 @@ Description: Get a list of all ip adresses that are
 
 Example: `curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/listfree/`
 
-<a name='iplistown'></a>
 [Back to table of contents.](#top)
+
+<a name='iplistown'></a>
 ##ip/listown
 
 Url: `https://api.glesys.com/ip/listown`
@@ -50,8 +50,9 @@ Description: List all ip adresses that are reserved
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listown/`
 
-<a name='ipdetails'></a>
 [Back to table of contents.](#top)
+
+<a name='ipdetails'></a>
 ##ip/details
 
 Url: `https://api.glesys.com/ip/details`
@@ -68,8 +69,9 @@ Description: Get detailed information about an
 
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/details/`
 
-<a name='iptake'></a>
 [Back to table of contents.](#top)
+
+<a name='iptake'></a>
 ##ip/take
 
 Url: `https://api.glesys.com/ip/take`
@@ -87,8 +89,9 @@ Description: Take an free ip and add it to this account.
 
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/take/`
 
-<a name='iprelease'></a>
 [Back to table of contents.](#top)
+
+<a name='iprelease'></a>
 ##ip/release
 
 Url: `https://api.glesys.com/ip/release`
@@ -106,8 +109,9 @@ Description: Return an unused ip-address to the pool
 
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/release/`
 
-<a name='ipadd'></a>
 [Back to table of contents.](#top)
+
+<a name='ipadd'></a>
 ##ip/add
 
 Url: `https://api.glesys.com/ip/add`
@@ -129,8 +133,9 @@ Description: Add an ip-adress to an server. The ip has to
 
 Example: `curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/add/`
 
-<a name='ipremove'></a>
 [Back to table of contents.](#top)
+
+<a name='ipremove'></a>
 ##ip/remove
 
 Url: `https://api.glesys.com/ip/remove`
@@ -149,8 +154,9 @@ Description: Remove an ip from a server. This does not
 
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/remove/`
 
-<a name='ipsetptr'></a>
 [Back to table of contents.](#top)
+
+<a name='ipsetptr'></a>
 ##ip/setptr
 
 Url: `https://api.glesys.com/ip/setptr`
@@ -165,8 +171,9 @@ Description: Sets PTR data for an IP. Use ip/listown or ip/details to get curren
 
 Example: `curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/setptr/`
 
-<a name='ipresetptr'></a>
 [Back to table of contents.](#top)
+
+<a name='ipresetptr'></a>
 ##ip/resetptr
 
 Url: `https://api.glesys.com/ip/resetptr`
@@ -180,4 +187,6 @@ Optional arguments: None
 Description: Resets PTR to default value
 
 Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/resetptr/`
+
+[Back to table of contents.](#top)
 

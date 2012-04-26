@@ -1,7 +1,7 @@
 #domain module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [list](#domainlist)
 1. [add](#domainadd)
@@ -15,7 +15,6 @@
 
 
 <a name='domainlist'></a>
-[Back to table of contents.](#top)
 ##domain/list
 
 Url: `https://api.glesys.com/domain/list`
@@ -31,8 +30,9 @@ Description: Get a list of all domains on this account. The glesysnameserver-ite
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/list/`
 
-<a name='domainadd'></a>
 [Back to table of contents.](#top)
+
+<a name='domainadd'></a>
 ##domain/add
 
 Url: `https://api.glesys.com/domain/add`
@@ -48,8 +48,9 @@ Description: Add a domain to our dns-system. Some default records will be create
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/add/`
 
-<a name='domaindetails'></a>
 [Back to table of contents.](#top)
+
+<a name='domaindetails'></a>
 ##domain/details
 
 Url: `https://api.glesys.com/domain/details`
@@ -64,8 +65,9 @@ Description: TODO
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
 
-<a name='domainedit'></a>
 [Back to table of contents.](#top)
+
+<a name='domainedit'></a>
 ##domain/edit
 
 Url: `https://api.glesys.com/domain/edit`
@@ -80,8 +82,9 @@ Description: edit soa for a domain in our dns-system
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/edit/`
 
-<a name='domaindelete'></a>
 [Back to table of contents.](#top)
+
+<a name='domaindelete'></a>
 ##domain/delete
 
 Url: `https://api.glesys.com/domain/delete`
@@ -96,8 +99,9 @@ Description: Delete a domain from the dns system
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/delete/`
 
-<a name='domainupdaterecord'></a>
 [Back to table of contents.](#top)
+
+<a name='domainupdaterecord'></a>
 ##domain/updaterecord
 
 Url: `https://api.glesys.com/domain/updaterecord`
@@ -112,8 +116,9 @@ Description: Update a records dns information
 
 Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/updaterecord/`
 
-<a name='domainlistrecords'></a>
 [Back to table of contents.](#top)
+
+<a name='domainlistrecords'></a>
 ##domain/listrecords
 
 Url: `https://api.glesys.com/domain/listrecords`
@@ -128,8 +133,9 @@ Description: List records for a given domain.
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/`
 
-<a name='domainaddrecord'></a>
 [Back to table of contents.](#top)
+
+<a name='domainaddrecord'></a>
 ##domain/addrecord
 
 Url: `https://api.glesys.com/domain/addrecord`
@@ -144,8 +150,9 @@ Description: TODO
 
 Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
 
-<a name='domaindeleterecord'></a>
 [Back to table of contents.](#top)
+
+<a name='domaindeleterecord'></a>
 ##domain/deleterecord
 
 Url: `https://api.glesys.com/domain/deleterecord`
@@ -159,4 +166,6 @@ Optional arguments: None
 Description: removes a dns record from a domain
 
 Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/`
+
+[Back to table of contents.](#top)
 

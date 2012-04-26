@@ -1,7 +1,7 @@
 #email module
 
 <a name='top'></a>
-[Back to module list](apimodules)
+[Back to module list](API-modules)
 
 1. [overview](#emailoverview)
 1. [list](#emaillist)
@@ -14,7 +14,6 @@
 
 
 <a name='emailoverview'></a>
-[Back to table of contents.](#top)
 ##email/overview
 
 Url: `https://api.glesys.com/email/overview`
@@ -29,8 +28,9 @@ Description: Returns a overview of all domains and count of emailaccounts and al
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/overview/`
 
-<a name='emaillist'></a>
 [Back to table of contents.](#top)
+
+<a name='emaillist'></a>
 ##email/list
 
 Url: `https://api.glesys.com/email/list`
@@ -48,8 +48,9 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/list/`
 
-<a name='emaileditaccount'></a>
 [Back to table of contents.](#top)
+
+<a name='emaileditaccount'></a>
 ##email/editaccount
 
 Url: `https://api.glesys.com/email/editaccount`
@@ -64,8 +65,9 @@ Description: TODO
 
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
 
-<a name='emaildelete'></a>
 [Back to table of contents.](#top)
+
+<a name='emaildelete'></a>
 ##email/delete
 
 Url: `https://api.glesys.com/email/delete`
@@ -80,8 +82,9 @@ Description: Delete an email-account or alias.
 
 Example: `curl -X POST -d email=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/delete/`
 
-<a name='emailcreateaccount'></a>
 [Back to table of contents.](#top)
+
+<a name='emailcreateaccount'></a>
 ##email/createaccount
 
 Url: `https://api.glesys.com/email/createaccount`
@@ -96,8 +99,9 @@ Description: Create an email account.
 
 Example: `curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createaccount/`
 
-<a name='emailquota'></a>
 [Back to table of contents.](#top)
+
+<a name='emailquota'></a>
 ##email/quota
 
 Url: `https://api.glesys.com/email/quota`
@@ -112,8 +116,9 @@ Description: Gets quota information about an account. How much is being used and
 
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/quota/`
 
-<a name='emailcreatealias'></a>
 [Back to table of contents.](#top)
+
+<a name='emailcreatealias'></a>
 ##email/createalias
 
 Url: `https://api.glesys.com/email/createalias`
@@ -128,8 +133,9 @@ Description: Create an email alias.
 
 Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createalias/`
 
-<a name='emaileditalias'></a>
 [Back to table of contents.](#top)
+
+<a name='emaileditalias'></a>
 ##email/editalias
 
 Url: `https://api.glesys.com/email/editalias`
@@ -143,4 +149,6 @@ Optional arguments: None
 Description: Edit an email alias.
 
 Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editalias/`
+
+[Back to table of contents.](#top)
 
