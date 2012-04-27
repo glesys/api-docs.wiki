@@ -1,4 +1,6 @@
-#Full API Documentation\n##server
+#Full API Documentation
+
+##server
 
 1. [list](#serverlist)
 1. [details](#serverdetails)
