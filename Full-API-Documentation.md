@@ -1,4 +1,5 @@
-#server
+#Full API Documentation\n##server
+
 1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)
@@ -17,7 +18,9 @@
 1. [allowedarguments](#serverallowedarguments)
 1. [resourceusage](#serverresourceusage)
 1. [costs](#servercosts)
-#ip
+
+##ip
+
 1. [listfree](#iplistfree)
 1. [listown](#iplistown)
 1. [details](#ipdetails)
@@ -27,7 +30,9 @@
 1. [remove](#ipremove)
 1. [setptr](#ipsetptr)
 1. [resetptr](#ipresetptr)
-#domain
+
+##domain
+
 1. [list](#domainlist)
 1. [add](#domainadd)
 1. [details](#domaindetails)
@@ -37,7 +42,9 @@
 1. [listrecords](#domainlistrecords)
 1. [addrecord](#domainaddrecord)
 1. [deleterecord](#domaindeleterecord)
-#archive
+
+##archive
+
 1. [details](#archivedetails)
 1. [delete](#archivedelete)
 1. [list](#archivelist)
@@ -45,7 +52,9 @@
 1. [changepassword](#archivechangepassword)
 1. [resize](#archiveresize)
 1. [allowedarguments](#archiveallowedarguments)
-#email
+
+##email
+
 1. [overview](#emailoverview)
 1. [list](#emaillist)
 1. [editaccount](#emaileditaccount)
@@ -54,29 +63,42 @@
 1. [quota](#emailquota)
 1. [createalias](#emailcreatealias)
 1. [editalias](#emaileditalias)
-#invoice
+
+##invoice
+
 1. [settings](#invoicesettings)
 1. [billingperiod](#invoicebillingperiod)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
-#changelog
+
+##changelog
+
 1. [api](#changelogapi)
 1. [controlpanel](#changelogcontrolpanel)
-#customer
+
+##customer
+
 1. [contactinfo](#customercontactinfo)
-#livechat
+
+##livechat
+
 1. [newsession](#livechatnewsession)
 1. [getmessages](#livechatgetmessages)
 1. [closesession](#livechatclosesession)
 1. [postmessage](#livechatpostmessage)
 1. [status](#livechatstatus)
 1. [sessioninfo](#livechatsessioninfo)
-#account
+
+##account
+
 1. [changepassword](#accountchangepassword)
 1. [info](#accountinfo)
-#paymentcard
+
+##paymentcard
+
 1. [list](#paymentcardlist)
+
 #server module
 
 <a name='serverlist'></a>
