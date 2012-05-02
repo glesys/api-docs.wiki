@@ -11,7 +11,7 @@
 
 Url: `https://api.glesys.com/paymentcard/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 

@@ -11,7 +11,7 @@
 
 Url: `https://api.glesys.com/customer/contactinfo`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: None
 

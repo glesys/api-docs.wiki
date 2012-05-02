@@ -18,7 +18,7 @@
 
 Url: `https://api.glesys.com/email/overview`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -35,7 +35,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/ove
 
 Url: `https://api.glesys.com/email/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***domainname***
 
@@ -55,7 +55,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/email/editaccount`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***emailaccount***
 
@@ -72,7 +72,7 @@ Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://a
 
 Url: `https://api.glesys.com/email/delete`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***email***
 
@@ -89,7 +89,7 @@ Example: `curl -X POST -d email=[data] -k --basic -u :[API-KEY] https://api.gles
 
 Url: `https://api.glesys.com/email/createaccount`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***emailaccount*** , ***password***
 
@@ -106,7 +106,7 @@ Example: `curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[AP
 
 Url: `https://api.glesys.com/email/quota`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***emailaccount***
 
@@ -123,7 +123,7 @@ Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://a
 
 Url: `https://api.glesys.com/email/createalias`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***emailalias*** , ***goto***
 
@@ -140,7 +140,7 @@ Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY]
 
 Url: `https://api.glesys.com/email/editalias`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***emailalias*** , ***goto***
 

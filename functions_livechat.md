@@ -16,7 +16,7 @@
 
 Url: `https://api.glesys.com/livechat/newsession`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***name***
 
@@ -39,7 +39,7 @@ Example: `curl -X POST -d name=[data] -k --basic -u :[API-KEY] https://api.glesy
 
 Url: `https://api.glesys.com/livechat/getmessages`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***sessionid*** , ***sessionkey***
 
@@ -58,7 +58,7 @@ Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API
 
 Url: `https://api.glesys.com/livechat/closesession`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***sessionid*** , ***sessionkey***
 
@@ -75,7 +75,7 @@ Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API
 
 Url: `https://api.glesys.com/livechat/postmessage`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***sessionid*** , ***sessionkey*** , ***message***
 
@@ -92,7 +92,7 @@ Example: `curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k -
 
 Url: `https://api.glesys.com/livechat/status`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -109,7 +109,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/livechat/
 
 Url: `https://api.glesys.com/livechat/sessioninfo`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***sessionid*** , ***sessionkey***
 

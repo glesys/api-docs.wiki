@@ -19,7 +19,7 @@
 
 Url: `https://api.glesys.com/ip/listfree`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***ipversion*** , ***datacenter*** , ***platform***
 
@@ -37,7 +37,7 @@ Example: `curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k 
 
 Url: `https://api.glesys.com/ip/listown`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -57,7 +57,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listow
 
 Url: `https://api.glesys.com/ip/details`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***ipaddress***
 
@@ -76,7 +76,7 @@ Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.
 
 Url: `https://api.glesys.com/ip/take`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***ipaddress***
 
@@ -96,7 +96,7 @@ Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.
 
 Url: `https://api.glesys.com/ip/release`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***ipaddress***
 
@@ -116,7 +116,7 @@ Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.
 
 Url: `https://api.glesys.com/ip/add`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***ipaddress***
 
@@ -140,7 +140,7 @@ Example: `curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-K
 
 Url: `https://api.glesys.com/ip/remove`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***ipaddress***
 
@@ -161,7 +161,7 @@ Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.
 
 Url: `https://api.glesys.com/ip/setptr`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***ipaddress*** , ***data***
 
@@ -178,7 +178,7 @@ Example: `curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] 
 
 Url: `https://api.glesys.com/ip/resetptr`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***ipaddress***
 

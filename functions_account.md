@@ -12,7 +12,7 @@
 
 Url: `https://api.glesys.com/account/changepassword`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***password***
 
@@ -29,7 +29,7 @@ Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/account/info`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 

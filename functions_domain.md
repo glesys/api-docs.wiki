@@ -19,7 +19,7 @@
 
 Url: `https://api.glesys.com/domain/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -37,7 +37,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/li
 
 Url: `https://api.glesys.com/domain/add`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
@@ -55,7 +55,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/domain/details`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***domainname***
 
@@ -72,7 +72,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/domain/edit`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
@@ -89,7 +89,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/domain/delete`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
@@ -106,7 +106,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/domain/updaterecord`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***recordid***
 
@@ -123,7 +123,7 @@ Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/domain/listrecords`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
@@ -140,7 +140,7 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 Url: `https://api.glesys.com/domain/addrecord`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
 
@@ -157,7 +157,7 @@ Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] 
 
 Url: `https://api.glesys.com/domain/deleterecord`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***recordid***
 

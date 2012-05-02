@@ -17,7 +17,7 @@
 
 Url: `https://api.glesys.com/archive/details`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***username***
 
@@ -34,7 +34,7 @@ Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/archive/delete`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***username***
 
@@ -51,7 +51,7 @@ Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/archive/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -68,7 +68,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/l
 
 Url: `https://api.glesys.com/archive/create`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***username*** , ***password*** , ***size***
 
@@ -85,7 +85,7 @@ Example: `curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic
 
 Url: `https://api.glesys.com/archive/changepassword`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***username*** , ***password***
 
@@ -102,7 +102,7 @@ Example: `curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KE
 
 Url: `https://api.glesys.com/archive/resize`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***username*** , ***size***
 
@@ -122,7 +122,7 @@ Example: `curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] h
 
 Url: `https://api.glesys.com/archive/allowedarguments`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 

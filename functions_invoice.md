@@ -15,7 +15,7 @@
 
 Url: `https://api.glesys.com/invoice/settings`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: None
 
@@ -32,7 +32,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/s
 
 Url: `https://api.glesys.com/invoice/billingperiod`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: None
 
@@ -49,7 +49,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/b
 
 Url: `https://api.glesys.com/invoice/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -66,7 +66,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/l
 
 Url: `https://api.glesys.com/invoice/next`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -84,7 +84,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/n
 
 Url: `https://api.glesys.com/invoice/paymenthistory`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 

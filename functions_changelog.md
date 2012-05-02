@@ -12,7 +12,7 @@
 
 Url: `https://api.glesys.com/changelog/api`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -29,7 +29,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog
 
 Url: `https://api.glesys.com/changelog/controlpanel`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 

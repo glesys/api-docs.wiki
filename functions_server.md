@@ -28,7 +28,7 @@
 
 Url: `https://api.glesys.com/server/list`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -45,7 +45,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/li
 
 Url: `https://api.glesys.com/server/details`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
@@ -63,7 +63,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/status`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
@@ -83,7 +83,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/reboot`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
@@ -100,7 +100,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/stop`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
@@ -117,7 +117,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/start`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
@@ -134,7 +134,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/create`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword*** , ***transfer***
 
@@ -154,7 +154,7 @@ Example: `curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&temp
 
 Url: `https://api.glesys.com/server/destroy`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***keepip***
 
@@ -173,7 +173,7 @@ Example: `curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u :[API-KEY]
 
 Url: `https://api.glesys.com/server/edit`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
@@ -192,7 +192,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/clone`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***hostname***
 
@@ -214,7 +214,7 @@ Example: `curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u :[API-KE
 
 Url: `https://api.glesys.com/server/limits`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
@@ -235,7 +235,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/resetlimit`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***type***
 
@@ -254,7 +254,7 @@ Example: `curl -X POST -d serverid=[data]&type=[data] -k --basic -u :[API-KEY] h
 
 Url: `https://api.glesys.com/server/console`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
@@ -274,7 +274,7 @@ Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.g
 
 Url: `https://api.glesys.com/server/resetpassword`
 
-Method: Only Https POST
+Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***rootpassword***
 
@@ -291,7 +291,7 @@ Example: `curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u :[AP
 
 Url: `https://api.glesys.com/server/templates`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -310,7 +310,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/te
 
 Url: `https://api.glesys.com/server/allowedarguments`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
@@ -328,7 +328,7 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/al
 
 Url: `https://api.glesys.com/server/resourceusage`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid*** , ***resource*** , ***resolution***
 
@@ -345,7 +345,7 @@ Example: `curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k -
 
 Url: `https://api.glesys.com/server/costs`
 
-Method: Both Https POST and GET
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
