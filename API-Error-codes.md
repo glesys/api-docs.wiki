@@ -1,0 +1,78 @@
+#API Error codes
+
+## Generic
+* 200 - OK
+* 400 - Bad request (invalid input)
+* 419 - This function can only be executed with an CL-account
+* 405 - Not Allowed (managed server)
+* 500 - Internal Server Error
+
+## 6XX - server.php
+* 601 - server/details, could not get server details
+* 602 - server/status, uptime not supported for xen server
+* 603 - server/create, no payment card
+* 604 - server/create, not allowed to create more server.
+* 605 - server/create, failed to create server
+* 606 - server/delete, failed to delete server
+* 607 - server/edit, hostname not unique
+* 608 - server/edit, apply changes failed
+* 609 - server.php/private/checkTemplateLimits, unknown template
+* 610 - server.php/private/checkTemplateLimits, invalid disk size
+* 611 - server.php/private/checkTemplateLimits, invalid memory size
+* 612 - server/clone, cloning not supported on this platform.
+* 613 - server/clone, failed to create clone
+* 614 - server/limits, not supported on this platform
+* 615 - server/resetlimit, not supported on this platform
+* 616 - server/resetpassword, only supported on OpenVZ
+* 617 - server/edit, not enough free memory on hypervisor to allow upgrade
+* 618 - server/edit + server/create, limitation because of api test account
+* 619 - server/* HnConnectionException
+* 620 - server/console, server not started
+* 621 - server , could not find server on serverplatform
+
+## 7XX - ip.php
+* 701 - ip/details,
+* 702 - ip/take, unable to assign ip to account
+* 703 - ip/release, unable to release ip from account
+* 704 - ip/add, ip not on account
+* 705 - ip/add, ip already assigned to server
+* 706 - ip/add, ip is not on the same platform as this server
+* 707 - ip/add, ip is not in the same datacenter as this server
+* 708 - ip/add, Failed to add ip to server! Contact support@glesys.se
+* 709 - ip/add, Unable to add ip to stopped vz-server.
+* 710 - ip/remove, Unable to remove ip from stopped vz-server.
+* 711 - ip/remove, Unable to remove ip from server (förmodligen inte tilldelad till server)
+
+## 8XX - archive.php
+* 801 - archive/list, could not list all archives for this account.
+* 802 - archive/details, could not find this user on this account.
+* 803 - archive/create, could not create archive
+* 804 - archive/delete, could not delete archive
+* 805 - archive/changepassword, could not change password for archive user
+* 806 - archive/resize, could not resize volume
+
+## 9XX - domain.php
+* 901 - domain/updaterecord, unable to locate zone.
+
+## 10XX - email.php
+* 1001 - email/list - unable to account or alias matching filter
+* 1002 - email/createalias - error when creating alias
+* 1003 - email/createaccount - error when creating account
+* 1004 - email/editalias  - error when editing alias
+* 1005 - email/quota - could not get quota for account
+
+## 11XX - livechat
+* 1101 - unable to post livechat message
+* 1102 - unable to validate livechat session
+* 1103 - unable to get livechat messages
+* 1104 - unable to close livechat session
+* 1105 - unable to create new session
+* 1106 - livechat is currently closed
+* 1107 - this session is no longer active
+* 1108 - unable to get sessioninfo
+
+## 12XX - invoice
+* 1201 - snailmail is only available to sweden, norway, finland and denmark
+* 1202 - Unable to contact the database of this country to validate vat number.
+* 1203 - Unable to validate VAT number against European Commissions database.
+* 1204 - You are not allowed to change the billing period of this account.
