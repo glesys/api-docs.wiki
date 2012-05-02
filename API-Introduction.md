@@ -50,7 +50,7 @@ The <a href="api.php?a=apikeys">API keys page</a> is where you can create new
         API keys. Each key has a list of allowed hosts. Only these hosts are allowed
         to use this key. You can supply an IP address, an IP range or a host name.
 
-Examples:
+_Examples:_
 
     192.0.2.7 
     192.0.2.0/24
