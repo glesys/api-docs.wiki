@@ -947,7 +947,7 @@ Required arguments: ***emailaccount***
 
 Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage***
 
-Description: TODO
+Description: Edit an email account and change things like quota, password and autoresponse
 
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
 
