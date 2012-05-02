@@ -61,7 +61,7 @@ Required arguments: ***domainname***
 
 Optional arguments: None
 
-Description: TODO
+Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
 
@@ -146,7 +146,7 @@ Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
 
 Optional arguments: ***ttl***
 
-Description: TODO
+Description: Adds a dns record to a domain
 
 Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
 

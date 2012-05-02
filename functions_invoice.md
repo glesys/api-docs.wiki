@@ -38,7 +38,9 @@ Required arguments: None
 
 Optional arguments: ***account*** , ***interval***
 
-Description: TODO
+Description: Change the billing period of this account or another account on this customer. 
+        You can choose between 1 or 3 months. Not all customers are allowed to change their billing period. 
+        The limit mainly applies to new customers.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
 
@@ -90,7 +92,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: List payments made by this customer.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
 

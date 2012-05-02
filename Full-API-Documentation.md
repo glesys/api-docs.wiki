@@ -431,7 +431,7 @@ Required arguments: ***serverid***
 
 Optional arguments: None
 
-Description: TODO
+Description: List all costs for this server such as cpu-, memory-, license- and managed hosting-costs and more.
 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
 
@@ -664,7 +664,7 @@ Required arguments: ***domainname***
 
 Optional arguments: None
 
-Description: TODO
+Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
 
@@ -749,7 +749,7 @@ Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
 
 Optional arguments: ***ttl***
 
-Description: TODO
+Description: Adds a dns record to a domain
 
 Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
 
@@ -1068,7 +1068,9 @@ Required arguments: None
 
 Optional arguments: ***account*** , ***interval***
 
-Description: TODO
+Description: Change the billing period of this account or another account on this customer. 
+        You can choose between 1 or 3 months. Not all customers are allowed to change their billing period. 
+        The limit mainly applies to new customers.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
 
@@ -1120,7 +1122,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: List payments made by this customer.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
 
@@ -1307,7 +1309,7 @@ Required arguments: ***password***
 
 Optional arguments: None
 
-Description: TODO
+Description: Change the password for this account.
 
 Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/`
 

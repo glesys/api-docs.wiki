@@ -351,7 +351,7 @@ Required arguments: ***serverid***
 
 Optional arguments: None
 
-Description: TODO
+Description: List all costs for this server such as cpu-, memory-, license- and managed hosting-costs and more.
 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
 

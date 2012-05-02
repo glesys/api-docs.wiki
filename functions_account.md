@@ -18,7 +18,7 @@ Required arguments: ***password***
 
 Optional arguments: None
 
-Description: TODO
+Description: Change the password for this account.
 
 Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/`
 
