@@ -77,3 +77,4 @@
 * 1203 - Unable to validate VAT number against European Commissions database.
 * 1204 - You are not allowed to change the billing period of this account.
 * 1205 - Invalid invoice number
+* 1206 - Could not find invoice on this customernumber
