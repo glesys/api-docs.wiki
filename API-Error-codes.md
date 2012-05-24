@@ -78,3 +78,4 @@
 * 1204 - You are not allowed to change the billing period of this account.
 * 1205 - Invalid invoice number
 * 1206 - Invalid payment card
+* 1207 - Card payment error
