@@ -29,6 +29,7 @@
 * 619 - server/* HnConnectionException
 * 620 - server/console, server not started
 * 621 - server , could not find server on serverplatform
+* 622 - server/create, Could not create server. Maintenance.
 
 ## 7XX - ip.php
 * 701 - ip/details,
