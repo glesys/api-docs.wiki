@@ -7,7 +7,7 @@
 * 405 - Not Allowed (managed server)
 * 500 - Internal Server Error
 
-## 6XX - server.php
+## 6XX - server
 * 601 - server/details, could not get server details
 * 602 - server/status, uptime not supported for xen server
 * 603 - server/create, no payment card
@@ -31,7 +31,7 @@
 * 621 - server , could not find server on serverplatform
 * 622 - server/create, Could not create server. Maintenance.
 
-## 7XX - ip.php
+## 7XX - ip
 * 701 - ip/details,
 * 702 - ip/take, unable to assign ip to account
 * 703 - ip/release, unable to release ip from account
@@ -44,7 +44,7 @@
 * 710 - ip/remove, Unable to remove ip from stopped vz-server.
 * 711 - ip/remove, Unable to remove ip from server (förmodligen inte tilldelad till server)
 
-## 8XX - archive.php
+## 8XX - archive
 * 801 - archive/list, could not list all archives for this account.
 * 802 - archive/details, could not find this user on this account.
 * 803 - archive/create, could not create archive
@@ -52,10 +52,10 @@
 * 805 - archive/changepassword, could not change password for archive user
 * 806 - archive/resize, could not resize volume
 
-## 9XX - domain.php
+## 9XX - domain
 * 901 - domain/updaterecord, unable to locate zone.
 
-## 10XX - email.php
+## 10XX - email
 * 1001 - email/list - unable to account or alias matching filter
 * 1002 - email/createalias - error when creating alias
 * 1003 - email/createaccount - error when creating account
@@ -72,7 +72,7 @@
 * 1107 - this session is no longer active
 * 1108 - unable to get sessioninfo
 
-## 12XX - invoice
+## 12XX - invoice / paymentcard
 * 1201 - snailmail is only available to sweden, norway, finland and denmark
 * 1202 - Unable to contact the database of this country to validate vat number.
 * 1203 - Unable to validate VAT number against European Commissions database.
