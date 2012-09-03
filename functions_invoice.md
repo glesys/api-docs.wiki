@@ -3,29 +3,13 @@
 <a name='top'></a>
 [Back to module list](API-modules)
 
-1. [settings](#invoicesettings)
 1. [billingperiod](#invoicebillingperiod)
+1. [settings](#invoicesettings)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
+1. [paybycard](#invoicepaybycard)
 
-
-<a name='invoicesettings'></a>
-##invoice/settings
-
-Url: `https://api.glesys.com/invoice/settings`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
-
-Description: Change invoice method and invoice email address.
-
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
-
-[Back to table of contents.](#top)
 
 <a name='invoicebillingperiod'></a>
 ##invoice/billingperiod
@@ -43,6 +27,23 @@ Description: Change the billing period of this account or another account on thi
         The limit mainly applies to new customers.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
+
+[Back to table of contents.](#top)
+
+<a name='invoicesettings'></a>
+##invoice/settings
+
+Url: `https://api.glesys.com/invoice/settings`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
+
+Description: Change invoice method and invoice email address.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
 
 [Back to table of contents.](#top)
 
@@ -95,6 +96,23 @@ Optional arguments: None
 Description: List payments made by this customer.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
+
+[Back to table of contents.](#top)
+
+<a name='invoicepaybycard'></a>
+##invoice/paybycard
+
+Url: `https://api.glesys.com/invoice/paybycard`
+
+Method: Only Https **POST**
+
+Required arguments: ***invoicenumbers*** , ***paymentcardid***
+
+Optional arguments: None
+
+Description: Pay one (or more) invoices with an payment card
+
+Example: `curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/`
 
 [Back to table of contents.](#top)
 

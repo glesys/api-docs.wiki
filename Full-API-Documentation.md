@@ -47,6 +47,14 @@
 
 ##archive
 
+1. [details](#archivedetails)
+1. [delete](#archivedelete)
+1. [list](#archivelist)
+1. [create](#archivecreate)
+1. [changepassword](#archivechangepassword)
+1. [resize](#archiveresize)
+1. [changedescription](#archivechangedescription)
+1. [allowedarguments](#archiveallowedarguments)
 
 ##email
 
@@ -61,11 +69,12 @@
 
 ##invoice
 
-1. [settings](#invoicesettings)
 1. [billingperiod](#invoicebillingperiod)
+1. [settings](#invoicesettings)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
+1. [paybycard](#invoicepaybycard)
 
 ##changelog
 
@@ -93,6 +102,9 @@
 ##paymentcard
 
 1. [list](#paymentcardlist)
+1. [delete](#paymentcarddelete)
+1. [edit](#paymentcardedit)
+1. [add](#paymentcardadd)
 
 #server module
 
@@ -767,6 +779,146 @@ Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.g
 
 #archive module
 
+<a name='archivedetails'></a>
+##archive/details
+
+Url: `https://api.glesys.com/archive/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***username***
+
+Optional arguments: None
+
+Description: Get detailed information about an archive volume.
+
+Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/details/`
+
+[Back to table of contents.](#top)
+
+<a name='archivedelete'></a>
+##archive/delete
+
+Url: `https://api.glesys.com/archive/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***username***
+
+Optional arguments: None
+
+Description: Delete a archive volume. All files on the volume 
+
+Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/delete/`
+
+[Back to table of contents.](#top)
+
+<a name='archivelist'></a>
+##archive/list
+
+Url: `https://api.glesys.com/archive/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists all active disks on this account.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/list/`
+
+[Back to table of contents.](#top)
+
+<a name='archivecreate'></a>
+##archive/create
+
+Url: `https://api.glesys.com/archive/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***password*** , ***size***
+
+Optional arguments: None
+
+Description: Create a new backup volume. Size is in gigabytes.
+
+Example: `curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/create/`
+
+[Back to table of contents.](#top)
+
+<a name='archivechangepassword'></a>
+##archive/changepassword
+
+Url: `https://api.glesys.com/archive/changepassword`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***password***
+
+Optional arguments: None
+
+Description: Change the password for an archive user.
+
+Example: `curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changepassword/`
+
+[Back to table of contents.](#top)
+
+<a name='archiveresize'></a>
+##archive/resize
+
+Url: `https://api.glesys.com/archive/resize`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***size***
+
+Optional arguments: None
+
+Description: Resize an archive volume. It is only 
+        possible to upgrade the size of the disk. Downgrading is currently
+        not supported. If you need to downgrade, please create a new volume
+        and transfer all data to the new volume. Then delete the old volume.
+
+Example: `curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/resize/`
+
+[Back to table of contents.](#top)
+
+<a name='archivechangedescription'></a>
+##archive/changedescription
+
+Url: `https://api.glesys.com/archive/changedescription`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***description***
+
+Optional arguments: None
+
+Description: Change the description of an archive.
+
+Example: `curl -X POST -d username=[data]&description=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changedescription/`
+
+[Back to table of contents.](#top)
+
+<a name='archiveallowedarguments'></a>
+##archive/allowedarguments
+
+Url: `https://api.glesys.com/archive/allowedarguments`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists the allowed arguments for some
+        of the functions in this module such as archivesize.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/allowedarguments/`
+
+[Back to table of contents.](#top)
+
 #email module
 
 <a name='emailoverview'></a>
@@ -910,23 +1062,6 @@ Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY]
 
 #invoice module
 
-<a name='invoicesettings'></a>
-##invoice/settings
-
-Url: `https://api.glesys.com/invoice/settings`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
-
-Description: Change invoice method and invoice email address.
-
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
-
-[Back to table of contents.](#top)
-
 <a name='invoicebillingperiod'></a>
 ##invoice/billingperiod
 
@@ -943,6 +1078,23 @@ Description: Change the billing period of this account or another account on thi
         The limit mainly applies to new customers.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
+
+[Back to table of contents.](#top)
+
+<a name='invoicesettings'></a>
+##invoice/settings
+
+Url: `https://api.glesys.com/invoice/settings`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
+
+Description: Change invoice method and invoice email address.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
 
 [Back to table of contents.](#top)
 
@@ -995,6 +1147,23 @@ Optional arguments: None
 Description: List payments made by this customer.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
+
+[Back to table of contents.](#top)
+
+<a name='invoicepaybycard'></a>
+##invoice/paybycard
+
+Url: `https://api.glesys.com/invoice/paybycard`
+
+Method: Only Https **POST**
+
+Required arguments: ***invoicenumbers*** , ***paymentcardid***
+
+Optional arguments: None
+
+Description: Pay one (or more) invoices with an payment card
+
+Example: `curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/`
 
 [Back to table of contents.](#top)
 
@@ -1218,6 +1387,57 @@ Optional arguments: None
 Description: List paymentcards.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/list/`
+
+[Back to table of contents.](#top)
+
+<a name='paymentcarddelete'></a>
+##paymentcard/delete
+
+Url: `https://api.glesys.com/paymentcard/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***paymentcardid***
+
+Optional arguments: None
+
+Description: Remove a paymentcard from GleSYS systems.
+
+Example: `curl -X POST -d paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/delete/`
+
+[Back to table of contents.](#top)
+
+<a name='paymentcardedit'></a>
+##paymentcard/edit
+
+Url: `https://api.glesys.com/paymentcard/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***paymentcardid***
+
+Optional arguments: ***description*** , ***sort*** , ***autodebit***
+
+Description: Edit the description, autodebit and sort of an payment card.
+
+Example: `curl -X POST -d paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/edit/`
+
+[Back to table of contents.](#top)
+
+<a name='paymentcardadd'></a>
+##paymentcard/add
+
+Url: `https://api.glesys.com/paymentcard/add`
+
+Method: Only Https **POST**
+
+Required arguments: ***description*** , ***language***
+
+Optional arguments: None
+
+Description: Get an url that needs to be visited to add a new payment card.
+
+Example: `curl -X POST -d description=[data]&language=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/add/`
 
 [Back to table of contents.](#top)
 
