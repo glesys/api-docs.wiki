@@ -80,3 +80,6 @@
 * 1205 - Invalid invoice number
 * 1206 - Invalid payment card
 * 1207 - Card payment error
+
+## 13XX - glera
+* 1301 - unable to find user
