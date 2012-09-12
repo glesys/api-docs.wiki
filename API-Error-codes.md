@@ -83,4 +83,5 @@
 
 ## 13XX - glera
 * 1301 - unable to find user
-* 1302 - createuser - user already exists
+* 1302 - glera/createuser - user already exists
+* 1303 - glera/createvhost - vhost already exists
