@@ -86,3 +86,4 @@
 * 1302 - glera/createuser - user already exists
 * 1303 - glera/createvhost - vhost already exists
 * 1304 - unable to find vhost
+* 1305 - cannot find this ip on this server
