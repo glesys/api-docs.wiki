@@ -80,6 +80,8 @@
 * 1205 - Invalid invoice number
 * 1206 - Invalid payment card
 * 1207 - Card payment error
+* 1208 - Invoice already payed.
+* 1209 - Other ongoing payments on this account is preventing this payment from taking place. Please try again later.
 
 ## 13XX - glera
 * 1301 - unable to find user
