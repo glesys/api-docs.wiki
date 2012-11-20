@@ -61,7 +61,7 @@ Required arguments: ***emailaccount***
 
 Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage***
 
-Description: Edit an email account and change things like quota, password and autoresponse
+Description: Edit an email account and change things like quota, password, autoresponse and antispam level. Allowed values for antispam is 0-5.
 
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
 
@@ -95,7 +95,7 @@ Required arguments: ***emailaccount*** , ***password***
 
 Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage***
 
-Description: Create an email account.
+Description: Create an email account. Allowed values for antispam is 0-5.
 
 Example: `curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createaccount/`
 
