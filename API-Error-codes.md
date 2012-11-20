@@ -82,6 +82,8 @@
 * 1207 - Card payment error
 * 1208 - Invoice already payed.
 * 1209 - Other ongoing payments on this account is preventing this payment from taking place. Please try again later.
+* 1210 - Invoice validation error
+* 1211 - Paypal error
 
 ## 13XX - glera
 * 1301 - unable to find user
