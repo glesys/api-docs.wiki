@@ -75,6 +75,7 @@
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
 1. [paybycard](#invoicepaybycard)
+1. [paybypaypal](#invoicepaybypaypal)
 
 ##changelog
 
@@ -1164,6 +1165,23 @@ Optional arguments: None
 Description: Pay one (or more) invoices with an payment card
 
 Example: `curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/`
+
+[Back to table of contents.](#top)
+
+<a name='invoicepaybypaypal'></a>
+##invoice/paybypaypal
+
+Url: `https://api.glesys.com/invoice/paybypaypal`
+
+Method: Only Https **POST**
+
+Required arguments: ***invoicenumbers***
+
+Optional arguments: None
+
+Description: Pay one (or more) invoices with paypal
+
+Example: `curl -X POST -d invoicenumbers=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybypaypal/`
 
 [Back to table of contents.](#top)
 
