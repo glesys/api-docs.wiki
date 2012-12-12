@@ -59,6 +59,7 @@
 ##email
 
 1. [overview](#emailoverview)
+1. [globalquota](#emailglobalquota)
 1. [list](#emaillist)
 1. [editaccount](#emaileditaccount)
 1. [delete](#emaildelete)
@@ -939,6 +940,23 @@ Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/ove
 
 [Back to table of contents.](#top)
 
+<a name='emailglobalquota'></a>
+##email/globalquota
+
+Url: `https://api.glesys.com/email/globalquota`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***globalquota***
+
+Description: Enables the user to set and get the global quota. The global quota is the total amount of space that is allowed to be allocated to email accounts. The globalquota argument should be in MB.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/globalquota/`
+
+[Back to table of contents.](#top)
+
 <a name='emaillist'></a>
 ##email/list
 
@@ -968,9 +986,9 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota***
 
-Description: Edit an email account and change things like quota, password, autoresponse and antispam level. Allowed values for antispam is 0-5.
+Description: Edit an email account and change things like quota, password, autoresponse and antispam level. Allowed values for antispam is 0-5. Quota is in MB.
 
 Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
 
