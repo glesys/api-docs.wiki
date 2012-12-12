@@ -61,6 +61,7 @@
 * 1003 - email/createaccount - error when creating account
 * 1004 - email/editalias  - error when editing alias
 * 1005 - email/quota - could not get quota for account
+* 1006 - email/editaccount + email/createaccount - error setting quota
 
 ## 11XX - livechat
 * 1101 - unable to post livechat message
