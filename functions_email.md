@@ -111,7 +111,7 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount*** , ***password***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota***
 
 Description: Create an email account. Allowed values for antispam is 0-5.
 
