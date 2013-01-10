@@ -28,7 +28,7 @@ Please let us know if you find any bugs or if you have any
 suggestions on how we can improve our API or our Control Panel.
 
 We are also looking for examples that we can publish under 
-<a href="api.php?a=examples"> Examples</a>. It can be anything 
+<a href="https://github.com/GleSYS/API"> Examples</a>. It can be anything 
 from a one-liner to an full-fledged control panel. Please send
 any examples, feedback or suggestions to 
 <a href="support@glesys.se">support@glesys.se</a>.
@@ -38,7 +38,7 @@ There might be some good discounts in it for you!
 ##Preparations
 The first thing you need in order to access GleSYS API is an user name and an 
 API key. A new API key can be generated here in GleSYS Control Panel, 
-by going to the <a href="api.php?a=apikeys">API keys page</a>. 
+by going to the <a href="https://customer.glesys.com/#api/keys">API keys page</a>. 
 You should also go through the documentation available here on 
 customer.glesys.com.
 
@@ -46,7 +46,7 @@ The API section of this Control Panel contains the following subsections.
 
 <a name=keys>
 ###API keys
-The <a href="api.php?a=apikeys">API keys page</a> is where you can create new 
+The <a href="https://customer.glesys.com/#api/keys">API keys page</a> is where you can create new 
         API keys. Each key has a list of allowed hosts. Only these hosts are allowed
         to use this key. You can supply an IP address, an IP range or a host name.
 
@@ -67,7 +67,7 @@ this after you create the key in order for it to be useful.
 
 <a name=documentation>
 ###API documentation
-<a href="api.php?a=doc">Documentation for all API functions.</a> This is automatically generated
+<a href="https://github.com/GleSYS/API/wiki/API-Documentation">Documentation for all API functions.</a> This is automatically generated
 from an call to the API. That makes this documentation available 
 directly from the API. More information on how to access the
 documentation that way is available below in the 
@@ -85,7 +85,7 @@ This document.
 
 <a name=examples>
 ###Examples
-<a href="api.php?a=examples">On this page</a> we are trying to build a collection of examples that
+<a href="https://github.com/GleSYS/API">On this page</a> we are trying to build a collection of examples that
 you can use directly of modify to fit your needs. If you write a
 script that uses our API, please consider sharing it. 
 We reward examples with  discounts!
@@ -98,7 +98,7 @@ not all support GET. It is insecure to send passwords and other
 sensitive information in URLs so functions that need this type of
 information doesn't support GET. For a full list of functions and
 what methods they support go to the 
-<a href="api.php?a=doc">API Documentation</a>.
+<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation</a>.
 
 RESTful APIs often use the GET, POST, PUT and DELETE methods of
 the HTTP protocol. We think this would make our API overcomplicated.
@@ -133,14 +133,14 @@ available modules. If you make an request to an existing module but
 leave out the name of the function, you will get a list of all functions
 that is available in this module (ex: `https://api.glesys.se/server` ).
 The same information is also available on the 
-<a href="api.php?a=doc">API Documentation page</a>.
+<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation page</a>.
 
 <a name=arguments>
 ###Arguments
 Many of the functions also take arguments. Some of the arguments are required and
 some of them are optional. For a full list of arguments for each
 function, and which are required or optional, take a look at the
-<a href="api.php?a=doc">API Documentation</a>.
+<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation</a>.
         
 If you use the POST method the arguments should be provided in the body of
 the request. It could look like this:
@@ -213,7 +213,7 @@ XML is the standard format.
 <a name=curl>
 ###cURL
 To use cURL is probably the easiest way to test our API. Just visit the 
-<a href="api.php?a=doc">API documentation page</a> and copy the curl 
+<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API documentation page</a> and copy the curl 
 examples that are available for each of the functions. Just change 
 the user name, API key and set the parameters to real values and 
 run the command.
