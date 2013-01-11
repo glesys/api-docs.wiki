@@ -12,6 +12,7 @@
 1. [quota](#emailquota)
 1. [createalias](#emailcreatealias)
 1. [editalias](#emaileditalias)
+1. [costs](#emailcosts)
 
 
 <a name='emailoverview'></a>
@@ -167,6 +168,23 @@ Optional arguments: None
 Description: Edit an email alias.
 
 Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editalias/`
+
+[Back to table of contents.](#top)
+
+<a name='emailcosts'></a>
+##email/costs
+
+Url: `https://api.glesys.com/email/costs`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get email related costs and pricelists.
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/costs/`
 
 [Back to table of contents.](#top)
 
