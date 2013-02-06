@@ -54,6 +54,7 @@
 
 ## 9XX - domain
 * 901 - domain/updaterecord, unable to locate zone.
+* 902 - domain, could not find registrarinfo for domain
 
 ## 10XX - email
 * 1001 - email/list - unable to account or alias matching filter
