@@ -140,7 +140,7 @@ Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***temp
 
 Optional arguments: ***description*** , ***ip*** , ***ipv6***
 
-Description: Create a new virtual server. 
+Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
         instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you.
@@ -160,7 +160,7 @@ Required arguments: ***serverid*** , ***keepip***
 
 Optional arguments: None
 
-Description: Destroy a server and remove all files 
+Description: Destroy a server and remove all files
         on it. This change is final and cannot be undone. You will NOT
         be asked for confirmation.
 
@@ -179,8 +179,8 @@ Required arguments: ***serverid***
 
 Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***hostname*** , ***description***
 
-Description: Edit the configuration of a server. 
-        You can change such parameters as amount of cpu cores, memory, hdd and transfer. 
+Description: Edit the configuration of a server.
+        You can change such parameters as amount of cpu cores, memory, hdd and transfer.
         Most arguments are optional so you can change all, none or just a few of the parameters at a time.
 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/edit/`
@@ -200,7 +200,7 @@ Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***tran
 
 Description: Create an copy (clone) of another server.
         This copies all files on the server. It will not boot the clone when
-        the cloning is done. This has to be done manually. The ip-adresses 
+        the cloning is done. This has to be done manually. The ip-adresses
         are not moved from the original servers. The clone will not have any
         ip-address so if one is needed it should be added by the ip/add-function.
         Cloning is only supported on the OpenVZ-platform.
@@ -221,7 +221,7 @@ Required arguments: ***serverid***
 Optional arguments: None
 
 Description: Only for OpenVZ. Get the beancounter limits for a server.
-        The limits lets you know if you have exceeded any of the limits that are 
+        The limits lets you know if you have exceeded any of the limits that are
         set for your server. These are limitations such as allocated memory, open files and more.
         More information about the parameters returned by this function can be found at http://wiki.openvz.org/UBC .
         You can reset the failcount of a limit using the function server/resetlimit.
@@ -260,7 +260,7 @@ Required arguments: ***serverid***
 
 Optional arguments: None
 
-Description: Get all the connection information you 
+Description: Get all the connection information you
         need to be able to connect to an server with VNC. This gives you console
         access and could be useful if you have locked yourself out using a
         firewall, or in a number of other situations.
@@ -297,8 +297,8 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Get a list of all operating system 
-        templates that are available when creating a server using the 
+Description: Get a list of all operating system
+        templates that are available when creating a server using the
         server/create-function.
 
 Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/templates/`
