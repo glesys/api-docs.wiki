@@ -5,7 +5,9 @@
 
 1. [list](#domainlist)
 1. [add](#domainadd)
+1. [setautorenew](#domainsetautorenew)
 1. [details](#domaindetails)
+1. [available](#domainavailable)
 1. [edit](#domainedit)
 1. [delete](#domaindelete)
 1. [updaterecord](#domainupdaterecord)
@@ -50,6 +52,23 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 [Back to table of contents.](#top)
 
+<a name='domainsetautorenew'></a>
+##domain/setautorenew
+
+Url: `https://api.glesys.com/domain/setautorenew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***autorenew***
+
+Optional arguments: None
+
+Description: Activate/deactivate autorenewal for a domain.
+
+Example: `curl -X POST -d domainname=[data]&autorenew=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/setautorenew/`
+
+[Back to table of contents.](#top)
+
 <a name='domaindetails'></a>
 ##domain/details
 
@@ -64,6 +83,23 @@ Optional arguments: None
 Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
+
+[Back to table of contents.](#top)
+
+<a name='domainavailable'></a>
+##domain/available
+
+Url: `https://api.glesys.com/domain/available`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Checks if the domain is available for registration.
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/`
 
 [Back to table of contents.](#top)
 
