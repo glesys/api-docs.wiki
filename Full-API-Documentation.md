@@ -740,7 +740,7 @@ Required arguments: ***domainname***
 
 Optional arguments: None
 
-Description: List records for a given domain.
+Description: List records for a given domain. This information includes the recordid.
 
 Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/`
 
@@ -774,7 +774,7 @@ Required arguments: ***recordid***
 
 Optional arguments: None
 
-Description: removes a dns record from a domain
+Description: Removes a dns record from a domain. Get the recordid from domain/listrecords
 
 Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/`
 
