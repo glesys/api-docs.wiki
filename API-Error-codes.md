@@ -55,7 +55,7 @@
 ## 9XX - domain
 * 901 - domain/updaterecord, unable to locate zone.
 * 902 - domain, could not find registrarinfo for domain
-
+* 903 - domain, unsupported tld
 ## 10XX - email
 * 1001 - email/list - unable to account or alias matching filter
 * 1002 - email/createalias - error when creating alias
