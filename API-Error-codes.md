@@ -42,7 +42,7 @@
 * 708 - ip/add, Failed to add ip to server! Contact support@glesys.se
 * 709 - ip/add, Unable to add ip to stopped vz-server.
 * 710 - ip/remove, Unable to remove ip from stopped vz-server.
-* 711 - ip/remove, Unable to remove ip from server (förmodligen inte tilldelad till server)
+* 711 - ip/remove, Unable to remove ip from server (most likely not on a server)
 
 ## 8XX - archive
 * 801 - archive/list, could not list all archives for this account.
