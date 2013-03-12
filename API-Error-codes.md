@@ -57,6 +57,7 @@
 * 902 - domain, could not find registrarinfo for domain
 * 903 - domain, unsupported tld
 * 904 - domain/register, not allowed to register more domains
+* 905 - domain/delete, not allowed to delete domain invoiced by glesys that is not expired
 
 ## 10XX - email
 * 1001 - email/list - unable to account or alias matching filter
