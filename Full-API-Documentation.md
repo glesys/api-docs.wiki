@@ -37,9 +37,12 @@
 
 1. [list](#domainlist)
 1. [add](#domainadd)
+1. [register](#domainregister)
+1. [renew](#domainrenew)
 1. [setautorenew](#domainsetautorenew)
 1. [details](#domaindetails)
 1. [available](#domainavailable)
+1. [pricelist](#domainpricelist)
 1. [edit](#domainedit)
 1. [delete](#domaindelete)
 1. [updaterecord](#domainupdaterecord)
@@ -663,6 +666,40 @@ Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api
 
 [Back to table of contents.](#top)
 
+<a name='domainregister'></a>
+##domain/register
+
+Url: `https://api.glesys.com/domain/register`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+
+Optional arguments: ***fax***
+
+Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
+
+Example: `curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/register/`
+
+[Back to table of contents.](#top)
+
+<a name='domainrenew'></a>
+##domain/renew
+
+Url: `https://api.glesys.com/domain/renew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Renew a domain. The domain has to be added to the account first by calling domain/add. 
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/`
+
+[Back to table of contents.](#top)
+
 <a name='domainsetautorenew'></a>
 ##domain/setautorenew
 
@@ -704,13 +741,32 @@ Url: `https://api.glesys.com/domain/available`
 
 Method: Both Https **POST** and **GET**
 
-Required arguments: ***domainname***
+Required arguments: ***search***
 
 Optional arguments: None
 
-Description: Checks if the domain is available for registration.
+Description: Checks if the domain is available for registration. 
+        You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration. 
+        Example: example.com or example.
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/`
+Example: `curl -X POST -d search=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/`
+
+[Back to table of contents.](#top)
+
+<a name='domainpricelist'></a>
+##domain/pricelist
+
+Url: `https://api.glesys.com/domain/pricelist`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/pricelist/`
 
 [Back to table of contents.](#top)
 
