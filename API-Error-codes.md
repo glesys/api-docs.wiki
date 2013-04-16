@@ -97,4 +97,5 @@
 * 1303 - glera/createvhost - vhost already exists
 * 1304 - unable to find vhost
 * 1305 - cannot find this ip on this server
-* 1306 - invalid masteruser
+* 1306 - glera/createuser - invalid masteruser
+* 1309 - glera/createuser - invalid homedirectory
