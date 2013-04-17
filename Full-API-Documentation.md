@@ -690,13 +690,13 @@ Url: `https://api.glesys.com/domain/renew`
 
 Method: Only Https **POST**
 
-Required arguments: ***domainname***
+Required arguments: ***domainname*** , ***numyears***
 
 Optional arguments: None
 
 Description: Renew a domain. The domain has to be added to the account first by calling domain/add. 
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/`
+Example: `curl -X POST -d domainname=[data]&numyears=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/`
 
 [Back to table of contents.](#top)
 
