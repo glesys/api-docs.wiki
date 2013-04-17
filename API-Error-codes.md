@@ -99,4 +99,4 @@
 * 1304 - unable to find vhost
 * 1305 - cannot find this ip on this server
 * 1306 - glera/createuser - invalid masteruser
-* 1309 - glera/createuser - invalid homedirectory
+* 1307 - glera/createuser - invalid directory
