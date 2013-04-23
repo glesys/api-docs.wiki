@@ -3,6 +3,7 @@
 ## Generic
 * 200 - OK
 * 400 - Bad request (invalid input)
+* 403 - Forbidden ( server locked and other reasons )
 * 419 - This function can only be executed with an CL-account
 * 405 - Not Allowed (managed server)
 * 500 - Internal Server Error
