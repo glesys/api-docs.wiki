@@ -21,6 +21,8 @@
 1. [allowedarguments](#serverallowedarguments)
 1. [resourceusage](#serverresourceusage)
 1. [costs](#servercosts)
+1. [listiso](#serverlistiso)
+1. [mountiso](#servermountiso)
 
 
 <a name='serverlist'></a>
@@ -354,6 +356,40 @@ Optional arguments: None
 Description: List all costs for this server such as cpu-, memory-, license- and managed hosting-costs and more.
 
 Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
+
+[Back to table of contents.](#top)
+
+<a name='serverlistiso'></a>
+##server/listiso
+
+Url: `https://api.glesys.com/server/listiso`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: TODO
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/listiso/`
+
+[Back to table of contents.](#top)
+
+<a name='servermountiso'></a>
+##server/mountiso
+
+Url: `https://api.glesys.com/server/mountiso`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***serverid***
+
+Optional arguments: ***isofile***
+
+Description: TODO
+
+Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/mountiso/`
 
 [Back to table of contents.](#top)
 
