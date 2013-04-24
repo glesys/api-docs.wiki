@@ -1,0 +1,263 @@
+#domain module
+
+<a name='top'></a>
+[Back to module list](API-modules)
+
+1. [list](#domainlist)
+1. [add](#domainadd)
+1. [register](#domainregister)
+1. [renew](#domainrenew)
+1. [setautorenew](#domainsetautorenew)
+1. [details](#domaindetails)
+1. [available](#domainavailable)
+1. [pricelist](#domainpricelist)
+1. [edit](#domainedit)
+1. [delete](#domaindelete)
+1. [updaterecord](#domainupdaterecord)
+1. [listrecords](#domainlistrecords)
+1. [addrecord](#domainaddrecord)
+1. [deleterecord](#domaindeleterecord)
+
+
+<a name='domainlist'></a>
+##domain/list
+
+Url: `https://api.glesys.com/domain/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of all domains on this account. The glesysnameserver-item in the returned 
+        data shows if this domain actually uses glesys nameservers or not. It looks in the domains NS-records for .namesystem.se
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/list/`
+
+[Back to table of contents.](#top)
+
+<a name='domainadd'></a>
+##domain/add
+
+Url: `https://api.glesys.com/domain/add`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum*** , ***createrecords***
+
+Description: Add a domain to our dns-system. Some default records will be created on the domain.
+        If the optional argument create_records is set to 0, only NS and SOA records will be created by default.
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/add/`
+
+[Back to table of contents.](#top)
+
+<a name='domainregister'></a>
+##domain/register
+
+Url: `https://api.glesys.com/domain/register`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+
+Optional arguments: ***fax***
+
+Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
+
+Example: `curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/register/`
+
+[Back to table of contents.](#top)
+
+<a name='domainrenew'></a>
+##domain/renew
+
+Url: `https://api.glesys.com/domain/renew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***numyears***
+
+Optional arguments: None
+
+Description: Renew a domain. The domain has to be added to the account first by calling domain/add. 
+
+Example: `curl -X POST -d domainname=[data]&numyears=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/`
+
+[Back to table of contents.](#top)
+
+<a name='domainsetautorenew'></a>
+##domain/setautorenew
+
+Url: `https://api.glesys.com/domain/setautorenew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***autorenew***
+
+Optional arguments: None
+
+Description: Activate/deactivate autorenewal for a domain.
+
+Example: `curl -X POST -d domainname=[data]&autorenew=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/setautorenew/`
+
+[Back to table of contents.](#top)
+
+<a name='domaindetails'></a>
+##domain/details
+
+Url: `https://api.glesys.com/domain/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
+
+[Back to table of contents.](#top)
+
+<a name='domainavailable'></a>
+##domain/available
+
+Url: `https://api.glesys.com/domain/available`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***search***
+
+Optional arguments: None
+
+Description: Checks if the domain is available for registration. 
+        You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration. 
+        Example: example.com or example.
+
+Example: `curl -X POST -d search=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/`
+
+[Back to table of contents.](#top)
+
+<a name='domainpricelist'></a>
+##domain/pricelist
+
+Url: `https://api.glesys.com/domain/pricelist`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/pricelist/`
+
+[Back to table of contents.](#top)
+
+<a name='domainedit'></a>
+##domain/edit
+
+Url: `https://api.glesys.com/domain/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum***
+
+Description: edit soa for a domain in our dns-system
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/edit/`
+
+[Back to table of contents.](#top)
+
+<a name='domaindelete'></a>
+##domain/delete
+
+Url: `https://api.glesys.com/domain/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Delete a domain from the dns system
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/delete/`
+
+[Back to table of contents.](#top)
+
+<a name='domainupdaterecord'></a>
+##domain/updaterecord
+
+Url: `https://api.glesys.com/domain/updaterecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***recordid***
+
+Optional arguments: ***ttl*** , ***host*** , ***type*** , ***data***
+
+Description: Update a records dns information
+
+Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/updaterecord/`
+
+[Back to table of contents.](#top)
+
+<a name='domainlistrecords'></a>
+##domain/listrecords
+
+Url: `https://api.glesys.com/domain/listrecords`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: List records for a given domain. This information includes the recordid.
+
+Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/`
+
+[Back to table of contents.](#top)
+
+<a name='domainaddrecord'></a>
+##domain/addrecord
+
+Url: `https://api.glesys.com/domain/addrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
+
+Optional arguments: ***ttl***
+
+Description: Adds a dns record to a domain
+
+Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
+
+[Back to table of contents.](#top)
+
+<a name='domaindeleterecord'></a>
+##domain/deleterecord
+
+Url: `https://api.glesys.com/domain/deleterecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***recordid***
+
+Optional arguments: None
+
+Description: Removes a dns record from a domain. Get the recordid from domain/listrecords
+
+Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/`
+
+[Back to table of contents.](#top)
+
