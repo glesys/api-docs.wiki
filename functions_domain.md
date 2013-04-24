@@ -33,7 +33,9 @@ Optional arguments: None
 Description: Get a list of all domains on this account. The glesysnameserver-item in the returned 
         data shows if this domain actually uses glesys nameservers or not. It looks in the domains NS-records for .namesystem.se
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/list/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/list/
 
 [Back to table of contents.](#top)
 
@@ -51,7 +53,9 @@ Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl**
 Description: Add a domain to our dns-system. Some default records will be created on the domain.
         If the optional argument create_records is set to 0, only NS and SOA records will be created by default.
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/add/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/add/
 
 [Back to table of contents.](#top)
 
@@ -68,7 +72,9 @@ Optional arguments: ***fax***
 
 Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
 
-Example: `curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/register/`
+Example: 
+
+    curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/register/
 
 [Back to table of contents.](#top)
 
@@ -85,7 +91,9 @@ Optional arguments: None
 
 Description: Renew a domain. The domain has to be added to the account first by calling domain/add. 
 
-Example: `curl -X POST -d domainname=[data]&numyears=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/`
+Example: 
+
+    curl -X POST -d domainname=[data]&numyears=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/renew/
 
 [Back to table of contents.](#top)
 
@@ -102,7 +110,9 @@ Optional arguments: None
 
 Description: Activate/deactivate autorenewal for a domain.
 
-Example: `curl -X POST -d domainname=[data]&autorenew=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/setautorenew/`
+Example: 
+
+    curl -X POST -d domainname=[data]&autorenew=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/setautorenew/
 
 [Back to table of contents.](#top)
 
@@ -119,7 +129,9 @@ Optional arguments: None
 
 Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/details/
 
 [Back to table of contents.](#top)
 
@@ -138,7 +150,9 @@ Description: Checks if the domain is available for registration.
         You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration. 
         Example: example.com or example.
 
-Example: `curl -X POST -d search=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/`
+Example: 
+
+    curl -X POST -d search=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/available/
 
 [Back to table of contents.](#top)
 
@@ -155,7 +169,9 @@ Optional arguments: None
 
 Description: TODO
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/pricelist/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/domain/pricelist/
 
 [Back to table of contents.](#top)
 
@@ -172,7 +188,9 @@ Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl**
 
 Description: edit soa for a domain in our dns-system
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/edit/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/edit/
 
 [Back to table of contents.](#top)
 
@@ -189,7 +207,9 @@ Optional arguments: None
 
 Description: Delete a domain from the dns system
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/delete/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/delete/
 
 [Back to table of contents.](#top)
 
@@ -206,7 +226,9 @@ Optional arguments: ***ttl*** , ***host*** , ***type*** , ***data***
 
 Description: Update a records dns information
 
-Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/updaterecord/`
+Example: 
+
+    curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/updaterecord/
 
 [Back to table of contents.](#top)
 
@@ -223,7 +245,9 @@ Optional arguments: None
 
 Description: List records for a given domain. This information includes the recordid.
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/listrecords/
 
 [Back to table of contents.](#top)
 
@@ -240,7 +264,9 @@ Optional arguments: ***ttl***
 
 Description: Adds a dns record to a domain
 
-Example: `curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/`
+Example: 
+
+    curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/addrecord/
 
 [Back to table of contents.](#top)
 
@@ -257,7 +283,9 @@ Optional arguments: None
 
 Description: Removes a dns record from a domain. Get the recordid from domain/listrecords
 
-Example: `curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/`
+Example: 
+
+    curl -X POST -d recordid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/deleterecord/
 
 [Back to table of contents.](#top)
 

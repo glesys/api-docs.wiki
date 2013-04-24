@@ -28,7 +28,9 @@ Optional arguments: None
 
 Description: Returns a overview of all domains and count of emailaccounts and alias.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/overview/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/overview/
 
 [Back to table of contents.](#top)
 
@@ -45,7 +47,9 @@ Optional arguments: ***globalquota***
 
 Description: Enables the user to set and get the global quota. The global quota is the total amount of space that is allowed to be allocated to email accounts. The globalquota argument should be in MB.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/globalquota/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/globalquota/
 
 [Back to table of contents.](#top)
 
@@ -65,7 +69,9 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
         user@example.com.
         Please note that if you are getting the list using HTTP GET, you need to escape the @ in the filter (@ == %40).
 
-Example: `curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/list/`
+Example: 
+
+    curl -X POST -d domainname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/list/
 
 [Back to table of contents.](#top)
 
@@ -82,7 +88,9 @@ Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***
 
 Description: Edit an email account and change things like quota, password, autoresponse and antispam level. Allowed values for antispam is 0-5. Quota is in MB.
 
-Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/`
+Example: 
+
+    curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editaccount/
 
 [Back to table of contents.](#top)
 
@@ -99,7 +107,9 @@ Optional arguments: None
 
 Description: Delete an email-account or alias.
 
-Example: `curl -X POST -d email=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/delete/`
+Example: 
+
+    curl -X POST -d email=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/delete/
 
 [Back to table of contents.](#top)
 
@@ -116,7 +126,9 @@ Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , 
 
 Description: Create an email account. Allowed values for antispam is 0-5.
 
-Example: `curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createaccount/`
+Example: 
+
+    curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createaccount/
 
 [Back to table of contents.](#top)
 
@@ -133,7 +145,9 @@ Optional arguments: None
 
 Description: Gets quota information about an account. How much is being used and how much is available.
 
-Example: `curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/quota/`
+Example: 
+
+    curl -X POST -d emailaccount=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/quota/
 
 [Back to table of contents.](#top)
 
@@ -150,7 +164,9 @@ Optional arguments: None
 
 Description: Create an email alias.
 
-Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createalias/`
+Example: 
+
+    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/createalias/
 
 [Back to table of contents.](#top)
 
@@ -167,7 +183,9 @@ Optional arguments: None
 
 Description: Edit an email alias.
 
-Example: `curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editalias/`
+Example: 
+
+    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u :[API-KEY] https://api.glesys.com/email/editalias/
 
 [Back to table of contents.](#top)
 
@@ -184,7 +202,9 @@ Optional arguments: None
 
 Description: Get email related costs and pricelists.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/costs/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/email/costs/
 
 [Back to table of contents.](#top)
 

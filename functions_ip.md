@@ -28,7 +28,9 @@ Optional arguments: None
 Description: Get a list of all ip adresses that are 
         available and not used on any account or server.
 
-Example: `curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/listfree/`
+Example: 
+
+    curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/listfree/
 
 [Back to table of contents.](#top)
 
@@ -48,7 +50,9 @@ Description: List all ip adresses that are reserved
         servers and those that are free, on this account. You are able to filter
         the results using the optional arguments.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listown/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listown/
 
 [Back to table of contents.](#top)
 
@@ -67,7 +71,9 @@ Description: Get detailed information about an
         ip-address such as gateway and netmask. This information is not
         available, or needed, on all platforms.
 
-Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/details/`
+Example: 
+
+    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/details/
 
 [Back to table of contents.](#top)
 
@@ -87,7 +93,9 @@ Description: Take an free ip and add it to this account.
         reserved an free ip on this account you can add it to a server with
         the ip/add function.
 
-Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/take/`
+Example: 
+
+    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/take/
 
 [Back to table of contents.](#top)
 
@@ -107,7 +115,9 @@ Description: Return an unused ip-address to the pool
         If it is, you have to remove it first with the ip/remove
         function before you can release it with ip/release.
 
-Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/release/`
+Example: 
+
+    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/release/
 
 [Back to table of contents.](#top)
 
@@ -131,7 +141,9 @@ Description: Add an ip-adress to an server. The ip has to
         can get detailed information such as gateway and netmask using the 
         ip/details-function.
 
-Example: `curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/add/`
+Example: 
+
+    curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/add/
 
 [Back to table of contents.](#top)
 
@@ -152,7 +164,9 @@ Description: Remove an ip from a server. This does not
         other servers or the same server at a later time. If you want to 
         remove the ip from this account entirely, use the function ip/release.
 
-Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/remove/`
+Example: 
+
+    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/remove/
 
 [Back to table of contents.](#top)
 
@@ -169,7 +183,9 @@ Optional arguments: None
 
 Description: Sets PTR data for an IP. Use ip/listown or ip/details to get current PTR data
 
-Example: `curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/setptr/`
+Example: 
+
+    curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/setptr/
 
 [Back to table of contents.](#top)
 
@@ -186,7 +202,9 @@ Optional arguments: None
 
 Description: Resets PTR to default value
 
-Example: `curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/resetptr/`
+Example: 
+
+    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/resetptr/
 
 [Back to table of contents.](#top)
 

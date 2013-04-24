@@ -27,7 +27,9 @@ Description: Change the billing period of this account or another account on thi
         You can choose between 1 or 3 months. Not all customers are allowed to change their billing period. 
         The limit mainly applies to new customers.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/
 
 [Back to table of contents.](#top)
 
@@ -44,7 +46,9 @@ Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumb
 
 Description: Change invoice method and invoice email address.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/
 
 [Back to table of contents.](#top)
 
@@ -61,7 +65,9 @@ Optional arguments: None
 
 Description: List all invoices of the customer that own this account.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/list/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/list/
 
 [Back to table of contents.](#top)
 
@@ -79,7 +85,9 @@ Optional arguments: None
 Description: Shows an estimation of what the next invoice will look like.
         This shows costs for servers, changes, what has been changed and summaries.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/next/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/next/
 
 [Back to table of contents.](#top)
 
@@ -96,7 +104,9 @@ Optional arguments: None
 
 Description: List payments made by this customer.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/
 
 [Back to table of contents.](#top)
 
@@ -113,7 +123,9 @@ Optional arguments: None
 
 Description: Pay one (or more) invoices with an payment card
 
-Example: `curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/`
+Example: 
+
+    curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/
 
 [Back to table of contents.](#top)
 
@@ -130,7 +142,9 @@ Optional arguments: None
 
 Description: Pay one (or more) invoices with paypal
 
-Example: `curl -X POST -d invoicenumbers=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybypaypal/`
+Example: 
+
+    curl -X POST -d invoicenumbers=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybypaypal/
 
 [Back to table of contents.](#top)
 

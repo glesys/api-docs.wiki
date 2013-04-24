@@ -26,7 +26,9 @@ Optional arguments: None
 
 Description: Get detailed information about an archive volume.
 
-Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/details/`
+Example: 
+
+    curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/details/
 
 [Back to table of contents.](#top)
 
@@ -43,7 +45,9 @@ Optional arguments: None
 
 Description: Delete a archive volume. All files on the volume 
 
-Example: `curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/delete/`
+Example: 
+
+    curl -X POST -d username=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/delete/
 
 [Back to table of contents.](#top)
 
@@ -60,7 +64,9 @@ Optional arguments: None
 
 Description: Lists all active disks on this account.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/list/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/list/
 
 [Back to table of contents.](#top)
 
@@ -77,7 +83,9 @@ Optional arguments: None
 
 Description: Create a new backup volume. Size is in gigabytes.
 
-Example: `curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/create/`
+Example: 
+
+    curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/create/
 
 [Back to table of contents.](#top)
 
@@ -94,7 +102,9 @@ Optional arguments: None
 
 Description: Change the password for an archive user.
 
-Example: `curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changepassword/`
+Example: 
+
+    curl -X POST -d username=[data]&password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changepassword/
 
 [Back to table of contents.](#top)
 
@@ -114,7 +124,9 @@ Description: Resize an archive volume. It is only
         not supported. If you need to downgrade, please create a new volume
         and transfer all data to the new volume. Then delete the old volume.
 
-Example: `curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/resize/`
+Example: 
+
+    curl -X POST -d username=[data]&size=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/resize/
 
 [Back to table of contents.](#top)
 
@@ -131,7 +143,9 @@ Optional arguments: None
 
 Description: Change the description of an archive.
 
-Example: `curl -X POST -d username=[data]&description=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changedescription/`
+Example: 
+
+    curl -X POST -d username=[data]&description=[data] -k --basic -u :[API-KEY] https://api.glesys.com/archive/changedescription/
 
 [Back to table of contents.](#top)
 
@@ -149,7 +163,9 @@ Optional arguments: None
 Description: Lists the allowed arguments for some
         of the functions in this module such as archivesize.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/allowedarguments/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/archive/allowedarguments/
 
 [Back to table of contents.](#top)
 

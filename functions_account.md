@@ -20,7 +20,9 @@ Optional arguments: None
 
 Description: Change the password for this account.
 
-Example: `curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/`
+Example: 
+
+    curl -X POST -d password=[data] -k --basic -u :[API-KEY] https://api.glesys.com/account/changepassword/
 
 [Back to table of contents.](#top)
 
@@ -37,7 +39,9 @@ Optional arguments: None
 
 Description: Provides information about the currently logged in account.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/account/info/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/account/info/
 
 [Back to table of contents.](#top)
 

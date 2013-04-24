@@ -30,7 +30,9 @@ Description: Creates a new livechat session. You will get a sessionid and a sess
                                            contain your current account. This is used by GleSYS to verify that you have the
                                            right to make changes on your account.
 
-Example: `curl -X POST -d name=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/newsession/`
+Example: 
+
+    curl -X POST -d name=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/newsession/
 
 [Back to table of contents.](#top)
 
@@ -49,7 +51,9 @@ Description: Gets all messages in the current chat session. If you set the optio
                                            onlynew to true, you will only get new messages. All calls to getmessages marks
                                            all messages in the current session as old.
 
-Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/getmessages/`
+Example: 
+
+    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/getmessages/
 
 [Back to table of contents.](#top)
 
@@ -66,7 +70,9 @@ Optional arguments: None
 
 Description: Closes the current session.
 
-Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/closesession/`
+Example: 
+
+    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/closesession/
 
 [Back to table of contents.](#top)
 
@@ -83,7 +89,9 @@ Optional arguments: None
 
 Description: Posts a message to the current session.
 
-Example: `curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/postmessage/`
+Example: 
+
+    curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/postmessage/
 
 [Back to table of contents.](#top)
 
@@ -100,7 +108,9 @@ Optional arguments: None
 
 Description: Get information about if the livechat is opened or closed.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/livechat/status/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/livechat/status/
 
 [Back to table of contents.](#top)
 
@@ -117,7 +127,9 @@ Optional arguments: None
 
 Description: This function can be used to know if the current session is active or not.
 
-Example: `curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/sessioninfo/`
+Example: 
+
+    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u :[API-KEY] https://api.glesys.com/livechat/sessioninfo/
 
 [Back to table of contents.](#top)
 

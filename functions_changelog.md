@@ -20,7 +20,9 @@ Optional arguments: None
 
 Description: Returns the changelog for api (https://api.glesys.com)
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/api/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/api/
 
 [Back to table of contents.](#top)
 
@@ -37,7 +39,9 @@ Optional arguments: None
 
 Description: Returns the changelog for glesys controlpanel (https://customer.glesys.com)
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/controlpanel/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/controlpanel/
 
 [Back to table of contents.](#top)
 

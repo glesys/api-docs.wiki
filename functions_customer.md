@@ -20,7 +20,9 @@ Optional arguments: ***companyname*** , ***contactperson*** , ***invoicereferenc
 Description: List and change contact and invoicing information about this customer.
         You can also set if you want an separate invoice address or not.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/customer/contactinfo/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/customer/contactinfo/
 
 [Back to table of contents.](#top)
 

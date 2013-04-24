@@ -38,7 +38,9 @@ Optional arguments: None
 
 Description: Get a list of all servers on this account.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/list/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/list/
 
 [Back to table of contents.](#top)
 
@@ -56,7 +58,9 @@ Optional arguments: ***includestate***
 Description: Get detailed information about a server such as hostname, hardware configuration (cpu, memory and disk), ip adresses, cost, transfer, os and more.
         'state' in the output will be set to null if the input parameter 'includestate' is set to false. If it is set to true it will return 'running', 'stopped' or 'locked'. The default value for 'includestate' is false, for performance reasons.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/details/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/details/
 
 [Back to table of contents.](#top)
 
@@ -76,7 +80,9 @@ Description: Get status information about a server.
         bandwidth consumption and uptime. Not all information is supported
         by all platforms.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/status/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/status/
 
 [Back to table of contents.](#top)
 
@@ -93,7 +99,9 @@ Optional arguments: None
 
 Description: Reboots a server. Does the same thing as server/stop with type set to reboot.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/reboot/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/reboot/
 
 [Back to table of contents.](#top)
 
@@ -110,7 +118,9 @@ Optional arguments: ***type***
 
 Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms. Only Xen supports a hard power off.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/stop/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/stop/
 
 [Back to table of contents.](#top)
 
@@ -127,7 +137,9 @@ Optional arguments: None
 
 Description: Power up (boot) a server.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/start/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/start/
 
 [Back to table of contents.](#top)
 
@@ -147,7 +159,9 @@ Description: Create a new virtual server.
         instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you.
 
-Example: `curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]&transfer=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/create/`
+Example: 
+
+    curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]&transfer=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/create/
 
 [Back to table of contents.](#top)
 
@@ -166,7 +180,9 @@ Description: Destroy a server and remove all files
         on it. This change is final and cannot be undone. You will NOT
         be asked for confirmation.
 
-Example: `curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/destroy/`
+Example: 
+
+    curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/destroy/
 
 [Back to table of contents.](#top)
 
@@ -185,7 +201,9 @@ Description: Edit the configuration of a server.
         You can change such parameters as amount of cpu cores, memory, hdd and transfer.
         Most arguments are optional so you can change all, none or just a few of the parameters at a time.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/edit/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/edit/
 
 [Back to table of contents.](#top)
 
@@ -207,7 +225,9 @@ Description: Create an copy (clone) of another server.
         ip-address so if one is needed it should be added by the ip/add-function.
         Cloning is only supported on the OpenVZ-platform.
 
-Example: `curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/clone/`
+Example: 
+
+    curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/clone/
 
 [Back to table of contents.](#top)
 
@@ -228,7 +248,9 @@ Description: Only for OpenVZ. Get the beancounter limits for a server.
         More information about the parameters returned by this function can be found at http://wiki.openvz.org/UBC .
         You can reset the failcount of a limit using the function server/resetlimit.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/limits/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/limits/
 
 [Back to table of contents.](#top)
 
@@ -247,7 +269,9 @@ Description: Only for OpenVZ. Resets the failcount
         for a beancounters limit to zero. See the documentation for server/limits
         for more information.
 
-Example: `curl -X POST -d serverid=[data]&type=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetlimit/`
+Example: 
+
+    curl -X POST -d serverid=[data]&type=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetlimit/
 
 [Back to table of contents.](#top)
 
@@ -267,7 +291,9 @@ Description: Get all the connection information you
         access and could be useful if you have locked yourself out using a
         firewall, or in a number of other situations.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/console/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/console/
 
 [Back to table of contents.](#top)
 
@@ -284,7 +310,9 @@ Optional arguments: None
 
 Description: Reset the root-password of a OpenVZ-server to a password of your choice.
 
-Example: `curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetpassword/`
+Example: 
+
+    curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resetpassword/
 
 [Back to table of contents.](#top)
 
@@ -303,7 +331,9 @@ Description: Get a list of all operating system
         templates that are available when creating a server using the
         server/create-function.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/templates/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/templates/
 
 [Back to table of contents.](#top)
 
@@ -321,7 +351,9 @@ Optional arguments: ***serverid***
 Description: Lists the allowed arguments for some
         of the functions in this module such as disksize, cpucores etc.
 
-Example: `curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/allowedarguments/`
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/server/allowedarguments/
 
 [Back to table of contents.](#top)
 
@@ -338,7 +370,9 @@ Optional arguments: None
 
 Description: Return resource usage over time for server. 
 
-Example: `curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resourceusage/`
+Example: 
+
+    curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/resourceusage/
 
 [Back to table of contents.](#top)
 
@@ -355,7 +389,9 @@ Optional arguments: None
 
 Description: List all costs for this server such as cpu-, memory-, license- and managed hosting-costs and more.
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/costs/
 
 [Back to table of contents.](#top)
 
@@ -372,7 +408,9 @@ Optional arguments: None
 
 Description: TODO
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/listiso/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/listiso/
 
 [Back to table of contents.](#top)
 
@@ -389,7 +427,9 @@ Optional arguments: ***isofile***
 
 Description: TODO
 
-Example: `curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/mountiso/`
+Example: 
+
+    curl -X POST -d serverid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/server/mountiso/
 
 [Back to table of contents.](#top)
 
