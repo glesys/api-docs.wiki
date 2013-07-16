@@ -90,7 +90,7 @@ Required arguments: ***domainname*** , ***numyears*** , ***authcode*** , ***emai
 
 Optional arguments: ***fax***
 
-Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
+Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optinal argument numyears decides how many years the domain in registered for. It defaults to 1.
 
 Example: 
 

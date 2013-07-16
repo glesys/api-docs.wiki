@@ -12,3 +12,4 @@
 * [livechat](functions_livechat)
 * [account](functions_account)
 * [paymentcard](functions_paymentcard)
+* [contactperson](functions_contactperson)
