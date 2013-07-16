@@ -40,6 +40,7 @@
 1. [list](#domainlist)
 1. [add](#domainadd)
 1. [register](#domainregister)
+1. [transfer](#domaintransfer)
 1. [renew](#domainrenew)
 1. [setautorenew](#domainsetautorenew)
 1. [details](#domaindetails)
@@ -773,13 +774,32 @@ Method: Only Https **POST**
 
 Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
 
-Optional arguments: ***fax***
+Optional arguments: ***fax*** , ***numyears***
 
 Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
 
 Example: 
 
     curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/register/
+
+[Back to table of contents.](#top)
+
+<a name='domaintransfer'></a>
+##domain/transfer
+
+Url: `https://api.glesys.com/domain/transfer`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***numyears*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+
+Optional arguments: ***fax***
+
+Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
+
+Example: 
+
+    curl -X POST -d domainname=[data]&numyears=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/transfer/
 
 [Back to table of contents.](#top)
 
