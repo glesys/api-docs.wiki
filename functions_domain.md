@@ -31,7 +31,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Get a list of all domains on this account. The glesysnameserver-item in the returned 
+Description: Get a list of all domains on this account. The glesysnameserver-item in the returned
         data shows if this domain actually uses glesys nameservers or not. It looks in the domains NS-records for .namesystem.se
 
 Example: 
@@ -71,7 +71,7 @@ Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastna
 
 Optional arguments: ***fax*** , ***numyears***
 
-Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. 
+Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
 
 Example: 
 
@@ -86,15 +86,15 @@ Url: `https://api.glesys.com/domain/transfer`
 
 Method: Only Https **POST**
 
-Required arguments: ***domainname*** , ***numyears*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+Required arguments: ***domainname*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
 
-Optional arguments: ***fax***
+Optional arguments: ***fax*** , ***numyears***
 
-Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optinal argument numyears decides how many years the domain in registered for. It defaults to 1.
+Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
 
 Example: 
 
-    curl -X POST -d domainname=[data]&numyears=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/transfer/
+    curl -X POST -d domainname=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u :[API-KEY] https://api.glesys.com/domain/transfer/
 
 [Back to table of contents.](#top)
 
@@ -166,8 +166,8 @@ Required arguments: ***search***
 
 Optional arguments: None
 
-Description: Checks if the domain is available for registration. 
-        You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration. 
+Description: Checks if the domain is available for registration.
+        You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration.
         Example: example.com or example.
 
 Example: 
