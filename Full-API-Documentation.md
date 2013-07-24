@@ -79,6 +79,7 @@
 
 ##invoice
 
+1. [allowedarguments](#invoiceallowedarguments)
 1. [billingperiod](#invoicebillingperiod)
 1. [settings](#invoicesettings)
 1. [list](#invoicelist)
@@ -1376,6 +1377,25 @@ Example:
 
 #invoice module
 
+<a name='invoiceallowedarguments'></a>
+##invoice/allowedarguments
+
+Url: `https://api.glesys.com/invoice/allowedarguments`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Gets a list of the values that the invoice functions allow.
+
+Example: 
+
+    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/allowedarguments/
+
+[Back to table of contents.](#top)
+
 <a name='invoicebillingperiod'></a>
 ##invoice/billingperiod
 
@@ -1406,7 +1426,7 @@ Method: Only Https **POST**
 
 Required arguments: None
 
-Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
+Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber*** , ***paymentdays***
 
 Description: Change invoice method and invoice email address.
 
