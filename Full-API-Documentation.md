@@ -235,7 +235,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: None
+Optional arguments: ***bios***
 
 Description: Power up (boot) a server.
 
