@@ -61,6 +61,9 @@
 * 904 - domain/register, not allowed to register more domains
 * 905 - domain/delete, not allowed to delete domain invoiced by glesys that is not expired
 * 906 - unable to renew domain
+* 907 - unable to register domain
+* 908 - unable to register domain
+
 
 ## 10XX - email
 * 1001 - email/list - unable to account or alias matching filter
