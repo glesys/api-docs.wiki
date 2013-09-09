@@ -22,7 +22,7 @@ Description: Returns the changelog for api (https://api.glesys.com)
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/api/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/changelog/api/
 
 [Back to table of contents.](#top)
 
@@ -41,7 +41,7 @@ Description: Returns the changelog for glesys controlpanel (https://customer.gle
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/changelog/controlpanel/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/changelog/controlpanel/
 
 [Back to table of contents.](#top)
 

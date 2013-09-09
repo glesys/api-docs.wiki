@@ -24,7 +24,7 @@ Description: List all the contact persons for this customer.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/contactperson/list/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/list/
 
 [Back to table of contents.](#top)
 
@@ -43,7 +43,7 @@ Description: Add a new contact person for this customer. You can limit the perso
 
 Example: 
 
-    curl -X POST -d name=[data]&email=[data]&role=[data]&receiveservicenotices=[data] -k --basic -u :[API-KEY] https://api.glesys.com/contactperson/add/
+    curl -X POST -d name=[data]&email=[data]&role=[data]&receiveservicenotices=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/add/
 
 [Back to table of contents.](#top)
 
@@ -62,7 +62,7 @@ Description: Add a new contact person for this customer. You can limit the perso
 
 Example: 
 
-    curl -X POST -d contactpersonid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/contactperson/edit/
+    curl -X POST -d contactpersonid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/edit/
 
 [Back to table of contents.](#top)
 
@@ -81,7 +81,7 @@ Description: Delete a contact person
 
 Example: 
 
-    curl -X POST -d contactpersonid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/contactperson/delete/
+    curl -X POST -d contactpersonid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/delete/
 
 [Back to table of contents.](#top)
 

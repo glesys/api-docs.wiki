@@ -30,7 +30,7 @@ Description: Get a list of all ip adresses that are
 
 Example: 
 
-    curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/listfree/
+    curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/listfree/
 
 [Back to table of contents.](#top)
 
@@ -52,7 +52,7 @@ Description: List all ip adresses that are reserved
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/ip/listown/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/listown/
 
 [Back to table of contents.](#top)
 
@@ -73,7 +73,7 @@ Description: Get detailed information about an
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/details/
+    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/details/
 
 [Back to table of contents.](#top)
 
@@ -95,7 +95,7 @@ Description: Take an free ip and add it to this account.
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/take/
+    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/take/
 
 [Back to table of contents.](#top)
 
@@ -117,7 +117,7 @@ Description: Return an unused ip-address to the pool
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/release/
+    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/release/
 
 [Back to table of contents.](#top)
 
@@ -143,7 +143,7 @@ Description: Add an ip-adress to an server. The ip has to
 
 Example: 
 
-    curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/add/
+    curl -X POST -d serverid=[data]&ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/add/
 
 [Back to table of contents.](#top)
 
@@ -166,7 +166,7 @@ Description: Remove an ip from a server. This does not
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/remove/
+    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/remove/
 
 [Back to table of contents.](#top)
 
@@ -185,7 +185,7 @@ Description: Sets PTR data for an IP. Use ip/listown or ip/details to get curren
 
 Example: 
 
-    curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/setptr/
+    curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/setptr/
 
 [Back to table of contents.](#top)
 
@@ -204,7 +204,7 @@ Description: Resets PTR to default value
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u :[API-KEY] https://api.glesys.com/ip/resetptr/
+    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/resetptr/
 
 [Back to table of contents.](#top)
 

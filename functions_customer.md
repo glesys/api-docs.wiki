@@ -22,7 +22,7 @@ Description: List and change contact and invoicing information about this custom
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/customer/contactinfo/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/contactinfo/
 
 [Back to table of contents.](#top)
 

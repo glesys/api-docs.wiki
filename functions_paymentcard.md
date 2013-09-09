@@ -24,7 +24,7 @@ Description: List paymentcards.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/list/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/list/
 
 [Back to table of contents.](#top)
 
@@ -43,7 +43,7 @@ Description: Remove a paymentcard from GleSYS systems.
 
 Example: 
 
-    curl -X POST -d paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/delete/
+    curl -X POST -d paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/delete/
 
 [Back to table of contents.](#top)
 
@@ -62,7 +62,7 @@ Description: Edit the description, autodebit and sort of an payment card.
 
 Example: 
 
-    curl -X POST -d paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/edit/
+    curl -X POST -d paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/edit/
 
 [Back to table of contents.](#top)
 
@@ -81,7 +81,7 @@ Description: Get an url that needs to be visited to add a new payment card.
 
 Example: 
 
-    curl -X POST -d description=[data]&language=[data] -k --basic -u :[API-KEY] https://api.glesys.com/paymentcard/add/
+    curl -X POST -d description=[data]&language=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/add/
 
 [Back to table of contents.](#top)
 

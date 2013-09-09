@@ -28,7 +28,7 @@ Description: Gets a list of the values that the invoice functions allow.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/allowedarguments/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/allowedarguments/
 
 [Back to table of contents.](#top)
 
@@ -49,7 +49,7 @@ Description: Change the billing period of this account or another account on thi
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/billingperiod/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/billingperiod/
 
 [Back to table of contents.](#top)
 
@@ -68,7 +68,7 @@ Description: Change invoice method and invoice email address.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/settings/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/settings/
 
 [Back to table of contents.](#top)
 
@@ -87,7 +87,7 @@ Description: List all invoices of the customer that own this account.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/list/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/list/
 
 [Back to table of contents.](#top)
 
@@ -107,7 +107,7 @@ Description: Shows an estimation of what the next invoice will look like.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/next/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/next/
 
 [Back to table of contents.](#top)
 
@@ -126,7 +126,7 @@ Description: List payments made by this customer.
 
 Example: 
 
-    curl -X POST -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paymenthistory/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paymenthistory/
 
 [Back to table of contents.](#top)
 
@@ -145,7 +145,7 @@ Description: Pay one (or more) invoices with an payment card
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybycard/
+    curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
 
 [Back to table of contents.](#top)
 
@@ -164,7 +164,7 @@ Description: Pay one (or more) invoices with paypal
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data] -k --basic -u :[API-KEY] https://api.glesys.com/invoice/paybypaypal/
+    curl -X POST -d invoicenumbers=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
 
 [Back to table of contents.](#top)
 
