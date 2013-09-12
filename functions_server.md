@@ -23,6 +23,7 @@
 1. [costs](#servercosts)
 1. [listiso](#serverlistiso)
 1. [mountiso](#servermountiso)
+1. [addiso](#serveraddiso)
 
 
 <a name='serverlist'></a>
@@ -430,6 +431,25 @@ Description: TODO
 Example: 
 
     curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/mountiso/
+
+[Back to table of contents.](#top)
+
+<a name='serveraddiso'></a>
+##server/addiso
+
+Url: `https://api.glesys.com/server/addiso`
+
+Method: Only Https **POST**
+
+Required arguments: ***archiveusername*** , ***archivepassword*** , ***archivepath***
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST -d archiveusername=[data]&archivepassword=[data]&archivepath=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/addiso/
 
 [Back to table of contents.](#top)
 
