@@ -62,7 +62,8 @@
 * 905 - domain/delete, not allowed to delete domain invoiced by glesys that is not expired
 * 906 - unable to renew domain
 * 907 - unable to register domain
-* 908 - unable to register domain
+* 908 - unable to transfer domain
+* 910 - unable to change nameservers
 
 
 ## 10XX - email
