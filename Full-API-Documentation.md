@@ -53,6 +53,8 @@
 1. [listrecords](#domainlistrecords)
 1. [addrecord](#domainaddrecord)
 1. [deleterecord](#domaindeleterecord)
+1. [allowedarguments](#domainallowedarguments)
+1. [changenameservers](#domainchangenameservers)
 
 ##archive
 
@@ -1039,6 +1041,45 @@ Description: Removes a dns record from a domain. Get the recordid from domain/li
 Example: 
 
     curl -X POST -d recordid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/deleterecord/
+
+[Back to table of contents.](#top)
+
+<a name='domainallowedarguments'></a>
+##domain/allowedarguments
+
+Url: `https://api.glesys.com/domain/allowedarguments`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists the allowed arguments for some
+        of the functions in this module such as register. Some tlds require that the registering part has connections to the country.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/allowedarguments/
+
+[Back to table of contents.](#top)
+
+<a name='domainchangenameservers'></a>
+##domain/changenameservers
+
+Url: `https://api.glesys.com/domain/changenameservers`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***ns1*** , ***ns2***
+
+Optional arguments: ***ns3*** , ***ns4***
+
+Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain.
+
+Example: 
+
+    curl -X POST -d domainname=[data]&ns1=[data]&ns2=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
 
 [Back to table of contents.](#top)
 
