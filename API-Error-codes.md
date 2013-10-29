@@ -106,3 +106,6 @@
 * 1305 - cannot find this ip on this server
 * 1306 - glera/createuser - invalid masteruser
 * 1307 - invalid directory
+
+## 14XX - transaction
+* 1401 - invalid transaction
