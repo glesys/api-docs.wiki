@@ -200,7 +200,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: None
+Optional arguments: ***transactionstarttime***
 
 Description: Reboots a server. Does the same thing as server/stop with type set to reboot.
 
@@ -219,7 +219,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***type***
+Optional arguments: ***type*** , ***transactionstarttime***
 
 Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms. Only Xen supports a hard power off.
 
