@@ -128,6 +128,12 @@
 1. [edit](#contactpersonedit)
 1. [delete](#contactpersondelete)
 
+##transaction
+
+1. [list](#transactionlist)
+1. [cancel](#transactioncancel)
+1. [start](#transactionstart)
+
 #server module
 
 <a name='serverlist'></a>
@@ -1972,6 +1978,65 @@ Description: Delete a contact person
 Example: 
 
     curl -X POST -d contactpersonid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/delete/
+
+[Back to table of contents.](#top)
+
+#transaction module
+
+<a name='transactionlist'></a>
+##transaction/list
+
+Url: `https://api.glesys.com/transaction/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List transactions for this account.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/list/
+
+[Back to table of contents.](#top)
+
+<a name='transactioncancel'></a>
+##transaction/cancel
+
+Url: `https://api.glesys.com/transaction/cancel`
+
+Method: Only Https **POST**
+
+Required arguments: ***transactionid***
+
+Optional arguments: None
+
+Description: Cancel a pending transaction.
+
+Example: 
+
+    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
+
+[Back to table of contents.](#top)
+
+<a name='transactionstart'></a>
+##transaction/start
+
+Url: `https://api.glesys.com/transaction/start`
+
+Method: Only Https **POST**
+
+Required arguments: ***transactionid***
+
+Optional arguments: None
+
+Description: Start a pending transaction immediately.
+
+Example: 
+
+    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
 
 [Back to table of contents.](#top)
 
