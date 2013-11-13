@@ -181,6 +181,7 @@ will result in the following output.
         The rootpw field is required.
         The transfer field is required.
        </text>
+       <transactionid/>
       </status>
       <arguments>
        <disksize>five</disksize>
