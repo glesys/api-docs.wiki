@@ -18,8 +18,7 @@
 * 607 - server/edit, hostname not unique
 * 608 - server/edit, apply changes failed
 * 609 - server.php/private/checkTemplateLimits, unknown template
-* 610 - server.php/private/checkTemplateLimits, invalid disk size
-* 611 - server.php/private/checkTemplateLimits, invalid memory size
+* 610 - server, invalid configuration option for current template
 * 612 - server/clone, cloning not supported on this platform.
 * 613 - server/clone, failed to create clone
 * 614 - server/limits, not supported on this platform
