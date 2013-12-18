@@ -108,3 +108,9 @@
 
 ## 14XX - transaction
 * 1401 - invalid transaction
+
+## 15XX - vpn
+* 1501 - could not create user
+* 1502 - could not delete user
+* 1503 - could not change password for user
+* 1504 - could not find user on account
