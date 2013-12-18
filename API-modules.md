@@ -14,3 +14,4 @@
 * [paymentcard](functions_paymentcard)
 * [contactperson](functions_contactperson)
 * [transaction](functions_transaction)
+* [vpn](functions_vpn)
