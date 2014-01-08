@@ -15,3 +15,4 @@
 * [contactperson](functions_contactperson)
 * [transaction](functions_transaction)
 * [vpn](functions_vpn)
+* [loadbalancer](functions_loadbalancer)
