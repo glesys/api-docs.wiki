@@ -114,3 +114,9 @@
 * 1502 - could not delete user
 * 1503 - could not change password for user
 * 1504 - could not find user on account
+
+## 16XX - user
+* 1601 - login failed
+* 1602 - login failed (unknown error)
+* 1603 - Google Authenticator OTP required
+* 1604 - Yubikey OTP required
