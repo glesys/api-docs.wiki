@@ -156,6 +156,7 @@
 1. [removetarget](#loadbalancerremovetarget)
 1. [enabletarget](#loadbalancerenabletarget)
 1. [disabletarget](#loadbalancerdisabletarget)
+1. [edittarget](#loadbalanceredittarget)
 1. [removebackend](#loadbalancerremovebackend)
 1. [removefrontend](#loadbalancerremovefrontend)
 1. [destroy](#loadbalancerdestroy)
@@ -2372,6 +2373,25 @@ Description: Disables specified target. A disabled target will NOT recive any tr
 Example: 
 
     curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/disabletarget/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalanceredittarget'></a>
+##loadbalancer/edittarget
+
+Url: `https://api.glesys.com/loadbalancer/edittarget`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***backendname*** , ***targetname***
+
+Optional arguments: ***ipaddress*** , ***port*** , ***weight***
+
+Description: Edit the options for the specified target.
+
+Example: 
+
+    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
 
 [Back to table of contents.](#top)
 
