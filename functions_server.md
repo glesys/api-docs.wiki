@@ -151,9 +151,9 @@ Url: `https://api.glesys.com/server/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword*** , ***transfer***
+Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword***
 
-Optional arguments: ***description*** , ***ip*** , ***ipv6***
+Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth***
 
 Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
@@ -162,7 +162,7 @@ Description: Create a new virtual server.
 
 Example: 
 
-    curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]&transfer=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
+    curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
 
 [Back to table of contents.](#top)
 
@@ -196,7 +196,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***hostname*** , ***description***
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***hostname*** , ***description*** , ***bandwidth***
 
 Description: Edit the configuration of a server.
         You can change such parameters as amount of cpu cores, memory, hdd and transfer.
@@ -217,7 +217,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***hostname***
 
-Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***description*** , ***datacenter***
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***bandwidth*** , ***description*** , ***datacenter***
 
 Description: Create an copy (clone) of another server.
         This copies all files on the server. It will not boot the clone when
