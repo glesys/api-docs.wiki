@@ -159,6 +159,7 @@ Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
         instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you.
+        If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
 Example: 
 
@@ -201,6 +202,7 @@ Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***tran
 Description: Edit the configuration of a server.
         You can change such parameters as amount of cpu cores, memory, hdd and transfer.
         Most arguments are optional so you can change all, none or just a few of the parameters at a time.
+        If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
 Example: 
 
@@ -224,7 +226,8 @@ Description: Create an copy (clone) of another server.
         the cloning is done. This has to be done manually. The ip-adresses
         are not moved from the original servers. The clone will not have any
         ip-address so if one is needed it should be added by the ip/add-function.
-        Cloning is only supported on the OpenVZ-platform.
+        Cloning is only supported on the OpenVZ- and VmWare-platforms.
+        If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
 Example: 
 

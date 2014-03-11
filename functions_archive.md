@@ -43,7 +43,7 @@ Required arguments: ***username***
 
 Optional arguments: None
 
-Description: Delete a archive volume. All files on the volume 
+Description: Delete a archive volume. All files on the volume are permanently destroyed.
 
 Example: 
 

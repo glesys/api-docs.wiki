@@ -208,7 +208,7 @@ Required arguments: ***domainname***
 
 Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum***
 
-Description: edit soa for a domain in our dns-system
+Description: Edit soa for a domain in our dns-system
 
 Example: 
 
