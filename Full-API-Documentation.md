@@ -606,7 +606,7 @@ Required arguments: ***ipversion*** , ***datacenter*** , ***platform***
 
 Optional arguments: None
 
-Description: Get a list of all ip adresses that are 
+Description: Get a list of all ip adresses that are
         available and not used on any account or server.
 
 Example: 
@@ -627,7 +627,7 @@ Required arguments: None
 Optional arguments: ***used*** , ***serverid*** , ***ipversion*** , ***datacenter*** , ***platform***
 
 Description: List all ip adresses that are reserved
-        on this account. This is both ip-adresses that are beeing used by 
+        on this account. This is both ip-adresses that are beeing used by
         servers and those that are free, on this account. You are able to filter
         the results using the optional arguments.
 
@@ -670,7 +670,7 @@ Required arguments: ***ipaddress***
 Optional arguments: None
 
 Description: Take an free ip and add it to this account.
-        You can list free ips with the function ip/listfree. Once you have 
+        You can list free ips with the function ip/listfree. Once you have
         reserved an free ip on this account you can add it to a server with
         the ip/add function.
 
@@ -691,7 +691,7 @@ Required arguments: ***ipaddress***
 
 Optional arguments: None
 
-Description: Return an unused ip-address to the pool 
+Description: Return an unused ip-address to the pool
         of free ips. This ip cannot be allocated to an server.
         If it is, you have to remove it first with the ip/remove
         function before you can release it with ip/release.
@@ -713,13 +713,13 @@ Required arguments: ***serverid*** , ***ipaddress***
 
 Optional arguments: None
 
-Description: Add an ip-adress to an server. The ip has to 
-        be free, but reserved on this account. You are able to list ip-adresses 
-        with ip/listown and reserve on this account by using ip/take. 
-        To find free ips you can use ip/listfree. When adding an ip to 
+Description: Add an ip-adress to an server. The ip has to
+        be free, but reserved on this account. You are able to list ip-adresses
+        with ip/listown and reserve on this account by using ip/take.
+        To find free ips you can use ip/listfree. When adding an ip to
         an Xen-server you have to configure the server yourself, unless the
-        ip was added during the creation of the server (server/create). You 
-        can get detailed information such as gateway and netmask using the 
+        ip was added during the creation of the server (server/create). You
+        can get detailed information such as gateway and netmask using the
         ip/details-function.
 
 Example: 
@@ -739,10 +739,10 @@ Required arguments: ***ipaddress***
 
 Optional arguments: ***release***
 
-Description: Remove an ip from a server. This does not 
-        release it back to GleSYS pool of free ips. It just removes it from 
-        the server and keeps it on the account so that you can use it for 
-        other servers or the same server at a later time. If you want to 
+Description: Remove an ip from a server. This does not
+        release it back to GleSYS pool of free ips. It just removes it from
+        the server and keeps it on the account so that you can use it for
+        other servers or the same server at a later time. If you want to
         remove the ip from this account entirely, use the function ip/release.
 
 Example: 
