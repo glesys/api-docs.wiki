@@ -79,7 +79,8 @@ Optional arguments: ***statustype***
 Description: Get status information about a server.
         This information may contain on/off-status, cpu/memory/hdd-usage,
         bandwidth consumption and uptime. Not all information is supported
-        by all platforms.
+        by all platforms. To get specific details use the statustype
+        parameter (comma separated for multiple).
 
 Example: 
 
