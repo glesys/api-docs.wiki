@@ -44,6 +44,7 @@
 * 710 - ip/remove, Unable to remove ip from stopped vz-server.
 * 711 - ip/remove, Unable to remove ip from server (most likely not on a server)
 * 712 - ip/listfree, Unsupported combination of ipversion/datacenter/platform.
+* 713 - ip/add, max number of ips per server reached.
 
 ## 8XX - archive
 * 801 - archive/list, could not list all archives for this account.
