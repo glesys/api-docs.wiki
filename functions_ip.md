@@ -132,10 +132,10 @@ Required arguments: ***serverid*** , ***ipaddress***
 
 Optional arguments: None
 
-Description: Add an ip-adress to an server. The ip has to
-        be free, but reserved on this account. You are able to list ip-adresses
-        with ip/listown and reserve on this account by using ip/take.
-        To find free ips you can use ip/listfree. When adding an ip to
+Description: Add an ip-adress to an server. The ip has to 
+        be free, but reserved on this account. You are able to list ip-adresses 
+        with ip/listown and reserve on this account by using ip/take. 
+        To find free ips you can use ip/listfree. When adding an ip to 
         an Xen-server you have to configure the server yourself, unless the
         ip was added during the creation of the server (server/create). You
         can get detailed information such as gateway and netmask using the
