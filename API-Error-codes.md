@@ -121,3 +121,4 @@
 * 1602 - login failed (unknown error)
 * 1603 - Google Authenticator OTP required
 * 1604 - Yubikey OTP required
+* 1605 - Not logged in as a user
