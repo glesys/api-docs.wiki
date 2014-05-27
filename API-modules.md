@@ -16,3 +16,4 @@
 * [transaction](functions_transaction)
 * [vpn](functions_vpn)
 * [loadbalancer](functions_loadbalancer)
+* [user](functions_user)
