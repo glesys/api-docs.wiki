@@ -42,7 +42,7 @@ Required arguments: None
 
 Optional arguments: ***name***
 
-Description: TODO
+Description: Update information about the current user.
 
 Example: 
 

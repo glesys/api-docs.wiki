@@ -189,7 +189,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: List all prices for all operations (registrations, transfers etc) for all TLDs supported by GleSYS.
 
 Example: 
 

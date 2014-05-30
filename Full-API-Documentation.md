@@ -155,6 +155,12 @@
 1. [disabletwofactor](#userdisabletwofactor)
 1. [changepassword](#userchangepassword)
 
+##api
+
+1. [maintenance](#apimaintenance)
+1. [serviceinfo](#apiserviceinfo)
+1. [listfunctions](#apilistfunctions)
+
 #server module
 
 <a name='serverlist'></a>
@@ -542,7 +548,7 @@ Required arguments: ***serverid***
 
 Optional arguments: None
 
-Description: TODO
+Description: List all isos available for mounting in a virtual machine
 
 Example: 
 
@@ -561,7 +567,7 @@ Required arguments: ***serverid***
 
 Optional arguments: ***isofile***
 
-Description: TODO
+Description: Mount one of the isos listed in server/listiso on a virtual machine. This currently only supports vmware-servers.
 
 Example: 
 
@@ -580,7 +586,7 @@ Required arguments: ***archiveusername*** , ***archivepassword*** , ***archivepa
 
 Optional arguments: None
 
-Description: TODO
+Description: Add a iso for future usage with server/mountiso. Upload the iso to an GleSYS archive volume and provide the path to the iso together with the username and password to the archive volume.
 
 Example: 
 
@@ -953,7 +959,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: List all prices for all operations (registrations, transfers etc) for all TLDs supported by GleSYS.
 
 Example: 
 
@@ -2177,7 +2183,7 @@ Required arguments: None
 
 Optional arguments: ***name***
 
-Description: TODO
+Description: Update information about the current user.
 
 Example: 
 
@@ -2283,6 +2289,65 @@ Description: Change password for the currently logged in user. This require otp-
 Example: 
 
     curl -X POST -d currentpassword=[data]&newpassword=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
+
+[Back to table of contents.](#top)
+
+#api module
+
+<a name='apimaintenance'></a>
+##api/maintenance
+
+Url: `https://api.glesys.com/api/maintenance`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of GleSYS services that are in maintenance mode.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/maintenance/
+
+[Back to table of contents.](#top)
+
+<a name='apiserviceinfo'></a>
+##api/serviceinfo
+
+Url: `https://api.glesys.com/api/serviceinfo`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/serviceinfo/
+
+[Back to table of contents.](#top)
+
+<a name='apilistfunctions'></a>
+##api/listfunctions
+
+Url: `https://api.glesys.com/api/listfunctions`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/listfunctions/
 
 [Back to table of contents.](#top)
 

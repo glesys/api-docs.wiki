@@ -17,3 +17,4 @@
 * [vpn](functions_vpn)
 * [loadbalancer](functions_loadbalancer)
 * [user](functions_user)
+* [api](functions_api)

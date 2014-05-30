@@ -411,7 +411,7 @@ Required arguments: ***serverid***
 
 Optional arguments: None
 
-Description: TODO
+Description: List all isos available for mounting in a virtual machine
 
 Example: 
 
@@ -430,7 +430,7 @@ Required arguments: ***serverid***
 
 Optional arguments: ***isofile***
 
-Description: TODO
+Description: Mount one of the isos listed in server/listiso on a virtual machine. This currently only supports vmware-servers.
 
 Example: 
 
@@ -449,7 +449,7 @@ Required arguments: ***archiveusername*** , ***archivepassword*** , ***archivepa
 
 Optional arguments: None
 
-Description: TODO
+Description: Add a iso for future usage with server/mountiso. Upload the iso to an GleSYS archive volume and provide the path to the iso together with the username and password to the archive volume.
 
 Example: 
 
