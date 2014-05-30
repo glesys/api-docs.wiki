@@ -2645,7 +2645,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: Service information. This is also available on drift.glesys.se.
 
 Example: 
 
@@ -2664,7 +2664,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: TODO
+Description: List all functions in the api
 
 Example: 
 
