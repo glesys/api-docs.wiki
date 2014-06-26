@@ -6,6 +6,7 @@
 1. [list](#transactionlist)
 1. [cancel](#transactioncancel)
 1. [start](#transactionstart)
+1. [acknowledge](#transactionacknowledge)
 
 
 <a name='transactionlist'></a>
@@ -62,6 +63,25 @@ Description: Start a pending transaction immediately.
 Example: 
 
     curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
+
+[Back to table of contents.](#top)
+
+<a name='transactionacknowledge'></a>
+##transaction/acknowledge
+
+Url: `https://api.glesys.com/transaction/acknowledge`
+
+Method: Only Https **POST**
+
+Required arguments: ***transactionid***
+
+Optional arguments: None
+
+Description: Acknowledges the failed transaction, which will stop the alerts of it.
+
+Example: 
+
+    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
 
 [Back to table of contents.](#top)
 
