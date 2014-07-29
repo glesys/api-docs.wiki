@@ -308,7 +308,7 @@ Method: Only Https **POST**
 
 Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword***
 
-Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth***
+Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode***
 
 Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
