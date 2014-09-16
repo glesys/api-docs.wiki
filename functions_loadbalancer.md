@@ -66,15 +66,15 @@ Url: `https://api.glesys.com/loadbalancer/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***name*** , ***datacenter*** , ***ipaddress***
+Required arguments: ***name*** , ***datacenter***
 
-Optional arguments: None
+Optional arguments: ***ip*** , ***ipv6***
 
-Description: Creates a new loadbalancer instance
+Description: Creates a new loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d name=[data]&datacenter=[data]&ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
+    curl -X POST -d name=[data]&datacenter=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
 
 [Back to table of contents.](#top)
 
