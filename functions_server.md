@@ -159,7 +159,7 @@ Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** ,
 Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
         instead of an ip address, one will be choosen for you, automatically.
-        If you dont supply the ip argument, one will be choosen for you.
+        If you dont supply the ip argument, one will be choosen for you, both for ipv4 and for ipv6.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
 Example: 
