@@ -56,6 +56,7 @@
 1. [deleterecord](#domaindeleterecord)
 1. [allowedarguments](#domainallowedarguments)
 1. [changenameservers](#domainchangenameservers)
+1. [legacywebhosting](#domainlegacywebhosting)
 
 ##archive
 
@@ -1135,6 +1136,25 @@ Description: Change nameservers for a domain. Check the registrarinfo field in d
 Example: 
 
     curl -X POST -d domainname=[data]&ns1=[data]&ns2=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
+
+[Back to table of contents.](#top)
+
+<a name='domainlegacywebhosting'></a>
+##domain/legacywebhosting
+
+Url: `https://api.glesys.com/domain/legacywebhosting`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List domains on the account that have been migrated from web hosting accounts.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/legacywebhosting/
 
 [Back to table of contents.](#top)
 
