@@ -19,6 +19,9 @@
 1. [removebackend](#loadbalancerremovebackend)
 1. [removefrontend](#loadbalancerremovefrontend)
 1. [destroy](#loadbalancerdestroy)
+1. [addcertificate](#loadbalanceraddcertificate)
+1. [removecertificate](#loadbalancerremovecertificate)
+1. [listcertificate](#loadbalancerlistcertificate)
 
 
 <a name='loadbalancerlist'></a>
@@ -106,9 +109,10 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***name*** , ***port*** , ***backendname***
 
-Optional arguments: None
+Optional arguments: ***sslcertificate***
 
-Description: Creates a frontend on specified loadbalancer. It will bind to a port on the loadbalancer instance and forward it to the specified backend.
+Description: Creates a frontend on specified loadbalancer.
+    It will bind to a port on the loadbalancer instance and forward it to the specified backend.
 
 Example: 
 
@@ -125,7 +129,7 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***frontendname***
 
-Optional arguments: ***port***
+Optional arguments: ***sslcertificate*** , ***port***
 
 Description: Edit a frontend on a loadbalancer.
 
@@ -146,8 +150,10 @@ Required arguments: ***loadbalancerid*** , ***name***
 
 Optional arguments: ***mode*** , ***stickysession***
 
-Description: Creates a backend on specified loadbalancer. It will forward traffic from related frontend to specified targets. 
-Mode will default to TCP but HTTP mode can be used to get more HTTP specific functions as StickySessions which will route traffic from a specific client only to a specific target.
+Description: Creates a backend on specified loadbalancer.
+    It will forward traffic from related frontend to specified targets.
+    Mode will default to TCP but HTTP mode can be used to get more HTTP specific functions as StickySessions
+    which will route traffic from a specific client only to a specific target.
 
 Example: 
 
@@ -185,7 +191,8 @@ Required arguments: ***loadbalancerid*** , ***backendname*** , ***ipaddress*** ,
 
 Optional arguments: None
 
-Description: Creates as target which will represent one of the servers related backends will forward traffic to.
+Description: Creates as target which will represent one of the servers related
+    backends will forward traffic to.
 
 Example: 
 
@@ -323,6 +330,65 @@ Description: Completly destroys a specified loadbalancer instance
 Example: 
 
     curl -X POST -d loadbalancerid=[data]&keepip=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalanceraddcertificate'></a>
+##loadbalancer/addcertificate
+
+Url: `https://api.glesys.com/loadbalancer/addcertificate`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***certificatename*** , ***certificate***
+
+Optional arguments: None
+
+Description: Add ssl certficate to loadbalancer instance. certificate should be a
+    base64 encoded .pem file that contains a certificate and a private key.
+    Note: ssl will not automatically be used, you will need to added it to a frontend.
+
+Example: 
+
+    curl -X POST -d loadbalancerid=[data]&certificatename=[data]&certificate=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addcertificate/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancerremovecertificate'></a>
+##loadbalancer/removecertificate
+
+Url: `https://api.glesys.com/loadbalancer/removecertificate`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***certificatename***
+
+Optional arguments: None
+
+Description: Removes ssl certificate from loadbalancer instance.
+
+Example: 
+
+    curl -X POST -d loadbalancerid=[data]&certificatename=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancerlistcertificate'></a>
+##loadbalancer/listcertificate
+
+Url: `https://api.glesys.com/loadbalancer/listcertificate`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***loadbalancerid***
+
+Optional arguments: None
+
+Description: List certificate attached to an loadbalancer instance.
+
+Example: 
+
+    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
 
 [Back to table of contents.](#top)
 
