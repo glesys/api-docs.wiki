@@ -145,7 +145,7 @@ Description: Pay one (or more) invoices with an payment card
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
+    curl -X POST -d "invoicenumbers=[data]&paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
 
 [Back to table of contents.](#top)
 
@@ -164,7 +164,7 @@ Description: Pay one (or more) invoices with paypal
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
+    curl -X POST -d "invoicenumbers=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
 
 [Back to table of contents.](#top)
 

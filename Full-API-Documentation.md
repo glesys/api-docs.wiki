@@ -219,7 +219,7 @@ Description: Get detailed information about a server such as hostname, hardware 
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/details/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/details/
 
 [Back to table of contents.](#top)
 
@@ -242,7 +242,7 @@ Description: Get status information about a server.
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/status/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/status/
 
 [Back to table of contents.](#top)
 
@@ -261,7 +261,7 @@ Description: Reboots a server. Does the same thing as server/stop with type set 
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/reboot/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/reboot/
 
 [Back to table of contents.](#top)
 
@@ -280,7 +280,7 @@ Description: Shutdown, power off or reboot a server. Not all shutdown types are 
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/stop/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/stop/
 
 [Back to table of contents.](#top)
 
@@ -299,7 +299,7 @@ Description: Power up (boot) a server.
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/start/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/start/
 
 [Back to table of contents.](#top)
 
@@ -322,7 +322,7 @@ Description: Create a new virtual server.
 
 Example: 
 
-    curl -X POST -d datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
+    curl -X POST -d "datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
 
 [Back to table of contents.](#top)
 
@@ -343,7 +343,7 @@ Description: Destroy a server and remove all files
 
 Example: 
 
-    curl -X POST -d serverid=[data]&keepip=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/destroy/
+    curl -X POST -d "serverid=[data]&keepip=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/destroy/
 
 [Back to table of contents.](#top)
 
@@ -365,7 +365,7 @@ Description: Edit the configuration of a server.
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/edit/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/edit/
 
 [Back to table of contents.](#top)
 
@@ -390,7 +390,7 @@ Description: Create an copy (clone) of another server.
 
 Example: 
 
-    curl -X POST -d serverid=[data]&hostname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/clone/
+    curl -X POST -d "serverid=[data]&hostname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/clone/
 
 [Back to table of contents.](#top)
 
@@ -413,7 +413,7 @@ Description: Only for OpenVZ. Get the beancounter limits for a server.
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/limits/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/limits/
 
 [Back to table of contents.](#top)
 
@@ -434,7 +434,7 @@ Description: Only for OpenVZ. Resets the failcount
 
 Example: 
 
-    curl -X POST -d serverid=[data]&type=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resetlimit/
+    curl -X POST -d "serverid=[data]&type=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resetlimit/
 
 [Back to table of contents.](#top)
 
@@ -456,7 +456,7 @@ Description: Get all the connection information you
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/console/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/console/
 
 [Back to table of contents.](#top)
 
@@ -475,7 +475,7 @@ Description: Reset the root-password of a OpenVZ-server to a password of your ch
 
 Example: 
 
-    curl -X POST -d serverid=[data]&rootpassword=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resetpassword/
+    curl -X POST -d "serverid=[data]&rootpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resetpassword/
 
 [Back to table of contents.](#top)
 
@@ -535,7 +535,7 @@ Description: Return resource usage over time for server.
 
 Example: 
 
-    curl -X POST -d serverid=[data]&resource=[data]&resolution=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resourceusage/
+    curl -X POST -d "serverid=[data]&resource=[data]&resolution=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/resourceusage/
 
 [Back to table of contents.](#top)
 
@@ -554,7 +554,7 @@ Description: List all costs for this server such as cpu-, memory-, license- and 
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/costs/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/costs/
 
 [Back to table of contents.](#top)
 
@@ -573,7 +573,7 @@ Description: List all isos available for mounting in a virtual machine
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/listiso/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/listiso/
 
 [Back to table of contents.](#top)
 
@@ -592,7 +592,7 @@ Description: Mount one of the isos listed in server/listiso on a virtual machine
 
 Example: 
 
-    curl -X POST -d serverid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/mountiso/
+    curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/mountiso/
 
 [Back to table of contents.](#top)
 
@@ -611,7 +611,7 @@ Description: Add a iso for future usage with server/mountiso. Upload the iso to 
 
 Example: 
 
-    curl -X POST -d archiveusername=[data]&archivepassword=[data]&archivepath=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/addiso/
+    curl -X POST -d "archiveusername=[data]&archivepassword=[data]&archivepath=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/addiso/
 
 [Back to table of contents.](#top)
 
@@ -633,7 +633,7 @@ Description: Get a list of all ip adresses that are
 
 Example: 
 
-    curl -X POST -d ipversion=[data]&datacenter=[data]&platform=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/listfree/
+    curl -X POST -d "ipversion=[data]&datacenter=[data]&platform=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/listfree/
 
 [Back to table of contents.](#top)
 
@@ -676,7 +676,7 @@ Description: Get detailed information about an
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/details/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/details/
 
 [Back to table of contents.](#top)
 
@@ -698,7 +698,7 @@ Description: Take an free ip and add it to this account.
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/take/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/take/
 
 [Back to table of contents.](#top)
 
@@ -720,7 +720,7 @@ Description: Return an unused ip-address to the pool
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/release/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/release/
 
 [Back to table of contents.](#top)
 
@@ -747,7 +747,7 @@ Description: Add an ip-adress to an server or loadbalancer.
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/add/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/add/
 
 [Back to table of contents.](#top)
 
@@ -770,7 +770,7 @@ Description: Remove an ip from a server. This does not
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/remove/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/remove/
 
 [Back to table of contents.](#top)
 
@@ -789,7 +789,7 @@ Description: Sets PTR data for an IP. Use ip/listown or ip/details to get curren
 
 Example: 
 
-    curl -X POST -d ipaddress=[data]&data=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/setptr/
+    curl -X POST -d "ipaddress=[data]&data=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/setptr/
 
 [Back to table of contents.](#top)
 
@@ -808,7 +808,7 @@ Description: Resets PTR to default value
 
 Example: 
 
-    curl -X POST -d ipaddress=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/resetptr/
+    curl -X POST -d "ipaddress=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/ip/resetptr/
 
 [Back to table of contents.](#top)
 
@@ -850,7 +850,7 @@ Description: Add a domain to our dns-system. Some default records will be create
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/add/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/add/
 
 [Back to table of contents.](#top)
 
@@ -869,7 +869,7 @@ Description: Register a domain. The domain has to be added to the account first 
 
 Example: 
 
-    curl -X POST -d domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/register/
+    curl -X POST -d "domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/register/
 
 [Back to table of contents.](#top)
 
@@ -888,7 +888,7 @@ Description: Transfer a domain to glesys. The domain has to be added to the acco
 
 Example: 
 
-    curl -X POST -d domainname=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/transfer/
+    curl -X POST -d "domainname=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/transfer/
 
 [Back to table of contents.](#top)
 
@@ -907,7 +907,7 @@ Description: Renew a domain. The domain has to be added to the account first by 
 
 Example: 
 
-    curl -X POST -d domainname=[data]&numyears=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/renew/
+    curl -X POST -d "domainname=[data]&numyears=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/renew/
 
 [Back to table of contents.](#top)
 
@@ -926,7 +926,7 @@ Description: Activate/deactivate autorenewal for a domain.
 
 Example: 
 
-    curl -X POST -d domainname=[data]&autorenew=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/setautorenew/
+    curl -X POST -d "domainname=[data]&autorenew=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/setautorenew/
 
 [Back to table of contents.](#top)
 
@@ -945,7 +945,7 @@ Description: Gets detailed information about this domain. This is basically the 
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/details/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/details/
 
 [Back to table of contents.](#top)
 
@@ -966,7 +966,7 @@ Description: Checks if the domain is available for registration.
 
 Example: 
 
-    curl -X POST -d search=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/available/
+    curl -X POST -d "search=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/available/
 
 [Back to table of contents.](#top)
 
@@ -1004,7 +1004,7 @@ Description: Edit soa for a domain in our dns-system
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/edit/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/edit/
 
 [Back to table of contents.](#top)
 
@@ -1023,7 +1023,7 @@ Description: Delete a domain from the dns system
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/delete/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/delete/
 
 [Back to table of contents.](#top)
 
@@ -1042,7 +1042,7 @@ Description: Update a records dns information
 
 Example: 
 
-    curl -X POST -d recordid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/updaterecord/
+    curl -X POST -d "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/updaterecord/
 
 [Back to table of contents.](#top)
 
@@ -1061,7 +1061,7 @@ Description: List records for a given domain. This information includes the reco
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/listrecords/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/listrecords/
 
 [Back to table of contents.](#top)
 
@@ -1080,7 +1080,7 @@ Description: Adds a dns record to a domain
 
 Example: 
 
-    curl -X POST -d domainname=[data]&host=[data]&type=[data]&data=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/addrecord/
+    curl -X POST -d "domainname=[data]&host=[data]&type=[data]&data=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/addrecord/
 
 [Back to table of contents.](#top)
 
@@ -1099,7 +1099,7 @@ Description: Removes a dns record from a domain. Get the recordid from domain/li
 
 Example: 
 
-    curl -X POST -d recordid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/deleterecord/
+    curl -X POST -d "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/deleterecord/
 
 [Back to table of contents.](#top)
 
@@ -1138,7 +1138,7 @@ Description: Change nameservers for a domain. Check the registrarinfo field in d
 
 Example: 
 
-    curl -X POST -d domainname=[data]&ns1=[data]&ns2=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
+    curl -X POST -d "domainname=[data]&ns1=[data]&ns2=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
 
 [Back to table of contents.](#top)
 
@@ -1178,7 +1178,7 @@ Description: Get detailed information about an archive volume.
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/details/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/details/
 
 [Back to table of contents.](#top)
 
@@ -1197,7 +1197,7 @@ Description: Delete a archive volume. All files on the volume are permanently de
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/delete/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/delete/
 
 [Back to table of contents.](#top)
 
@@ -1235,7 +1235,7 @@ Description: Create a new backup volume. Size is in gigabytes.
 
 Example: 
 
-    curl -X POST -d username=[data]&password=[data]&size=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/create/
+    curl -X POST -d "username=[data]&password=[data]&size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/create/
 
 [Back to table of contents.](#top)
 
@@ -1254,7 +1254,7 @@ Description: Change the password for an archive user.
 
 Example: 
 
-    curl -X POST -d username=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changepassword/
+    curl -X POST -d "username=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changepassword/
 
 [Back to table of contents.](#top)
 
@@ -1276,7 +1276,7 @@ Description: Resize an archive volume. It is only
 
 Example: 
 
-    curl -X POST -d username=[data]&size=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/resize/
+    curl -X POST -d "username=[data]&size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/resize/
 
 [Back to table of contents.](#top)
 
@@ -1295,7 +1295,7 @@ Description: Change the description of an archive.
 
 Example: 
 
-    curl -X POST -d username=[data]&description=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changedescription/
+    curl -X POST -d "username=[data]&description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changedescription/
 
 [Back to table of contents.](#top)
 
@@ -1377,7 +1377,7 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/list/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/list/
 
 [Back to table of contents.](#top)
 
@@ -1396,7 +1396,7 @@ Description: Edit an email account and change things like quota, password, autor
 
 Example: 
 
-    curl -X POST -d emailaccount=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editaccount/
+    curl -X POST -d "emailaccount=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editaccount/
 
 [Back to table of contents.](#top)
 
@@ -1415,7 +1415,7 @@ Description: Delete an email-account or alias.
 
 Example: 
 
-    curl -X POST -d email=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/delete/
+    curl -X POST -d "email=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/delete/
 
 [Back to table of contents.](#top)
 
@@ -1434,7 +1434,7 @@ Description: Create an email account. Allowed values for antispam is 0-5.
 
 Example: 
 
-    curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createaccount/
+    curl -X POST -d "emailaccount=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createaccount/
 
 [Back to table of contents.](#top)
 
@@ -1453,7 +1453,7 @@ Description: Gets quota information about an account. How much is being used and
 
 Example: 
 
-    curl -X POST -d emailaccount=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/quota/
+    curl -X POST -d "emailaccount=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/quota/
 
 [Back to table of contents.](#top)
 
@@ -1472,7 +1472,7 @@ Description: Create an email alias.
 
 Example: 
 
-    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createalias/
+    curl -X POST -d "emailalias=[data]&goto=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createalias/
 
 [Back to table of contents.](#top)
 
@@ -1491,7 +1491,7 @@ Description: Edit an email alias.
 
 Example: 
 
-    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editalias/
+    curl -X POST -d "emailalias=[data]&goto=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editalias/
 
 [Back to table of contents.](#top)
 
@@ -1648,7 +1648,7 @@ Description: Pay one (or more) invoices with an payment card
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data]&paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
+    curl -X POST -d "invoicenumbers=[data]&paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
 
 [Back to table of contents.](#top)
 
@@ -1667,7 +1667,7 @@ Description: Pay one (or more) invoices with paypal
 
 Example: 
 
-    curl -X POST -d invoicenumbers=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
+    curl -X POST -d "invoicenumbers=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
 
 [Back to table of contents.](#top)
 
@@ -1756,7 +1756,7 @@ Description: Creates a new livechat session. You will get a sessionid and a sess
 
 Example: 
 
-    curl -X POST -d name=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/newsession/
+    curl -X POST -d "name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/newsession/
 
 [Back to table of contents.](#top)
 
@@ -1777,7 +1777,7 @@ Description: Gets all messages in the current chat session. If you set the optio
 
 Example: 
 
-    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/getmessages/
+    curl -X POST -d "sessionid=[data]&sessionkey=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/getmessages/
 
 [Back to table of contents.](#top)
 
@@ -1796,7 +1796,7 @@ Description: Closes the current session.
 
 Example: 
 
-    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/closesession/
+    curl -X POST -d "sessionid=[data]&sessionkey=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/closesession/
 
 [Back to table of contents.](#top)
 
@@ -1815,7 +1815,7 @@ Description: Posts a message to the current session.
 
 Example: 
 
-    curl -X POST -d sessionid=[data]&sessionkey=[data]&message=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/postmessage/
+    curl -X POST -d "sessionid=[data]&sessionkey=[data]&message=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/postmessage/
 
 [Back to table of contents.](#top)
 
@@ -1853,7 +1853,7 @@ Description: This function can be used to know if the current session is active 
 
 Example: 
 
-    curl -X POST -d sessionid=[data]&sessionkey=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/sessioninfo/
+    curl -X POST -d "sessionid=[data]&sessionkey=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/livechat/sessioninfo/
 
 [Back to table of contents.](#top)
 
@@ -1874,7 +1874,7 @@ Description: Change the password for this account.
 
 Example: 
 
-    curl -X POST -d password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
+    curl -X POST -d "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
 
 [Back to table of contents.](#top)
 
@@ -1933,7 +1933,7 @@ Description: Remove a paymentcard from GleSYS systems.
 
 Example: 
 
-    curl -X POST -d paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/delete/
+    curl -X POST -d "paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/delete/
 
 [Back to table of contents.](#top)
 
@@ -1952,7 +1952,7 @@ Description: Edit the description, autodebit and sort of an payment card.
 
 Example: 
 
-    curl -X POST -d paymentcardid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/edit/
+    curl -X POST -d "paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/edit/
 
 [Back to table of contents.](#top)
 
@@ -1971,7 +1971,7 @@ Description: Get an url that needs to be visited to add a new payment card.
 
 Example: 
 
-    curl -X POST -d description=[data]&language=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/add/
+    curl -X POST -d "description=[data]&language=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/add/
 
 [Back to table of contents.](#top)
 
@@ -2011,7 +2011,7 @@ Description: Add a new contact person for this customer. You can limit the perso
 
 Example: 
 
-    curl -X POST -d name=[data]&email=[data]&role=[data]&receiveservicenotices=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/add/
+    curl -X POST -d "name=[data]&email=[data]&role=[data]&receiveservicenotices=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/add/
 
 [Back to table of contents.](#top)
 
@@ -2030,7 +2030,7 @@ Description: Add a new contact person for this customer. You can limit the perso
 
 Example: 
 
-    curl -X POST -d contactpersonid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/edit/
+    curl -X POST -d "contactpersonid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/edit/
 
 [Back to table of contents.](#top)
 
@@ -2049,7 +2049,7 @@ Description: Delete a contact person
 
 Example: 
 
-    curl -X POST -d contactpersonid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/delete/
+    curl -X POST -d "contactpersonid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/delete/
 
 [Back to table of contents.](#top)
 
@@ -2089,7 +2089,7 @@ Description: Cancel a pending transaction.
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
 
 [Back to table of contents.](#top)
 
@@ -2108,7 +2108,7 @@ Description: Start a pending transaction immediately.
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
 
 [Back to table of contents.](#top)
 
@@ -2127,7 +2127,7 @@ Description: Acknowledges the failed transaction, which will stop the alerts of 
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
 
 [Back to table of contents.](#top)
 
@@ -2167,7 +2167,7 @@ Description: Create a new vpn-user. Usernames has to be prefixed with your accou
 
 Example: 
 
-    curl -X POST -d username=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
+    curl -X POST -d "username=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
 
 [Back to table of contents.](#top)
 
@@ -2186,7 +2186,7 @@ Description: Delete a vpn-user from this account.
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
 
 [Back to table of contents.](#top)
 
@@ -2205,7 +2205,7 @@ Description: Enable/disable and change password for an vpn-user.
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
 
 [Back to table of contents.](#top)
 
@@ -2245,7 +2245,7 @@ Description: Detailed information about a loadbalancer instance
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/details/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/details/
 
 [Back to table of contents.](#top)
 
@@ -2264,7 +2264,7 @@ Description: Creates a new loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d name=[data]&datacenter=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
+    curl -X POST -d "name=[data]&datacenter=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
 
 [Back to table of contents.](#top)
 
@@ -2283,7 +2283,7 @@ Description: Edit a loadbalancer
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edit/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edit/
 
 [Back to table of contents.](#top)
 
@@ -2303,7 +2303,7 @@ Description: Creates a frontend on specified loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&name=[data]&port=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addfrontend/
+    curl -X POST -d "loadbalancerid=[data]&name=[data]&port=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addfrontend/
 
 [Back to table of contents.](#top)
 
@@ -2322,7 +2322,7 @@ Description: Edit a frontend on a loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&frontendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editfrontend/
+    curl -X POST -d "loadbalancerid=[data]&frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editfrontend/
 
 [Back to table of contents.](#top)
 
@@ -2344,7 +2344,7 @@ Description: Creates a backend on specified loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&name=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addbackend/
+    curl -X POST -d "loadbalancerid=[data]&name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addbackend/
 
 [Back to table of contents.](#top)
 
@@ -2363,7 +2363,7 @@ Description: Edit a frontend on a loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editbackend/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editbackend/
 
 [Back to table of contents.](#top)
 
@@ -2383,7 +2383,7 @@ Description: Creates as target which will represent one of the servers related
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&ipaddress=[data]&port=[data]&name=[data]&weight=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addtarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&ipaddress=[data]&port=[data]&name=[data]&weight=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addtarget/
 
 [Back to table of contents.](#top)
 
@@ -2402,7 +2402,7 @@ Description: Removes specified target
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&name=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
 
 [Back to table of contents.](#top)
 
@@ -2421,7 +2421,7 @@ Description: Enables specified target.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/enabletarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/enabletarget/
 
 [Back to table of contents.](#top)
 
@@ -2440,7 +2440,7 @@ Description: Disables specified target. A disabled target will NOT recive any tr
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/disabletarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/disabletarget/
 
 [Back to table of contents.](#top)
 
@@ -2459,7 +2459,7 @@ Description: Edit the options for the specified target.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
 
 [Back to table of contents.](#top)
 
@@ -2478,7 +2478,7 @@ Description: Remove a specified backend.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
 
 [Back to table of contents.](#top)
 
@@ -2497,7 +2497,7 @@ Description: Remove a specifed fronted.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&frontendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
+    curl -X POST -d "loadbalancerid=[data]&frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
 
 [Back to table of contents.](#top)
 
@@ -2516,7 +2516,7 @@ Description: Completly destroys a specified loadbalancer instance
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&keepip=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
+    curl -X POST -d "loadbalancerid=[data]&keepip=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
 
 [Back to table of contents.](#top)
 
@@ -2537,7 +2537,7 @@ Description: Add ssl certficate to loadbalancer instance. certificate should be 
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&certificatename=[data]&certificate=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addcertificate/
+    curl -X POST -d "loadbalancerid=[data]&certificatename=[data]&certificate=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addcertificate/
 
 [Back to table of contents.](#top)
 
@@ -2556,7 +2556,7 @@ Description: Removes ssl certificate from loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&certificatename=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
+    curl -X POST -d "loadbalancerid=[data]&certificatename=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
 
 [Back to table of contents.](#top)
 
@@ -2575,7 +2575,7 @@ Description: List certificate attached to an loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
 
 [Back to table of contents.](#top)
 
@@ -2640,7 +2640,7 @@ connections from just a few ip adresses and can limit which functions they can b
 
 Example: 
 
-    curl -X POST -d username=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/login/
+    curl -X POST -d "username=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/login/
 
 [Back to table of contents.](#top)
 
@@ -2678,7 +2678,7 @@ Description: Enable twofactor authentication for the currently logged in user.
 
 Example: 
 
-    curl -X POST -d method=[data]&secret=[data]&verification=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/enabletwofactor/
+    curl -X POST -d "method=[data]&secret=[data]&verification=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/enabletwofactor/
 
 [Back to table of contents.](#top)
 
@@ -2697,7 +2697,7 @@ Description: Disable twofactor authentication for the currently logged in user.
 
 Example: 
 
-    curl -X POST -d password=[data]&otp=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/disabletwofactor/
+    curl -X POST -d "password=[data]&otp=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/disabletwofactor/
 
 [Back to table of contents.](#top)
 
@@ -2716,7 +2716,7 @@ Description: Change password for the currently logged in user. This require otp-
 
 Example: 
 
-    curl -X POST -d currentpassword=[data]&newpassword=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
+    curl -X POST -d "currentpassword=[data]&newpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
 
 [Back to table of contents.](#top)
 

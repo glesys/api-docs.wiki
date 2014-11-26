@@ -43,7 +43,7 @@ Description: Create a new vpn-user. Usernames has to be prefixed with your accou
 
 Example: 
 
-    curl -X POST -d username=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
+    curl -X POST -d "username=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
 
 [Back to table of contents.](#top)
 
@@ -62,7 +62,7 @@ Description: Delete a vpn-user from this account.
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
 
 [Back to table of contents.](#top)
 
@@ -81,7 +81,7 @@ Description: Enable/disable and change password for an vpn-user.
 
 Example: 
 
-    curl -X POST -d username=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
+    curl -X POST -d "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
 
 [Back to table of contents.](#top)
 

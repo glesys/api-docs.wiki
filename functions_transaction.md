@@ -43,7 +43,7 @@ Description: Cancel a pending transaction.
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
 
 [Back to table of contents.](#top)
 
@@ -62,7 +62,7 @@ Description: Start a pending transaction immediately.
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
 
 [Back to table of contents.](#top)
 
@@ -81,7 +81,7 @@ Description: Acknowledges the failed transaction, which will stop the alerts of 
 
 Example: 
 
-    curl -X POST -d transactionid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
+    curl -X POST -d "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
 
 [Back to table of contents.](#top)
 

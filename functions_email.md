@@ -71,7 +71,7 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
 
 Example: 
 
-    curl -X POST -d domainname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/list/
+    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/list/
 
 [Back to table of contents.](#top)
 
@@ -90,7 +90,7 @@ Description: Edit an email account and change things like quota, password, autor
 
 Example: 
 
-    curl -X POST -d emailaccount=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editaccount/
+    curl -X POST -d "emailaccount=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editaccount/
 
 [Back to table of contents.](#top)
 
@@ -109,7 +109,7 @@ Description: Delete an email-account or alias.
 
 Example: 
 
-    curl -X POST -d email=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/delete/
+    curl -X POST -d "email=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/delete/
 
 [Back to table of contents.](#top)
 
@@ -128,7 +128,7 @@ Description: Create an email account. Allowed values for antispam is 0-5.
 
 Example: 
 
-    curl -X POST -d emailaccount=[data]&password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createaccount/
+    curl -X POST -d "emailaccount=[data]&password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createaccount/
 
 [Back to table of contents.](#top)
 
@@ -147,7 +147,7 @@ Description: Gets quota information about an account. How much is being used and
 
 Example: 
 
-    curl -X POST -d emailaccount=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/quota/
+    curl -X POST -d "emailaccount=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/quota/
 
 [Back to table of contents.](#top)
 
@@ -166,7 +166,7 @@ Description: Create an email alias.
 
 Example: 
 
-    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createalias/
+    curl -X POST -d "emailalias=[data]&goto=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/createalias/
 
 [Back to table of contents.](#top)
 
@@ -185,7 +185,7 @@ Description: Edit an email alias.
 
 Example: 
 
-    curl -X POST -d emailalias=[data]&goto=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editalias/
+    curl -X POST -d "emailalias=[data]&goto=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/editalias/
 
 [Back to table of contents.](#top)
 

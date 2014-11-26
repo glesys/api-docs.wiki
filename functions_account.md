@@ -22,7 +22,7 @@ Description: Change the password for this account.
 
 Example: 
 
-    curl -X POST -d password=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
+    curl -X POST -d "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
 
 [Back to table of contents.](#top)
 

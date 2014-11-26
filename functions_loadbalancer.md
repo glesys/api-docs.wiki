@@ -58,7 +58,7 @@ Description: Detailed information about a loadbalancer instance
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/details/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/details/
 
 [Back to table of contents.](#top)
 
@@ -77,7 +77,7 @@ Description: Creates a new loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d name=[data]&datacenter=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
+    curl -X POST -d "name=[data]&datacenter=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/create/
 
 [Back to table of contents.](#top)
 
@@ -96,7 +96,7 @@ Description: Edit a loadbalancer
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edit/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edit/
 
 [Back to table of contents.](#top)
 
@@ -116,7 +116,7 @@ Description: Creates a frontend on specified loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&name=[data]&port=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addfrontend/
+    curl -X POST -d "loadbalancerid=[data]&name=[data]&port=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addfrontend/
 
 [Back to table of contents.](#top)
 
@@ -135,7 +135,7 @@ Description: Edit a frontend on a loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&frontendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editfrontend/
+    curl -X POST -d "loadbalancerid=[data]&frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editfrontend/
 
 [Back to table of contents.](#top)
 
@@ -157,7 +157,7 @@ Description: Creates a backend on specified loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&name=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addbackend/
+    curl -X POST -d "loadbalancerid=[data]&name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addbackend/
 
 [Back to table of contents.](#top)
 
@@ -176,7 +176,7 @@ Description: Edit a frontend on a loadbalancer.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editbackend/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editbackend/
 
 [Back to table of contents.](#top)
 
@@ -196,7 +196,7 @@ Description: Creates as target which will represent one of the servers related
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&ipaddress=[data]&port=[data]&name=[data]&weight=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addtarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&ipaddress=[data]&port=[data]&name=[data]&weight=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addtarget/
 
 [Back to table of contents.](#top)
 
@@ -215,7 +215,7 @@ Description: Removes specified target
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&name=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
 
 [Back to table of contents.](#top)
 
@@ -234,7 +234,7 @@ Description: Enables specified target.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/enabletarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/enabletarget/
 
 [Back to table of contents.](#top)
 
@@ -253,7 +253,7 @@ Description: Disables specified target. A disabled target will NOT recive any tr
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/disabletarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/disabletarget/
 
 [Back to table of contents.](#top)
 
@@ -272,7 +272,7 @@ Description: Edit the options for the specified target.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data]&targetname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]&targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
 
 [Back to table of contents.](#top)
 
@@ -291,7 +291,7 @@ Description: Remove a specified backend.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&backendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
+    curl -X POST -d "loadbalancerid=[data]&backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
 
 [Back to table of contents.](#top)
 
@@ -310,7 +310,7 @@ Description: Remove a specifed fronted.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&frontendname=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
+    curl -X POST -d "loadbalancerid=[data]&frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
 
 [Back to table of contents.](#top)
 
@@ -329,7 +329,7 @@ Description: Completly destroys a specified loadbalancer instance
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&keepip=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
+    curl -X POST -d "loadbalancerid=[data]&keepip=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
 
 [Back to table of contents.](#top)
 
@@ -350,7 +350,7 @@ Description: Add ssl certficate to loadbalancer instance. certificate should be 
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&certificatename=[data]&certificate=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addcertificate/
+    curl -X POST -d "loadbalancerid=[data]&certificatename=[data]&certificate=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addcertificate/
 
 [Back to table of contents.](#top)
 
@@ -369,7 +369,7 @@ Description: Removes ssl certificate from loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data]&certificatename=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
+    curl -X POST -d "loadbalancerid=[data]&certificatename=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
 
 [Back to table of contents.](#top)
 
@@ -388,7 +388,7 @@ Description: List certificate attached to an loadbalancer instance.
 
 Example: 
 
-    curl -X POST -d loadbalancerid=[data] -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
+    curl -X POST -d "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
 
 [Back to table of contents.](#top)
 
