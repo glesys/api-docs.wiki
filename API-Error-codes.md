@@ -64,6 +64,7 @@
 * 907 - unable to register domain
 * 908 - unable to transfer domain
 * 910 - unable to change nameservers
+* 911 - invalid record type for domain
 
 
 ## 10XX - email
