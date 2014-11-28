@@ -65,6 +65,7 @@
 * 908 - unable to transfer domain
 * 910 - unable to change nameservers
 * 911 - invalid record type for domain
+* 912 - not allowed to add arpa domain
 
 
 ## 10XX - email
