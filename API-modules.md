@@ -18,3 +18,4 @@
 * [loadbalancer](functions_loadbalancer)
 * [user](functions_user)
 * [api](functions_api)
+* [sshkey](functions_sshkey)

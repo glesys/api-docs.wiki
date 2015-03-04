@@ -182,6 +182,12 @@
 1. [serviceinfo](#apiserviceinfo)
 1. [listfunctions](#apilistfunctions)
 
+##sshkey
+
+1. [add](#sshkeyadd)
+1. [list](#sshkeylist)
+1. [remove](#sshkeyremove)
+
 #server module
 
 <a name='serverlist'></a>
@@ -312,7 +318,7 @@ Method: Only Https **POST**
 
 Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword***
 
-Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode***
+Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey***
 
 Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
@@ -2776,6 +2782,65 @@ Description: List all functions in the api
 Example: 
 
     curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/listfunctions/
+
+[Back to table of contents.](#top)
+
+#sshkey module
+
+<a name='sshkeyadd'></a>
+##sshkey/add
+
+Url: `https://api.glesys.com/sshkey/add`
+
+Method: Only Https **POST**
+
+Required arguments: ***sshkey*** , ***description***
+
+Optional arguments: None
+
+Description: Add public sshkey to your account which can be used when deploying new servers.
+
+Example: 
+
+    curl -X POST -d "sshkey=[data]&description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/add/
+
+[Back to table of contents.](#top)
+
+<a name='sshkeylist'></a>
+##sshkey/list
+
+Url: `https://api.glesys.com/sshkey/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List your saved sshkeys.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/list/
+
+[Back to table of contents.](#top)
+
+<a name='sshkeyremove'></a>
+##sshkey/remove
+
+Url: `https://api.glesys.com/sshkey/remove`
+
+Method: Only Https **POST**
+
+Required arguments: ***sshkeyids***
+
+Optional arguments: None
+
+Description: Remove specified sshkey.
+
+Example: 
+
+    curl -X POST -d "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
 
 [Back to table of contents.](#top)
 
