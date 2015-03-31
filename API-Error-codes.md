@@ -66,6 +66,7 @@
 * 910 - unable to change nameservers
 * 911 - invalid record type for domain
 * 912 - not allowed to add arpa domain
+* 913 - cannot delete domains with active email accounts to email aliases.
 
 
 ## 10XX - email
