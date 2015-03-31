@@ -226,9 +226,11 @@ Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
-Optional arguments: None
+Optional arguments: ***forcedeleteemail***
 
-Description: Delete a domain from the dns system
+Description: Deletes a domain from the dns system. By default, you will get an error message if
+        you try to delete a domain with active email accounts or active email aliases. To override this,
+        and force the removal of all the emailaccounts on the domain, set the forcedeleteemail parameter to true.
 
 Example: 
 
