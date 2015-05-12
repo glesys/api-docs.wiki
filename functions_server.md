@@ -6,6 +6,7 @@
 1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)
+1. [backup](#serverbackup)
 1. [reboot](#serverreboot)
 1. [stop](#serverstop)
 1. [start](#serverstart)
@@ -85,6 +86,25 @@ Description: Get status information about a server.
 Example: 
 
     curl -X POST -d "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/status/
+
+[Back to table of contents.](#top)
+
+<a name='serverbackup'></a>
+##server/backup
+
+Url: `https://api.glesys.com/server/backup`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid*** , ***enabled***
+
+Optional arguments: None
+
+Description: Enable or disable backup for a server. Currently only supported for VMWare servers.
+
+Example: 
+
+    curl -X POST -d "serverid=[data]&enabled=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/backup/
 
 [Back to table of contents.](#top)
 
