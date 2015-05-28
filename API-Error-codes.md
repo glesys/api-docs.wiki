@@ -31,6 +31,7 @@
 * 621 - server , could not find server on serverplatform
 * 622 - server/create, Could not create server. Maintenance.
 * 623 - server/backup, Invalid backup type and server platform combination.
+* 624 - server/create, Password is required for the specified template
 
 ## 7XX - ip
 * 701 - ip/details,
