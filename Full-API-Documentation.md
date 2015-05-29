@@ -246,6 +246,7 @@ Description: Get status information about a server.
         bandwidth consumption and uptime. Not all information is supported
         by all platforms. To get specific details use the statustype
         parameter (comma separated for multiple).
+        Cpu-, memory-, disk- and bandwidth-usage is cached for one minute.
 
 Example: 
 
@@ -336,9 +337,9 @@ Url: `https://api.glesys.com/server/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores*** , ***rootpassword***
+Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores***
 
-Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey***
+Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword***
 
 Description: Create a new virtual server.
         An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
@@ -348,7 +349,7 @@ Description: Create a new virtual server.
 
 Example: 
 
-    curl -X POST -d "datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]&rootpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
+    curl -X POST -d "datacenter=[data]&platform=[data]&hostname=[data]&templatename=[data]&disksize=[data]&memorysize=[data]&cpucores=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/create/
 
 [Back to table of contents.](#top)
 
