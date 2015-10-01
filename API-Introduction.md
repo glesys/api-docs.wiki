@@ -1,17 +1,17 @@
 #Introduction to GleSYS API
 
-- [Background and introduction](#background)
-- [Authentication / authorization](#authentication)
-    - [Permanent API key](#permanentapikey)
+- [Background and introduction](#background-and-introduction)
+- [Authentication / authorization](#authentication--authorization)
+    - [Permanent API key](#permanent-api-key)
     - [Temporary key](#temporary-key)
-    - [Login types](#logintypes)
-        - [Backwards compatibility](#backwards-compatibility)
-    - [Anonymous authentication](#anonymousauthentication)
-- [API Documentation](#documentation)
-    - [Introduction to GleSYS API](#introduction)
+		- [Contexts](#contexts)   
+	- [Anonymous authentication](#anonymous-authentication)
+	- [Backwards compatibility](#backwards-compatibility)
+- [API Documentation](#api-documentation)
+    - [Introduction to GleSYS API](#introduction-to-glesys-api-1)
     - [Examples](#examples)
-- [RESTful (Not really)](#restful)
-- [Construction of API calls](#apicalls)
+- [RESTful (Not really)](#restful-not-really)
+- [Construction of API calls](#construction-of-api-calls)
     - [URL](#url)
     - [Arguments](#arguments)
     - [Formats](#formats)
@@ -19,7 +19,7 @@
         - [Output](#output)
 - [Testing](#testing)
     - [cURL](#curl)
-    - [Wiztools RESTClient](#wiztools)
+    - [Wiztools RESTClient](#wiztools-restclient)
 
 <a name="background"></a>
 ##Background and introduction
