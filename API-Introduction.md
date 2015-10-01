@@ -2,7 +2,7 @@
 
 - [Background and introduction](#background)
 - [Authentication / authorization](#authentication)
-    - [Permanent API key](#permanentkey)
+    - [Permanent API key](#permanentapikey)
     - [Temporary key](#temporarykey)
     - [Login types](#logintypes)
         - [Backwards compatibility](#backwards-compatibility)
@@ -34,7 +34,7 @@ from a one-liner to an full-fledged control panel. Please send
 any examples, feedback or suggestions to [support@glesys.se](mailto:support@glesys.se).
 There might be some good discounts in it for you!
 
-<a name=authentication></a>
+<a name="authentication"></a>
 ##Authentication / Authorization
 
 There are two ways of authenticating against the GleSYS API:
@@ -49,7 +49,7 @@ The three different types of contexts (as provided by the login with a temporary
 1. **customernumber** - has permission to customer specific functions like invoicing and contact information.
 1. **account** - a cloud account has permission to functions that handle servers, domains, IPs and more. 
 
-<a name=permanentapikey></a>
+<a name="permanentapikey"></a>
 ### Permanent API key
 
 An API key is created for a cloud account and it's customer. You can create and mange your API keys in the the control panel [API keys page](https://customer.glesys.com/#api/keys). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
