@@ -1,9 +1,13 @@
 #Introduction to GleSYS API
 
 - [Background and introduction](#background)
-- [Preparations](#preparations)
-    - [API keys](#keys)
-    - [API documentation](#documentation)
+- [Authentication / authorization](#authentication)
+    - [Permanent API key](#apikey)
+    - [Temporary token](#token)
+    - [Login types](#logintypes)
+        - [Backwards compatibility](#backwardscompatibility)
+    - [Anonymous authentication](#anonymousauthentication)
+- [API Documentation](#documentation)
     - [Introduction to GleSYS API](#introduction)
     - [Examples](#examples)
 - [RESTful (Not really)](#restful)
@@ -11,159 +15,210 @@
     - [URL](#url)
     - [Arguments](#arguments)
     - [Formats](#formats)
+        - [Input](#input)
+        - [Output](#output)
 - [Testing](#testing)
     - [cURL](#curl)
     - [Wiztools RESTClient](#wiztools)
 
-<a name=background>
+<a name="background"></a>
 ##Background and introduction
-The purpose of GleSYS API (application programming interface) is to allow
-our customers to access their services and make changes from any script. 
-We don't want our API to be a limited subset  of functions compared to 
-our control panel. If you can do it on customer.glesys.com,
-you should be able to do it through api.glesys.com. We are not fully there yet but we
-are working hard on getting there.
+The purpose of the GleSYS API (application programming interface) is to allow our customers to access their services and make changes from any script. We don't want our API to be a limited subset  of functions compared to our control panel. If you can do it on [customer.glesys.com](https://customer.glesys.com),
+you should be able to do it through api.glesys.com. We are not fully there yet but we are working hard on getting there.
 
-Please let us know if you find any bugs or if you have any
-suggestions on how we can improve our API or our Control Panel.
+Please let us know if you find any bugs or if you have any suggestions on how we can improve our API or our Control Panel.
 
-We are also looking for examples that we can publish under 
-<a href="https://github.com/GleSYS/API"> Examples</a>. It can be anything 
+We are also looking for examples that we can publish in our
+[examples repository here on github](https://github.com/GleSYS/API). It can be anything
 from a one-liner to an full-fledged control panel. Please send
-any examples, feedback or suggestions to 
-<a href="support@glesys.se">support@glesys.se</a>.
+any examples, feedback or suggestions to [support@glesys.se](mailto:support@glesys.se).
 There might be some good discounts in it for you!
 
-<a name=preparations>
-##Preparations
-The first thing you need in order to access GleSYS API is an user name and an 
-API key. A new API key can be generated here in GleSYS Control Panel, 
-by going to the <a href="https://customer.glesys.com/#api/keys">API keys page</a>. 
-You should also go through the documentation available here on 
-customer.glesys.com.
+<a name=authentication></a>
+##Authentication / Authorization
 
-The API section of this Control Panel contains the following subsections.
+There are two ways of authenticating against the GleSYS API:
 
-<a name=keys>
-###API keys
-The <a href="https://customer.glesys.com/#api/keys">API keys page</a> is where you can create new 
-        API keys. Each key has a list of allowed hosts. Only these hosts are allowed
-        to use this key. You can supply an IP address, an IP range or a host name.
+1. **Permanent API key** - The permanent API key is a precreated password key for a cloud account and its customer. It has a configurable list of hosts that are allowed to used it and a list of functions that it is allowed to be used for.
+1. **Temporary key** -
+The solution with a temporary key works by first logging into the API to get the temporary key and then send a context and this key to the api on any following calls.
+
+The three different types of contexts (as provided by the login with a temporary key) are:
+
+1. **username** - has permissions to user specific functions like editing the user details. This represents your personal user.
+1. **customernumber** - has permission to customer specific functions like invoicing and contact information.
+1. **account** - a cloud account has permission to functions that handle servers, domains, IPs and more. 
+
+<a name=apikey></a>
+### Permanent API key
+
+An API key is created for a cloud account and it's customer. You can create and mange your API keys in the the control panel [API keys page](https://customer.glesys.com/#api/keys). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
 
 _Examples:_
 
-    192.0.2.7 
+    192.0.2.7
     192.0.2.0/24
     workstation.example.com
 
-You also have to specify which functions each API key is allowed to access.
-This makes it possible to create an key that only has access to 
-start/stop/restart server, for example. It is good practice to restrict 
-your API keys as much as possible.
 
-Please observe that the default settings for an API key is to not 
-allow any hosts and deny access to all functions. You have to change 
-this after you create the key in order for it to be useful.
+You also have to specify which API functions that are allowed to be accessed with the key. This makes it possible to create a key that only has access to a part of the available functions. For example to start, stop or restart a server. It is a good practice to restrict your API keys as much as possible.
 
-<a name=documentation>
-###API documentation
-<a href="https://github.com/GleSYS/API/wiki/API-Documentation">Documentation for all API functions.</a> This is automatically generated
-from an call to the API. That makes this documentation available 
-directly from the API. More information on how to access the
-documentation that way is available below in the 
-<a href="#apicalls">Construction of API calls</a> section.
+Please observe that the default settings for an API key is denied access to all functions for all hosts. You have to change this after you create the key in order to use it.
+
+You can now execute API calls, using HTTP authentication, with a cloud account as username and the API key as password.
+
+<a href=token></a>
+### Temporary key
+
+A temporary key is generated by logging in against the api with a username and password by using the `user/login` function. The documentation for this function can be found [here](https://github.com/GleSYS/API/wiki/functions_user#userlogin). The API responds with a list of cloud accounts and customer numbers that the user has permissions to access. When calling the api, these cloud accounts, customer numbers or the username of the user can be provided as the username in the api call to set the context of the call. One temporary key can therefore be used to list servers on multiple different cloud accounts, by changing which cloud account is sent to the api as the username.
+
+The username used for logging in can either be an email address or, for older users, a cloud account name. More information about this can be found in the [Backwards compatibility section](#backwardscompatibility)
+
+To sum up:
+
+1. Call the `user/login` function. 
+1. Find a list of the username, cloudaccounts and customernumbers together with the temporary key.
+1. Use the username, the cloud account or the customer number as the username and the temporary key in the HTTP authentication to make other calls to the api.
+
+**Example:**
+
+Get a token by calling the `api/login` function. Send `username=test@example.com&password=mypassword12` as POST data. 
+
+_The following data will be returned:_
+
+    ...
+    "login": {
+          "username": "test@example.com",
+          "apikey": "8e729..4f974b",
+          "accounts": [
+            {
+              "account": "cl12345",
+              "description": "My own projects"
+            },
+            {
+              "account": "cl98765",
+              "description": "Work"
+            }
+          ],
+          "customers": [
+            {
+              "customernumber": "12345",
+              "description": "Private"
+            }
+          ]
+    }
+    ...
+   
+(The example has been shortened.)
+
+This customer has access to two cloud accounts; one for his own personal projects and one for the company he works for. 
+
+He also has access to one customer. In this case it is the customer that owns the cloud account where he has his personal projects. The user does not have access to the customer of the company he works for.
+
+The user can now execute API calls, using HTTP authentication, with a username and the token as password:
+
+* `cl98765:8e729..4f974b`@`server/list` - Lists all servers on CL12345
+* `cl12345:8e729..4f974b`@`domain/list` - Lists all domains on CL45678
+* `12345:8e729..4f974b`@`invoice/list` - Lists all invoices on the customer 1234
+* `test@example.com:8e729..4f974b`@`user/enabletwofactor` - Enables twofactor authentication on the user login `test@example.com`
+
+<a href=logintypes></a>
+#### Contexts
+
+As you can see in the examples above, the username will be used to define the context of the api-call. If you have access to multiple cloud accounts and you want to list all servers from one of these accounts, you need to set this account as the username and the temporary key as password. The temporary key generated by `api/login` is valid for all contexts that you have access to.
+
+Depending on if you send a username, customername or a cloud account as the username in the http authentication you will have access to different functions in the API. The documentation for each API module (for example `user` or `server`) will list what kind of authorization is required for that function.
+
+A general overview:
+
+* customer: invoice and customer modules
+* user: payment card and user modules
+* cloud account: almost everything else
+
+Please look at the API documentation for full details.
+
+<a href=anonymousauthentication></a>
+###Anonymous authentication
+
+Some modules in the API can be accessed anonymously. No authentication needs to be supplied for these.
+
+These are:
+
+* livechat
+* changelog
+* api
+
+The `changelog` and `api` modules are for information purposes, such as service problems and changelogs for the API.
+
+The `livechat` module can be used with both authentication and anonymously. The difference is only that the GleSYS support staff is able to verify that you have access to the account, if you are authenticated.
+
+<a name=documentation></a>
+
+<a href=backwardscompatibility></a>
+###Backwards compatibility
+
+We previously used cloud accounts directly for logging in to our control panel and API. We have since then worked on improving this by adding real users. This means that multiple persons can access the same cloud account and have twofactor authentication, payment cards and more, independent from each other. It also means that you won’t have to log in and out of different cloud accounts to manage all your GleSYS services.
+
+To stay backwards compatible we have migrated all our previous cloud account logins to user logins. These work exactly as a regular login (where an email address is the username). These user logins uses the cloud account name as the username and the password that was previously set on the cloud account as the password. These users have access to their own cloud account and customer. We will provide functionality in our controlpanel to help you converting this cloud account based login to a real, emailaddress based, login.
+
+##API documentation
+The [documentation for all API functions](https://github.com/GleSYS/API/wiki/API-Documentation) is automatically generated and delivered by a call to the API. More information on how to access the documentation this way is available in the [Construction of API calls](#apicalls) section.
     
-If you feel that anything is missing or unclear in 
-this documentation, please let us know by sending an email
-to <a href="mailto:support@glesys.se">support@glesys.se</a>
-or by using the feedback form to the left on this page.
+If you feel that anything is missing or unclear in this documentation, please let us know by sending an email to <mailto:support@glesys.se>.
 
-
-<a name=introduction>
+<a name=introduction></a>
 ###Introduction to GleSYS API
 This document.
 
-<a name=examples>
+<a name=examples></a>
 ###Examples
-<a href="https://github.com/GleSYS/API">On this page</a> we are trying to build a collection of examples that
-you can use directly of modify to fit your needs. If you write a
-script that uses our API, please consider sharing it. 
-We reward examples with  discounts!
+[In our examples repository on github](https://github.com/GleSYS/API) we are trying to build a collection of examples that you can use directly or modify to fit your needs. If you write a script that uses our API, please consider sharing it. We reward examples with discounts!
 
-<a name=restful>
+<a name=restful></a>
 ##RESTful (Not really)
-All calls to GleSYS API are made through the HTTP protocol. 
-The supported methods are POST and GET. All calls support POST but
-not all support GET. It is insecure to send passwords and other
-sensitive information in URLs so functions that need this type of
-information doesn't support GET. For a full list of functions and
-what methods they support go to the 
-<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation</a>.
+All calls to GleSYS API are made through the HTTP protocol. The supported methods are POST and GET. All calls support POST but not all support GET. It is insecure to send passwords and other sensitive information in URLs so functions that need this type of information doesn't support GET. For a full list of functions and what methods they support go to the [API Documentation](https://github.com/GleSYS/API/wiki/API-Documentation).
 
-RESTful APIs often use the GET, POST, PUT and DELETE methods of
-the HTTP protocol. We think this would make our API overcomplicated.
-Because of this we mainly use the POST method. We have also added
-support for the GET method to some functions. If a function supports
-both POST and GET, it doesn't matter what method you use, they are
+RESTful APIs often use the GET, POST, PUT and DELETE methods of the HTTP protocol. We think this would make our API overcomplicated. Our API started out very small and simple and have gradually grown. Because of this we choose to only use the POST method and a clear module/function structure. We have also added support for the GET method to some functions. If a function supports both POST and GET, it doesn't matter what method you use, they are
 functionally identical.
 
-The reason for adding support for GET is that it is so simple to use. 
-You could just use an web browser (or script) to visit
-<i>https://CL12345:API-KEY@api.glesys.com/server/list</i> to list your servers.
-If you use a web browser you can even leave out the user name and password,
-visit <i>https://api.glesys.com/server/list</i> and let the browser ask
-you for the information.
+The reason for adding support for GET is that it is so simple to use. You could just use a web browser (or script) to visit _https://CL12345:API-KEY@api.glesys.com/server/list_ to list your servers.
+If you use a web browser you can even leave out the username and password, visit _https://api.glesys.com/server/list_ and let the browser ask you for the information.
 
-<a name=apicalls>
+<a name=apicalls></a>
 ##Construction of API calls
 
-<a name=url>
+<a name=url></a>
 ###URL
 The URL of an API call is constructed in the following manner.
 
 `https://api.glesys.com/module/function/`
 
-You will always need to supply the name of the module and the name of the function that you want to call. 
-If you request the URL `https://api.glesys.com/server/list` you make a call to the list function of the server module. This function will list all servers on your account.
+You will always need to supply the name of the module and the name of the function that you want to call.
+If you request the URL `https://api.glesys.com/server/list` you make a call to the `list` function of the `server` module. This function will list all servers on your account.
 
+If you make a request directly to `https://api.glesys.com/` without supplying a module or a function, you will get a list of all available modules. If you make a request to an existing module but leave out the name of the function, you will get a list of all functions that are available in this module (ex: `https://api.glesys.se/server` ). The same information is also available on the [API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation).
 
-If you make a request directly to `https://api.glesys.com/` without 
-supplying a module or a function, you will get a list of all 
-available modules. If you make an request to an existing module but
-leave out the name of the function, you will get a list of all functions
-that is available in this module (ex: `https://api.glesys.se/server` ).
-The same information is also available on the 
-<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation page</a>.
-
-<a name=arguments>
+<a name=arguments></a>
 ###Arguments
-Many of the functions also take arguments. Some of the arguments are required and
-some of them are optional. For a full list of arguments for each
-function, and which are required or optional, take a look at the
-<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API Documentation</a>.
+Many of the functions also take arguments. Some of the arguments are required and some of them are optional. For a full list of arguments for each function, and which are required or optional, take a look at the [API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation)
         
-If you use the POST method the arguments should be provided in the body of
-the request. It could look like this:
+If you use the POST method the arguments should be provided in the body of the request. It could look like this:
 
 `serverid=vz123&type=reboot`
 
-Together with the url `https://api.glesys.com/server/stop` , 
-this call will reboot the server with serverid vz123.
+Together with the url `https://api.glesys.com/server/stop`, this call will reboot the server with serverid vz123.
 
 If you use GET, all arguments is listed in the url in the following format:
 
-`serverid/vz123/type/reboot`
+`argumentname1/value1/argumentname2/value2`
 
-The complete URL in this case will then become:
+The complete URL for listing free IPv6 addresses in Falkenberg for the OpenVZ platform would then become:
 
-`https://api.glesys.com/server/stop/serverid/vz123/type/reboot`
+`https://api.glesys.com/ip/listfree/platform/OpenVZ/datacenter/Falkenberg/ipversion/6`
 
-This call will also reboot the server with serverid vz123.
+If a function is called and the arguments doesn't pass validation, an error describing what went wrong is displayed. Be sure to escape any arguments passed to the API. For instance, replace spaces with + signs. A call to the function server/create with the following arguments;
 
-If a function is called and the arguments doesn't pass validation, an error describing what went wrong is displayed. Be sure to escape any arguments passed to the API. For instance, replace spaces with + signs.
-A call to the function server/create with the following arguments;
-
-`disksize=five&template=Windows+3.11&platform=Xen`
+`disksize=five&template=Windows+3.11&platform=VMware`
 
 will result in the following output.
 
@@ -193,8 +248,43 @@ will result in the following output.
 
 This makes the API somewhat self documenting.
 
-<a name=formats>
+<a name=formats></a>
 ###Formats
+
+You can choose both the input and output format of the request and output format.
+
+<a name=input></a>
+####Input
+You set the format of the data sent to the API by setting the `Content-Type` header in the request.
+
+We support two formats: `application/x-www-form-urlencoded` and `application/json`.
+
+**Full example using urlencoded data:**
+
+    POST /server/details HTTP/1.1
+    Authorization: Basic ...
+    Content-Type: application/x-www-form-urlencoded
+    Host: api.glesys.com
+    Connection: close
+    User-Agent: SomeApiClient
+    Content-Length: 18
+    
+    serverid=vz1234567
+    
+**Full example using jsonencoded data:**
+    
+    POST /server/details HTTP/1.1
+    Authorization: Basic ...
+    Content-Type: application/json
+    Host: api.glesys.com
+    Connection: close
+    User-Agent: SomeApiClient
+    Content-Length: 24
+    
+    {"serverid":"vz1152749"}
+
+<a name=output></a>
+####Output
 You can also change the format of the output from the API. You do this by setting the format argument. This can be added to the URL both for GET and POST requests.
 
 If you want to list all servers on your account in JSON format you can do so by using the following URL.
@@ -204,66 +294,50 @@ If you want to list all servers on your account in JSON format you can do so by 
 At this moment we have support for the following formats:
 `xml, rawxml, json, serialize, php`
 
+The format can also be set together with the other arguments in the POST data.
+
 We are open for suggestions so feel free to contact us if you think a format is missing.
 
-XML is the standard format.
+XML is the standard format, however, requests made with the content-type `application/json` will automatically return data in json format.
 
-<a name=testing>
+<a name=testing></a>
 ##Testing
 
-<a name=curl>
+<a name=curl></a>
 ###cURL
-To use cURL is probably the easiest way to test our API. Just visit the 
-<a href="https://github.com/GleSYS/API/wiki/API-Documentation">API documentation page</a> and copy the curl 
-examples that are available for each of the functions. Just change 
-the user name, API key and set the parameters to real values and 
-run the command.
+To use cURL it is probably the easiest way to test our API. Just visit the
+[API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation) and copy the curl examples that are available for each of the functions. Just change the username, API key, set the parameters to real values and run the command.
 
-<a name=wiztools>
+<a name=wiztools></a>
 ###Wiztools RESTClient
-Another great way to test our API is to download the Wiztools RESTClient.
-It is based on Java and should be able to run on most platforms.
-It can be found here:
-<a href="http://code.google.com/p/rest-client/">http://code.google.com/p/rest-client/</a>
+Another great way to test our API is to download the Wiztools RESTClient. It is based on Java and should be able to run on most platforms. It can be found here:
+<http://code.google.com/p/rest-client/>
 
 For starters, download and run the application.
 
-As the URL, type in `https://api.glesys.com` followed by the module
-and the function. To list servers, you should type in 
-`https://api.glesys.com/server/list`.
+As the URL, type in `https://api.glesys.com` followed by the module and the function. To list servers, you should type in `https://api.glesys.com/server/list`.
 
-In the Method tab, set the HTTP Method to GET or POST. You can take a 
-look at the documentation to see which functions support which method.
-It is safe to select POST here as all functions support POST.
+In the Method tab, set the HTTP Method to GET or POST. You can take a look at the documentation to see which functions support which method. It is safe to select POST here as all functions support POST.
 
-If you use POST, you first have to change the Content-Type. Click on the
-button with the pencil and window in the Body tab. Select 
-`application/x-www-form-urlencoded` as the content-type. 
+If you use POST, you have to set the Content-Type. Click on the button with the pencil and window in the Body tab. Select `application/x-www-form-urlencoded` as the content-type.
 Leave the charset as UTF-8.
 
-The arguments can now be listed in the text-field in the body tab in
-the following format:
+The arguments can now be listed in the text-field in the body tab in the following format:
 
-`serverid=vz123&type=reboot`
+`platform=OpenVZ&datacenter=Falkenberg&ipversion=6`
 
-The URL should just be set to reference the module and function. 
-In this case: `https://api.glesys.com/server/stop`.
+The URL should be set to reference the module and function. In this case: `https://api.glesys.com/server/details`.
 
-If you use GET, all arguments is listed in the URL in the following format:
+If you use GET, all arguments are listed in the URL in the following format:
 
-`serverid/vz123/type/reboot`
+`platform/OpenVZ/datacenter/Falkenberg/ipversion/6`
 
 The complete url in this case will then become:
 
-`https://api.glesys.com/server/stop/serverid/vz123/type/reboot`
+`https://api.glesys.com/ip/listfree/platform/OpenVZ/datacenter/Falkenberg/ipversion/6`
 
-Last, but not least, you need to supply your user name and 
-password (API key) in the Auth tab.
+Last, but not least, you need to supply your username and password (API key) in the Auth tab.
         
-Execute the api call by clicking the button with arrows next to the
-URL field.
+Execute the API call by clicking the button with arrows next to the URL field.
 
-Tip: Save your request by going to File->Save Request in the menu. 
-This way you can just open the saved request the next time you start
-the application and wont have to fill our user name, API key,
-Content-Type etc.
+Tip: Save your request by going to File->Save Request in the menu. This way you can just open the saved request the next time you start the application and won’t have to fill our username, API key, Content-Type etc.
