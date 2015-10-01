@@ -1,8 +1,21 @@
 #transaction module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_List and manage transactions that have been created by the API._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [list](#transactionlist)
 1. [cancel](#transactioncancel)
 1. [start](#transactionstart)
@@ -10,7 +23,7 @@
 
 
 <a name='transactionlist'></a>
-##transaction/list
+###transaction/list
 
 Url: `https://api.glesys.com/transaction/list`
 
@@ -29,7 +42,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactioncancel'></a>
-##transaction/cancel
+###transaction/cancel
 
 Url: `https://api.glesys.com/transaction/cancel`
 
@@ -48,7 +61,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactionstart'></a>
-##transaction/start
+###transaction/start
 
 Url: `https://api.glesys.com/transaction/start`
 
@@ -67,7 +80,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactionacknowledge'></a>
-##transaction/acknowledge
+###transaction/acknowledge
 
 Url: `https://api.glesys.com/transaction/acknowledge`
 

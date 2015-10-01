@@ -1,8 +1,21 @@
 #vpn module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Set up and handle VPN-accounts._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [listusers](#vpnlistusers)
 1. [createuser](#vpncreateuser)
 1. [deleteuser](#vpndeleteuser)
@@ -10,7 +23,7 @@
 
 
 <a name='vpnlistusers'></a>
-##vpn/listusers
+###vpn/listusers
 
 Url: `https://api.glesys.com/vpn/listusers`
 
@@ -29,7 +42,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpncreateuser'></a>
-##vpn/createuser
+###vpn/createuser
 
 Url: `https://api.glesys.com/vpn/createuser`
 
@@ -48,7 +61,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpndeleteuser'></a>
-##vpn/deleteuser
+###vpn/deleteuser
 
 Url: `https://api.glesys.com/vpn/deleteuser`
 
@@ -67,7 +80,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpnedituser'></a>
-##vpn/edituser
+###vpn/edituser
 
 Url: `https://api.glesys.com/vpn/edituser`
 

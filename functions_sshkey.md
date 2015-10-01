@@ -1,15 +1,28 @@
 #sshkey module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Module for managing SSH keys that can be used for GleSYS servers._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [add](#sshkeyadd)
 1. [list](#sshkeylist)
 1. [remove](#sshkeyremove)
 
 
 <a name='sshkeyadd'></a>
-##sshkey/add
+###sshkey/add
 
 Url: `https://api.glesys.com/sshkey/add`
 
@@ -28,7 +41,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='sshkeylist'></a>
-##sshkey/list
+###sshkey/list
 
 Url: `https://api.glesys.com/sshkey/list`
 
@@ -47,7 +60,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='sshkeyremove'></a>
-##sshkey/remove
+###sshkey/remove
 
 Url: `https://api.glesys.com/sshkey/remove`
 

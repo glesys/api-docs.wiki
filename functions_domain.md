@@ -1,8 +1,21 @@
 #domain module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [list](#domainlist)
 1. [add](#domainadd)
 1. [register](#domainregister)
@@ -24,7 +37,7 @@
 
 
 <a name='domainlist'></a>
-##domain/list
+###domain/list
 
 Url: `https://api.glesys.com/domain/list`
 
@@ -44,7 +57,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainadd'></a>
-##domain/add
+###domain/add
 
 Url: `https://api.glesys.com/domain/add`
 
@@ -64,7 +77,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainregister'></a>
-##domain/register
+###domain/register
 
 Url: `https://api.glesys.com/domain/register`
 
@@ -83,7 +96,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaintransfer'></a>
-##domain/transfer
+###domain/transfer
 
 Url: `https://api.glesys.com/domain/transfer`
 
@@ -102,7 +115,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainrenew'></a>
-##domain/renew
+###domain/renew
 
 Url: `https://api.glesys.com/domain/renew`
 
@@ -121,7 +134,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainsetautorenew'></a>
-##domain/setautorenew
+###domain/setautorenew
 
 Url: `https://api.glesys.com/domain/setautorenew`
 
@@ -140,7 +153,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindetails'></a>
-##domain/details
+###domain/details
 
 Url: `https://api.glesys.com/domain/details`
 
@@ -159,7 +172,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainavailable'></a>
-##domain/available
+###domain/available
 
 Url: `https://api.glesys.com/domain/available`
 
@@ -180,7 +193,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainpricelist'></a>
-##domain/pricelist
+###domain/pricelist
 
 Url: `https://api.glesys.com/domain/pricelist`
 
@@ -199,7 +212,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainedit'></a>
-##domain/edit
+###domain/edit
 
 Url: `https://api.glesys.com/domain/edit`
 
@@ -218,7 +231,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindelete'></a>
-##domain/delete
+###domain/delete
 
 Url: `https://api.glesys.com/domain/delete`
 
@@ -239,7 +252,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainupdaterecord'></a>
-##domain/updaterecord
+###domain/updaterecord
 
 Url: `https://api.glesys.com/domain/updaterecord`
 
@@ -258,7 +271,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainlistrecords'></a>
-##domain/listrecords
+###domain/listrecords
 
 Url: `https://api.glesys.com/domain/listrecords`
 
@@ -277,7 +290,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainaddrecord'></a>
-##domain/addrecord
+###domain/addrecord
 
 Url: `https://api.glesys.com/domain/addrecord`
 
@@ -296,7 +309,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindeleterecord'></a>
-##domain/deleterecord
+###domain/deleterecord
 
 Url: `https://api.glesys.com/domain/deleterecord`
 
@@ -315,7 +328,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainallowedarguments'></a>
-##domain/allowedarguments
+###domain/allowedarguments
 
 Url: `https://api.glesys.com/domain/allowedarguments`
 
@@ -335,7 +348,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainchangenameservers'></a>
-##domain/changenameservers
+###domain/changenameservers
 
 Url: `https://api.glesys.com/domain/changenameservers`
 
@@ -354,7 +367,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainlegacywebhosting'></a>
-##domain/legacywebhosting
+###domain/legacywebhosting
 
 Url: `https://api.glesys.com/domain/legacywebhosting`
 

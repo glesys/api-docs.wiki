@@ -1,14 +1,27 @@
 #changelog module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Changelogs for services related to the API._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: yes
+
+##Functions
+
+<a name='top'></a>
 1. [api](#changelogapi)
 1. [controlpanel](#changelogcontrolpanel)
 
 
 <a name='changelogapi'></a>
-##changelog/api
+###changelog/api
 
 Url: `https://api.glesys.com/changelog/api`
 
@@ -27,7 +40,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='changelogcontrolpanel'></a>
-##changelog/controlpanel
+###changelog/controlpanel
 
 Url: `https://api.glesys.com/changelog/controlpanel`
 

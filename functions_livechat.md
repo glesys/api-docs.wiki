@@ -1,8 +1,21 @@
 #livechat module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Livechat with GleSYS support team._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: yes
+
+##Functions
+
+<a name='top'></a>
 1. [newsession](#livechatnewsession)
 1. [getmessages](#livechatgetmessages)
 1. [closesession](#livechatclosesession)
@@ -12,7 +25,7 @@
 
 
 <a name='livechatnewsession'></a>
-##livechat/newsession
+###livechat/newsession
 
 Url: `https://api.glesys.com/livechat/newsession`
 
@@ -37,7 +50,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatgetmessages'></a>
-##livechat/getmessages
+###livechat/getmessages
 
 Url: `https://api.glesys.com/livechat/getmessages`
 
@@ -58,7 +71,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatclosesession'></a>
-##livechat/closesession
+###livechat/closesession
 
 Url: `https://api.glesys.com/livechat/closesession`
 
@@ -77,7 +90,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatpostmessage'></a>
-##livechat/postmessage
+###livechat/postmessage
 
 Url: `https://api.glesys.com/livechat/postmessage`
 
@@ -96,7 +109,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatstatus'></a>
-##livechat/status
+###livechat/status
 
 Url: `https://api.glesys.com/livechat/status`
 
@@ -115,7 +128,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatsessioninfo'></a>
-##livechat/sessioninfo
+###livechat/sessioninfo
 
 Url: `https://api.glesys.com/livechat/sessioninfo`
 

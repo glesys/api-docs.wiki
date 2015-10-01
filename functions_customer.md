@@ -1,13 +1,26 @@
 #customer module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Manage the current customer._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: no
+    * customernumber: yes
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [contactinfo](#customercontactinfo)
 
 
 <a name='customercontactinfo'></a>
-##customer/contactinfo
+###customer/contactinfo
 
 Url: `https://api.glesys.com/customer/contactinfo`
 

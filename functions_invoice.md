@@ -1,20 +1,32 @@
 #invoice module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_List invoices and manage invoicing related settings._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: no
+    * customernumber: yes
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [allowedarguments](#invoiceallowedarguments)
 1. [billingperiod](#invoicebillingperiod)
 1. [settings](#invoicesettings)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
-1. [paybycard](#invoicepaybycard)
 1. [paybypaypal](#invoicepaybypaypal)
 
 
 <a name='invoiceallowedarguments'></a>
-##invoice/allowedarguments
+###invoice/allowedarguments
 
 Url: `https://api.glesys.com/invoice/allowedarguments`
 
@@ -33,7 +45,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicebillingperiod'></a>
-##invoice/billingperiod
+###invoice/billingperiod
 
 Url: `https://api.glesys.com/invoice/billingperiod`
 
@@ -54,7 +66,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicesettings'></a>
-##invoice/settings
+###invoice/settings
 
 Url: `https://api.glesys.com/invoice/settings`
 
@@ -73,7 +85,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicelist'></a>
-##invoice/list
+###invoice/list
 
 Url: `https://api.glesys.com/invoice/list`
 
@@ -92,7 +104,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicenext'></a>
-##invoice/next
+###invoice/next
 
 Url: `https://api.glesys.com/invoice/next`
 
@@ -112,7 +124,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicepaymenthistory'></a>
-##invoice/paymenthistory
+###invoice/paymenthistory
 
 Url: `https://api.glesys.com/invoice/paymenthistory`
 
@@ -130,27 +142,8 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='invoicepaybycard'></a>
-##invoice/paybycard
-
-Url: `https://api.glesys.com/invoice/paybycard`
-
-Method: Only Https **POST**
-
-Required arguments: ***invoicenumbers*** , ***paymentcardid***
-
-Optional arguments: None
-
-Description: Pay one (or more) invoices with an payment card
-
-Example: 
-
-    curl -X POST -d "invoicenumbers=[data]&paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
-
-[Back to table of contents.](#top)
-
 <a name='invoicepaybypaypal'></a>
-##invoice/paybypaypal
+###invoice/paybypaypal
 
 Url: `https://api.glesys.com/invoice/paybypaypal`
 

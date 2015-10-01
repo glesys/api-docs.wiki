@@ -1,8 +1,21 @@
 #loadbalancer module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Create and manage loadbalander instances._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [list](#loadbalancerlist)
 1. [details](#loadbalancerdetails)
 1. [create](#loadbalancercreate)
@@ -25,7 +38,7 @@
 
 
 <a name='loadbalancerlist'></a>
-##loadbalancer/list
+###loadbalancer/list
 
 Url: `https://api.glesys.com/loadbalancer/list`
 
@@ -44,7 +57,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdetails'></a>
-##loadbalancer/details
+###loadbalancer/details
 
 Url: `https://api.glesys.com/loadbalancer/details`
 
@@ -63,7 +76,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancercreate'></a>
-##loadbalancer/create
+###loadbalancer/create
 
 Url: `https://api.glesys.com/loadbalancer/create`
 
@@ -82,7 +95,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceredit'></a>
-##loadbalancer/edit
+###loadbalancer/edit
 
 Url: `https://api.glesys.com/loadbalancer/edit`
 
@@ -101,7 +114,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddfrontend'></a>
-##loadbalancer/addfrontend
+###loadbalancer/addfrontend
 
 Url: `https://api.glesys.com/loadbalancer/addfrontend`
 
@@ -121,7 +134,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancereditfrontend'></a>
-##loadbalancer/editfrontend
+###loadbalancer/editfrontend
 
 Url: `https://api.glesys.com/loadbalancer/editfrontend`
 
@@ -140,7 +153,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddbackend'></a>
-##loadbalancer/addbackend
+###loadbalancer/addbackend
 
 Url: `https://api.glesys.com/loadbalancer/addbackend`
 
@@ -162,7 +175,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancereditbackend'></a>
-##loadbalancer/editbackend
+###loadbalancer/editbackend
 
 Url: `https://api.glesys.com/loadbalancer/editbackend`
 
@@ -181,7 +194,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddtarget'></a>
-##loadbalancer/addtarget
+###loadbalancer/addtarget
 
 Url: `https://api.glesys.com/loadbalancer/addtarget`
 
@@ -201,7 +214,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovetarget'></a>
-##loadbalancer/removetarget
+###loadbalancer/removetarget
 
 Url: `https://api.glesys.com/loadbalancer/removetarget`
 
@@ -220,7 +233,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerenabletarget'></a>
-##loadbalancer/enabletarget
+###loadbalancer/enabletarget
 
 Url: `https://api.glesys.com/loadbalancer/enabletarget`
 
@@ -239,7 +252,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdisabletarget'></a>
-##loadbalancer/disabletarget
+###loadbalancer/disabletarget
 
 Url: `https://api.glesys.com/loadbalancer/disabletarget`
 
@@ -258,7 +271,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceredittarget'></a>
-##loadbalancer/edittarget
+###loadbalancer/edittarget
 
 Url: `https://api.glesys.com/loadbalancer/edittarget`
 
@@ -277,7 +290,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovebackend'></a>
-##loadbalancer/removebackend
+###loadbalancer/removebackend
 
 Url: `https://api.glesys.com/loadbalancer/removebackend`
 
@@ -296,7 +309,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovefrontend'></a>
-##loadbalancer/removefrontend
+###loadbalancer/removefrontend
 
 Url: `https://api.glesys.com/loadbalancer/removefrontend`
 
@@ -315,7 +328,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdestroy'></a>
-##loadbalancer/destroy
+###loadbalancer/destroy
 
 Url: `https://api.glesys.com/loadbalancer/destroy`
 
@@ -334,7 +347,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddcertificate'></a>
-##loadbalancer/addcertificate
+###loadbalancer/addcertificate
 
 Url: `https://api.glesys.com/loadbalancer/addcertificate`
 
@@ -355,7 +368,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovecertificate'></a>
-##loadbalancer/removecertificate
+###loadbalancer/removecertificate
 
 Url: `https://api.glesys.com/loadbalancer/removecertificate`
 
@@ -374,7 +387,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerlistcertificate'></a>
-##loadbalancer/listcertificate
+###loadbalancer/listcertificate
 
 Url: `https://api.glesys.com/loadbalancer/listcertificate`
 

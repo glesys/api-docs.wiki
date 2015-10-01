@@ -1,8 +1,21 @@
 #user module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Log in/out and manage the currently logged in user._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: yes
+    * cloudaccount: no
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [details](#userdetails)
 1. [edit](#useredit)
 1. [login](#userlogin)
@@ -13,7 +26,7 @@
 
 
 <a name='userdetails'></a>
-##user/details
+###user/details
 
 Url: `https://api.glesys.com/user/details`
 
@@ -32,7 +45,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='useredit'></a>
-##user/edit
+###user/edit
 
 Url: `https://api.glesys.com/user/edit`
 
@@ -51,7 +64,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userlogin'></a>
-##user/login
+###user/login
 
 Url: `https://api.glesys.com/user/login`
 
@@ -76,7 +89,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userlogout'></a>
-##user/logout
+###user/logout
 
 Url: `https://api.glesys.com/user/logout`
 
@@ -95,7 +108,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userenabletwofactor'></a>
-##user/enabletwofactor
+###user/enabletwofactor
 
 Url: `https://api.glesys.com/user/enabletwofactor`
 
@@ -114,7 +127,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userdisabletwofactor'></a>
-##user/disabletwofactor
+###user/disabletwofactor
 
 Url: `https://api.glesys.com/user/disabletwofactor`
 
@@ -133,7 +146,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userchangepassword'></a>
-##user/changepassword
+###user/changepassword
 
 Url: `https://api.glesys.com/user/changepassword`
 

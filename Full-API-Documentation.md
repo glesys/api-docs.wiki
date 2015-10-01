@@ -91,7 +91,6 @@
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paymenthistory](#invoicepaymenthistory)
-1. [paybycard](#invoicepaybycard)
 1. [paybypaypal](#invoicepaybypaypal)
 
 ##changelog
@@ -114,7 +113,6 @@
 
 ##account
 
-1. [changepassword](#accountchangepassword)
 1. [info](#accountinfo)
 
 ##paymentcard
@@ -123,13 +121,11 @@
 1. [delete](#paymentcarddelete)
 1. [edit](#paymentcardedit)
 1. [add](#paymentcardadd)
+1. [payinvoices](#paymentcardpayinvoices)
 
 ##contactperson
 
 1. [list](#contactpersonlist)
-1. [add](#contactpersonadd)
-1. [edit](#contactpersonedit)
-1. [delete](#contactpersondelete)
 
 ##transaction
 
@@ -191,8 +187,23 @@
 
 #server module
 
+[Back to module list](API-modules)
+
+_Manage servers in the GleSYS server platforms._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='serverlist'></a>
-##server/list
+###server/list
 
 Url: `https://api.glesys.com/server/list`
 
@@ -211,7 +222,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverdetails'></a>
-##server/details
+###server/details
 
 Url: `https://api.glesys.com/server/details`
 
@@ -231,7 +242,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstatus'></a>
-##server/status
+###server/status
 
 Url: `https://api.glesys.com/server/status`
 
@@ -255,7 +266,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverbackup'></a>
-##server/backup
+###server/backup
 
 Url: `https://api.glesys.com/server/backup`
 
@@ -274,7 +285,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverreboot'></a>
-##server/reboot
+###server/reboot
 
 Url: `https://api.glesys.com/server/reboot`
 
@@ -293,7 +304,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstop'></a>
-##server/stop
+###server/stop
 
 Url: `https://api.glesys.com/server/stop`
 
@@ -312,7 +323,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstart'></a>
-##server/start
+###server/start
 
 Url: `https://api.glesys.com/server/start`
 
@@ -331,7 +342,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servercreate'></a>
-##server/create
+###server/create
 
 Url: `https://api.glesys.com/server/create`
 
@@ -354,7 +365,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverdestroy'></a>
-##server/destroy
+###server/destroy
 
 Url: `https://api.glesys.com/server/destroy`
 
@@ -375,7 +386,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serveredit'></a>
-##server/edit
+###server/edit
 
 Url: `https://api.glesys.com/server/edit`
 
@@ -397,7 +408,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverclone'></a>
-##server/clone
+###server/clone
 
 Url: `https://api.glesys.com/server/clone`
 
@@ -422,7 +433,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverlimits'></a>
-##server/limits
+###server/limits
 
 Url: `https://api.glesys.com/server/limits`
 
@@ -445,7 +456,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresetlimit'></a>
-##server/resetlimit
+###server/resetlimit
 
 Url: `https://api.glesys.com/server/resetlimit`
 
@@ -466,7 +477,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverconsole'></a>
-##server/console
+###server/console
 
 Url: `https://api.glesys.com/server/console`
 
@@ -488,7 +499,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresetpassword'></a>
-##server/resetpassword
+###server/resetpassword
 
 Url: `https://api.glesys.com/server/resetpassword`
 
@@ -507,7 +518,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servertemplates'></a>
-##server/templates
+###server/templates
 
 Url: `https://api.glesys.com/server/templates`
 
@@ -528,7 +539,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverallowedarguments'></a>
-##server/allowedarguments
+###server/allowedarguments
 
 Url: `https://api.glesys.com/server/allowedarguments`
 
@@ -548,7 +559,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresourceusage'></a>
-##server/resourceusage
+###server/resourceusage
 
 Url: `https://api.glesys.com/server/resourceusage`
 
@@ -567,7 +578,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servercosts'></a>
-##server/costs
+###server/costs
 
 Url: `https://api.glesys.com/server/costs`
 
@@ -586,7 +597,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverlistiso'></a>
-##server/listiso
+###server/listiso
 
 Url: `https://api.glesys.com/server/listiso`
 
@@ -605,7 +616,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servermountiso'></a>
-##server/mountiso
+###server/mountiso
 
 Url: `https://api.glesys.com/server/mountiso`
 
@@ -624,7 +635,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serveraddiso'></a>
-##server/addiso
+###server/addiso
 
 Url: `https://api.glesys.com/server/addiso`
 
@@ -644,8 +655,23 @@ Example:
 
 #ip module
 
+[Back to module list](API-modules)
+
+_Functions for managing IP adresses, and their PTR records._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='iplistfree'></a>
-##ip/listfree
+###ip/listfree
 
 Url: `https://api.glesys.com/ip/listfree`
 
@@ -665,7 +691,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iplistown'></a>
-##ip/listown
+###ip/listown
 
 Url: `https://api.glesys.com/ip/listown`
 
@@ -687,7 +713,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipdetails'></a>
-##ip/details
+###ip/details
 
 Url: `https://api.glesys.com/ip/details`
 
@@ -708,7 +734,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iptake'></a>
-##ip/take
+###ip/take
 
 Url: `https://api.glesys.com/ip/take`
 
@@ -730,7 +756,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iprelease'></a>
-##ip/release
+###ip/release
 
 Url: `https://api.glesys.com/ip/release`
 
@@ -752,7 +778,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipadd'></a>
-##ip/add
+###ip/add
 
 Url: `https://api.glesys.com/ip/add`
 
@@ -779,7 +805,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipremove'></a>
-##ip/remove
+###ip/remove
 
 Url: `https://api.glesys.com/ip/remove`
 
@@ -802,7 +828,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipsetptr'></a>
-##ip/setptr
+###ip/setptr
 
 Url: `https://api.glesys.com/ip/setptr`
 
@@ -821,7 +847,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipresetptr'></a>
-##ip/resetptr
+###ip/resetptr
 
 Url: `https://api.glesys.com/ip/resetptr`
 
@@ -841,8 +867,23 @@ Example:
 
 #domain module
 
+[Back to module list](API-modules)
+
+_Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='domainlist'></a>
-##domain/list
+###domain/list
 
 Url: `https://api.glesys.com/domain/list`
 
@@ -862,7 +903,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainadd'></a>
-##domain/add
+###domain/add
 
 Url: `https://api.glesys.com/domain/add`
 
@@ -882,7 +923,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainregister'></a>
-##domain/register
+###domain/register
 
 Url: `https://api.glesys.com/domain/register`
 
@@ -901,7 +942,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaintransfer'></a>
-##domain/transfer
+###domain/transfer
 
 Url: `https://api.glesys.com/domain/transfer`
 
@@ -920,7 +961,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainrenew'></a>
-##domain/renew
+###domain/renew
 
 Url: `https://api.glesys.com/domain/renew`
 
@@ -939,7 +980,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainsetautorenew'></a>
-##domain/setautorenew
+###domain/setautorenew
 
 Url: `https://api.glesys.com/domain/setautorenew`
 
@@ -958,7 +999,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindetails'></a>
-##domain/details
+###domain/details
 
 Url: `https://api.glesys.com/domain/details`
 
@@ -977,7 +1018,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainavailable'></a>
-##domain/available
+###domain/available
 
 Url: `https://api.glesys.com/domain/available`
 
@@ -998,7 +1039,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainpricelist'></a>
-##domain/pricelist
+###domain/pricelist
 
 Url: `https://api.glesys.com/domain/pricelist`
 
@@ -1017,7 +1058,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainedit'></a>
-##domain/edit
+###domain/edit
 
 Url: `https://api.glesys.com/domain/edit`
 
@@ -1036,7 +1077,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindelete'></a>
-##domain/delete
+###domain/delete
 
 Url: `https://api.glesys.com/domain/delete`
 
@@ -1057,7 +1098,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainupdaterecord'></a>
-##domain/updaterecord
+###domain/updaterecord
 
 Url: `https://api.glesys.com/domain/updaterecord`
 
@@ -1076,7 +1117,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainlistrecords'></a>
-##domain/listrecords
+###domain/listrecords
 
 Url: `https://api.glesys.com/domain/listrecords`
 
@@ -1095,7 +1136,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainaddrecord'></a>
-##domain/addrecord
+###domain/addrecord
 
 Url: `https://api.glesys.com/domain/addrecord`
 
@@ -1114,7 +1155,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domaindeleterecord'></a>
-##domain/deleterecord
+###domain/deleterecord
 
 Url: `https://api.glesys.com/domain/deleterecord`
 
@@ -1133,7 +1174,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainallowedarguments'></a>
-##domain/allowedarguments
+###domain/allowedarguments
 
 Url: `https://api.glesys.com/domain/allowedarguments`
 
@@ -1153,7 +1194,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainchangenameservers'></a>
-##domain/changenameservers
+###domain/changenameservers
 
 Url: `https://api.glesys.com/domain/changenameservers`
 
@@ -1172,7 +1213,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='domainlegacywebhosting'></a>
-##domain/legacywebhosting
+###domain/legacywebhosting
 
 Url: `https://api.glesys.com/domain/legacywebhosting`
 
@@ -1192,8 +1233,23 @@ Example:
 
 #archive module
 
+[Back to module list](API-modules)
+
+_Manage archive volumes. Get information about archive volumes and create or edit volumes._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='archivedetails'></a>
-##archive/details
+###archive/details
 
 Url: `https://api.glesys.com/archive/details`
 
@@ -1212,7 +1268,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivedelete'></a>
-##archive/delete
+###archive/delete
 
 Url: `https://api.glesys.com/archive/delete`
 
@@ -1231,7 +1287,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivelist'></a>
-##archive/list
+###archive/list
 
 Url: `https://api.glesys.com/archive/list`
 
@@ -1250,7 +1306,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivecreate'></a>
-##archive/create
+###archive/create
 
 Url: `https://api.glesys.com/archive/create`
 
@@ -1269,7 +1325,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivechangepassword'></a>
-##archive/changepassword
+###archive/changepassword
 
 Url: `https://api.glesys.com/archive/changepassword`
 
@@ -1288,7 +1344,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archiveresize'></a>
-##archive/resize
+###archive/resize
 
 Url: `https://api.glesys.com/archive/resize`
 
@@ -1310,7 +1366,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivechangedescription'></a>
-##archive/changedescription
+###archive/changedescription
 
 Url: `https://api.glesys.com/archive/changedescription`
 
@@ -1329,7 +1385,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archiveallowedarguments'></a>
-##archive/allowedarguments
+###archive/allowedarguments
 
 Url: `https://api.glesys.com/archive/allowedarguments`
 
@@ -1350,8 +1406,23 @@ Example:
 
 #email module
 
+[Back to module list](API-modules)
+
+_Functions for managing email account and email aliases on domains._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='emailoverview'></a>
-##email/overview
+###email/overview
 
 Url: `https://api.glesys.com/email/overview`
 
@@ -1370,7 +1441,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailglobalquota'></a>
-##email/globalquota
+###email/globalquota
 
 Url: `https://api.glesys.com/email/globalquota`
 
@@ -1389,7 +1460,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaillist'></a>
-##email/list
+###email/list
 
 Url: `https://api.glesys.com/email/list`
 
@@ -1411,7 +1482,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaileditaccount'></a>
-##email/editaccount
+###email/editaccount
 
 Url: `https://api.glesys.com/email/editaccount`
 
@@ -1430,7 +1501,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaildelete'></a>
-##email/delete
+###email/delete
 
 Url: `https://api.glesys.com/email/delete`
 
@@ -1449,7 +1520,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcreateaccount'></a>
-##email/createaccount
+###email/createaccount
 
 Url: `https://api.glesys.com/email/createaccount`
 
@@ -1468,7 +1539,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailquota'></a>
-##email/quota
+###email/quota
 
 Url: `https://api.glesys.com/email/quota`
 
@@ -1487,7 +1558,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcreatealias'></a>
-##email/createalias
+###email/createalias
 
 Url: `https://api.glesys.com/email/createalias`
 
@@ -1506,7 +1577,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaileditalias'></a>
-##email/editalias
+###email/editalias
 
 Url: `https://api.glesys.com/email/editalias`
 
@@ -1525,7 +1596,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcosts'></a>
-##email/costs
+###email/costs
 
 Url: `https://api.glesys.com/email/costs`
 
@@ -1545,8 +1616,23 @@ Example:
 
 #invoice module
 
+[Back to module list](API-modules)
+
+_List invoices and manage invoicing related settings._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: no
+    * customernumber: yes
+* anonymous: no
+
+##Functions
+
 <a name='invoiceallowedarguments'></a>
-##invoice/allowedarguments
+###invoice/allowedarguments
 
 Url: `https://api.glesys.com/invoice/allowedarguments`
 
@@ -1565,7 +1651,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicebillingperiod'></a>
-##invoice/billingperiod
+###invoice/billingperiod
 
 Url: `https://api.glesys.com/invoice/billingperiod`
 
@@ -1586,7 +1672,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicesettings'></a>
-##invoice/settings
+###invoice/settings
 
 Url: `https://api.glesys.com/invoice/settings`
 
@@ -1605,7 +1691,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicelist'></a>
-##invoice/list
+###invoice/list
 
 Url: `https://api.glesys.com/invoice/list`
 
@@ -1624,7 +1710,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicenext'></a>
-##invoice/next
+###invoice/next
 
 Url: `https://api.glesys.com/invoice/next`
 
@@ -1644,7 +1730,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='invoicepaymenthistory'></a>
-##invoice/paymenthistory
+###invoice/paymenthistory
 
 Url: `https://api.glesys.com/invoice/paymenthistory`
 
@@ -1662,27 +1748,8 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='invoicepaybycard'></a>
-##invoice/paybycard
-
-Url: `https://api.glesys.com/invoice/paybycard`
-
-Method: Only Https **POST**
-
-Required arguments: ***invoicenumbers*** , ***paymentcardid***
-
-Optional arguments: None
-
-Description: Pay one (or more) invoices with an payment card
-
-Example: 
-
-    curl -X POST -d "invoicenumbers=[data]&paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybycard/
-
-[Back to table of contents.](#top)
-
 <a name='invoicepaybypaypal'></a>
-##invoice/paybypaypal
+###invoice/paybypaypal
 
 Url: `https://api.glesys.com/invoice/paybypaypal`
 
@@ -1702,8 +1769,23 @@ Example:
 
 #changelog module
 
+[Back to module list](API-modules)
+
+_Changelogs for services related to the API._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: yes
+
+##Functions
+
 <a name='changelogapi'></a>
-##changelog/api
+###changelog/api
 
 Url: `https://api.glesys.com/changelog/api`
 
@@ -1722,7 +1804,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='changelogcontrolpanel'></a>
-##changelog/controlpanel
+###changelog/controlpanel
 
 Url: `https://api.glesys.com/changelog/controlpanel`
 
@@ -1742,8 +1824,23 @@ Example:
 
 #customer module
 
+[Back to module list](API-modules)
+
+_Manage the current customer._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: no
+    * customernumber: yes
+* anonymous: no
+
+##Functions
+
 <a name='customercontactinfo'></a>
-##customer/contactinfo
+###customer/contactinfo
 
 Url: `https://api.glesys.com/customer/contactinfo`
 
@@ -1764,8 +1861,23 @@ Example:
 
 #livechat module
 
+[Back to module list](API-modules)
+
+_Livechat with GleSYS support team._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: yes
+
+##Functions
+
 <a name='livechatnewsession'></a>
-##livechat/newsession
+###livechat/newsession
 
 Url: `https://api.glesys.com/livechat/newsession`
 
@@ -1790,7 +1902,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatgetmessages'></a>
-##livechat/getmessages
+###livechat/getmessages
 
 Url: `https://api.glesys.com/livechat/getmessages`
 
@@ -1811,7 +1923,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatclosesession'></a>
-##livechat/closesession
+###livechat/closesession
 
 Url: `https://api.glesys.com/livechat/closesession`
 
@@ -1830,7 +1942,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatpostmessage'></a>
-##livechat/postmessage
+###livechat/postmessage
 
 Url: `https://api.glesys.com/livechat/postmessage`
 
@@ -1849,7 +1961,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatstatus'></a>
-##livechat/status
+###livechat/status
 
 Url: `https://api.glesys.com/livechat/status`
 
@@ -1868,7 +1980,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='livechatsessioninfo'></a>
-##livechat/sessioninfo
+###livechat/sessioninfo
 
 Url: `https://api.glesys.com/livechat/sessioninfo`
 
@@ -1888,27 +2000,23 @@ Example:
 
 #account module
 
-<a name='accountchangepassword'></a>
-##account/changepassword
+[Back to module list](API-modules)
 
-Url: `https://api.glesys.com/account/changepassword`
+_Functions to manage the current account._
 
-Method: Only Https **POST**
+##Authentication
 
-Required arguments: ***password***
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
 
-Optional arguments: None
-
-Description: Change the password for this account.
-
-Example: 
-
-    curl -X POST -d "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
-
-[Back to table of contents.](#top)
+##Functions
 
 <a name='accountinfo'></a>
-##account/info
+###account/info
 
 Url: `https://api.glesys.com/account/info`
 
@@ -1928,8 +2036,23 @@ Example:
 
 #paymentcard module
 
+[Back to module list](API-modules)
+
+_Manage and use a users payment cards._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: yes
+    * cloudaccount: no
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='paymentcardlist'></a>
-##paymentcard/list
+###paymentcard/list
 
 Url: `https://api.glesys.com/paymentcard/list`
 
@@ -1937,7 +2060,7 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: None
+Optional arguments: ***customernumber***
 
 Description: List paymentcards.
 
@@ -1948,7 +2071,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='paymentcarddelete'></a>
-##paymentcard/delete
+###paymentcard/delete
 
 Url: `https://api.glesys.com/paymentcard/delete`
 
@@ -1967,7 +2090,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='paymentcardedit'></a>
-##paymentcard/edit
+###paymentcard/edit
 
 Url: `https://api.glesys.com/paymentcard/edit`
 
@@ -1986,7 +2109,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='paymentcardadd'></a>
-##paymentcard/add
+###paymentcard/add
 
 Url: `https://api.glesys.com/paymentcard/add`
 
@@ -1994,9 +2117,12 @@ Method: Only Https **POST**
 
 Required arguments: ***description*** , ***language***
 
-Optional arguments: None
+Optional arguments: ***customernumber***
 
 Description: Get an url that needs to be visited to add a new payment card.
+    The language parameter determines the language of the website the url points to. Can be EN or SV.
+    Cards are tied to a specific card for autodebit purposes. The card will only be used to autodebit that customers
+    invoices, if autodebit is enabled.
 
 Example: 
 
@@ -2004,10 +2130,44 @@ Example:
 
 [Back to table of contents.](#top)
 
+<a name='paymentcardpayinvoices'></a>
+###paymentcard/payinvoices
+
+Url: `https://api.glesys.com/paymentcard/payinvoices`
+
+Method: Only Https **POST**
+
+Required arguments: ***invoicenumbers*** , ***paymentcardid***
+
+Optional arguments: None
+
+Description: Pay one (or more) invoices with an payment card
+
+Example: 
+
+    curl -X POST -d "invoicenumbers=[data]&paymentcardid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/payinvoices/
+
+[Back to table of contents.](#top)
+
 #contactperson module
 
+[Back to module list](API-modules)
+
+_List contact persons. This module is deprecated._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='contactpersonlist'></a>
-##contactperson/list
+###contactperson/list
 
 Url: `https://api.glesys.com/contactperson/list`
 
@@ -2025,67 +2185,25 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='contactpersonadd'></a>
-##contactperson/add
-
-Url: `https://api.glesys.com/contactperson/add`
-
-Method: Only Https **POST**
-
-Required arguments: ***name*** , ***email*** , ***role*** , ***receiveservicenotices***
-
-Optional arguments: ***phonenumber*** , ***personalidentificationnumber*** , ***account***
-
-Description: Add a new contact person for this customer. You can limit the person to one account on this customer or specify all. Account defaults to all.
-
-Example: 
-
-    curl -X POST -d "name=[data]&email=[data]&role=[data]&receiveservicenotices=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/add/
-
-[Back to table of contents.](#top)
-
-<a name='contactpersonedit'></a>
-##contactperson/edit
-
-Url: `https://api.glesys.com/contactperson/edit`
-
-Method: Only Https **POST**
-
-Required arguments: ***contactpersonid***
-
-Optional arguments: ***name*** , ***email*** , ***role*** , ***receiveservicenotices*** , ***phonenumber*** , ***personalidentificationnumber*** , ***account***
-
-Description: Add a new contact person for this customer. You can limit the person to one account on this customer or specify all. Account defaults to all.
-
-Example: 
-
-    curl -X POST -d "contactpersonid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/edit/
-
-[Back to table of contents.](#top)
-
-<a name='contactpersondelete'></a>
-##contactperson/delete
-
-Url: `https://api.glesys.com/contactperson/delete`
-
-Method: Only Https **POST**
-
-Required arguments: ***contactpersonid***
-
-Optional arguments: None
-
-Description: Delete a contact person
-
-Example: 
-
-    curl -X POST -d "contactpersonid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/delete/
-
-[Back to table of contents.](#top)
-
 #transaction module
 
+[Back to module list](API-modules)
+
+_List and manage transactions that have been created by the API._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='transactionlist'></a>
-##transaction/list
+###transaction/list
 
 Url: `https://api.glesys.com/transaction/list`
 
@@ -2104,7 +2222,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactioncancel'></a>
-##transaction/cancel
+###transaction/cancel
 
 Url: `https://api.glesys.com/transaction/cancel`
 
@@ -2123,7 +2241,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactionstart'></a>
-##transaction/start
+###transaction/start
 
 Url: `https://api.glesys.com/transaction/start`
 
@@ -2142,7 +2260,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='transactionacknowledge'></a>
-##transaction/acknowledge
+###transaction/acknowledge
 
 Url: `https://api.glesys.com/transaction/acknowledge`
 
@@ -2162,8 +2280,23 @@ Example:
 
 #vpn module
 
+[Back to module list](API-modules)
+
+_Set up and handle VPN-accounts._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='vpnlistusers'></a>
-##vpn/listusers
+###vpn/listusers
 
 Url: `https://api.glesys.com/vpn/listusers`
 
@@ -2182,7 +2315,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpncreateuser'></a>
-##vpn/createuser
+###vpn/createuser
 
 Url: `https://api.glesys.com/vpn/createuser`
 
@@ -2201,7 +2334,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpndeleteuser'></a>
-##vpn/deleteuser
+###vpn/deleteuser
 
 Url: `https://api.glesys.com/vpn/deleteuser`
 
@@ -2220,7 +2353,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='vpnedituser'></a>
-##vpn/edituser
+###vpn/edituser
 
 Url: `https://api.glesys.com/vpn/edituser`
 
@@ -2240,8 +2373,23 @@ Example:
 
 #loadbalancer module
 
+[Back to module list](API-modules)
+
+_Create and manage loadbalander instances._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='loadbalancerlist'></a>
-##loadbalancer/list
+###loadbalancer/list
 
 Url: `https://api.glesys.com/loadbalancer/list`
 
@@ -2260,7 +2408,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdetails'></a>
-##loadbalancer/details
+###loadbalancer/details
 
 Url: `https://api.glesys.com/loadbalancer/details`
 
@@ -2279,7 +2427,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancercreate'></a>
-##loadbalancer/create
+###loadbalancer/create
 
 Url: `https://api.glesys.com/loadbalancer/create`
 
@@ -2298,7 +2446,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceredit'></a>
-##loadbalancer/edit
+###loadbalancer/edit
 
 Url: `https://api.glesys.com/loadbalancer/edit`
 
@@ -2317,7 +2465,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddfrontend'></a>
-##loadbalancer/addfrontend
+###loadbalancer/addfrontend
 
 Url: `https://api.glesys.com/loadbalancer/addfrontend`
 
@@ -2337,7 +2485,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancereditfrontend'></a>
-##loadbalancer/editfrontend
+###loadbalancer/editfrontend
 
 Url: `https://api.glesys.com/loadbalancer/editfrontend`
 
@@ -2356,7 +2504,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddbackend'></a>
-##loadbalancer/addbackend
+###loadbalancer/addbackend
 
 Url: `https://api.glesys.com/loadbalancer/addbackend`
 
@@ -2378,7 +2526,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancereditbackend'></a>
-##loadbalancer/editbackend
+###loadbalancer/editbackend
 
 Url: `https://api.glesys.com/loadbalancer/editbackend`
 
@@ -2397,7 +2545,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddtarget'></a>
-##loadbalancer/addtarget
+###loadbalancer/addtarget
 
 Url: `https://api.glesys.com/loadbalancer/addtarget`
 
@@ -2417,7 +2565,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovetarget'></a>
-##loadbalancer/removetarget
+###loadbalancer/removetarget
 
 Url: `https://api.glesys.com/loadbalancer/removetarget`
 
@@ -2436,7 +2584,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerenabletarget'></a>
-##loadbalancer/enabletarget
+###loadbalancer/enabletarget
 
 Url: `https://api.glesys.com/loadbalancer/enabletarget`
 
@@ -2455,7 +2603,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdisabletarget'></a>
-##loadbalancer/disabletarget
+###loadbalancer/disabletarget
 
 Url: `https://api.glesys.com/loadbalancer/disabletarget`
 
@@ -2474,7 +2622,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceredittarget'></a>
-##loadbalancer/edittarget
+###loadbalancer/edittarget
 
 Url: `https://api.glesys.com/loadbalancer/edittarget`
 
@@ -2493,7 +2641,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovebackend'></a>
-##loadbalancer/removebackend
+###loadbalancer/removebackend
 
 Url: `https://api.glesys.com/loadbalancer/removebackend`
 
@@ -2512,7 +2660,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovefrontend'></a>
-##loadbalancer/removefrontend
+###loadbalancer/removefrontend
 
 Url: `https://api.glesys.com/loadbalancer/removefrontend`
 
@@ -2531,7 +2679,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerdestroy'></a>
-##loadbalancer/destroy
+###loadbalancer/destroy
 
 Url: `https://api.glesys.com/loadbalancer/destroy`
 
@@ -2550,7 +2698,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalanceraddcertificate'></a>
-##loadbalancer/addcertificate
+###loadbalancer/addcertificate
 
 Url: `https://api.glesys.com/loadbalancer/addcertificate`
 
@@ -2571,7 +2719,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerremovecertificate'></a>
-##loadbalancer/removecertificate
+###loadbalancer/removecertificate
 
 Url: `https://api.glesys.com/loadbalancer/removecertificate`
 
@@ -2590,7 +2738,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='loadbalancerlistcertificate'></a>
-##loadbalancer/listcertificate
+###loadbalancer/listcertificate
 
 Url: `https://api.glesys.com/loadbalancer/listcertificate`
 
@@ -2610,8 +2758,23 @@ Example:
 
 #user module
 
+[Back to module list](API-modules)
+
+_Log in/out and manage the currently logged in user._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: yes
+    * cloudaccount: no
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='userdetails'></a>
-##user/details
+###user/details
 
 Url: `https://api.glesys.com/user/details`
 
@@ -2630,7 +2793,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='useredit'></a>
-##user/edit
+###user/edit
 
 Url: `https://api.glesys.com/user/edit`
 
@@ -2649,7 +2812,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userlogin'></a>
-##user/login
+###user/login
 
 Url: `https://api.glesys.com/user/login`
 
@@ -2674,7 +2837,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userlogout'></a>
-##user/logout
+###user/logout
 
 Url: `https://api.glesys.com/user/logout`
 
@@ -2693,7 +2856,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userenabletwofactor'></a>
-##user/enabletwofactor
+###user/enabletwofactor
 
 Url: `https://api.glesys.com/user/enabletwofactor`
 
@@ -2712,7 +2875,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userdisabletwofactor'></a>
-##user/disabletwofactor
+###user/disabletwofactor
 
 Url: `https://api.glesys.com/user/disabletwofactor`
 
@@ -2731,7 +2894,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='userchangepassword'></a>
-##user/changepassword
+###user/changepassword
 
 Url: `https://api.glesys.com/user/changepassword`
 
@@ -2751,8 +2914,23 @@ Example:
 
 #api module
 
+[Back to module list](API-modules)
+
+_Information about the GleSYS API, such as service information._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='apimaintenance'></a>
-##api/maintenance
+###api/maintenance
 
 Url: `https://api.glesys.com/api/maintenance`
 
@@ -2771,7 +2949,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='apiserviceinfo'></a>
-##api/serviceinfo
+###api/serviceinfo
 
 Url: `https://api.glesys.com/api/serviceinfo`
 
@@ -2790,7 +2968,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='apilistfunctions'></a>
-##api/listfunctions
+###api/listfunctions
 
 Url: `https://api.glesys.com/api/listfunctions`
 
@@ -2810,8 +2988,23 @@ Example:
 
 #sshkey module
 
+[Back to module list](API-modules)
+
+_Module for managing SSH keys that can be used for GleSYS servers._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
 <a name='sshkeyadd'></a>
-##sshkey/add
+###sshkey/add
 
 Url: `https://api.glesys.com/sshkey/add`
 
@@ -2830,7 +3023,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='sshkeylist'></a>
-##sshkey/list
+###sshkey/list
 
 Url: `https://api.glesys.com/sshkey/list`
 
@@ -2849,7 +3042,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='sshkeyremove'></a>
-##sshkey/remove
+###sshkey/remove
 
 Url: `https://api.glesys.com/sshkey/remove`
 

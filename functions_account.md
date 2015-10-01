@@ -1,33 +1,26 @@
 #account module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
-1. [changepassword](#accountchangepassword)
+_Functions to manage the current account._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [info](#accountinfo)
 
 
-<a name='accountchangepassword'></a>
-##account/changepassword
-
-Url: `https://api.glesys.com/account/changepassword`
-
-Method: Only Https **POST**
-
-Required arguments: ***password***
-
-Optional arguments: None
-
-Description: Change the password for this account.
-
-Example: 
-
-    curl -X POST -d "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/changepassword/
-
-[Back to table of contents.](#top)
-
 <a name='accountinfo'></a>
-##account/info
+###account/info
 
 Url: `https://api.glesys.com/account/info`
 

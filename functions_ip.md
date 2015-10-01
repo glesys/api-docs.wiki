@@ -1,8 +1,21 @@
 #ip module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Functions for managing IP adresses, and their PTR records._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [listfree](#iplistfree)
 1. [listown](#iplistown)
 1. [details](#ipdetails)
@@ -15,7 +28,7 @@
 
 
 <a name='iplistfree'></a>
-##ip/listfree
+###ip/listfree
 
 Url: `https://api.glesys.com/ip/listfree`
 
@@ -35,7 +48,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iplistown'></a>
-##ip/listown
+###ip/listown
 
 Url: `https://api.glesys.com/ip/listown`
 
@@ -57,7 +70,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipdetails'></a>
-##ip/details
+###ip/details
 
 Url: `https://api.glesys.com/ip/details`
 
@@ -78,7 +91,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iptake'></a>
-##ip/take
+###ip/take
 
 Url: `https://api.glesys.com/ip/take`
 
@@ -100,7 +113,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='iprelease'></a>
-##ip/release
+###ip/release
 
 Url: `https://api.glesys.com/ip/release`
 
@@ -122,7 +135,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipadd'></a>
-##ip/add
+###ip/add
 
 Url: `https://api.glesys.com/ip/add`
 
@@ -149,7 +162,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipremove'></a>
-##ip/remove
+###ip/remove
 
 Url: `https://api.glesys.com/ip/remove`
 
@@ -172,7 +185,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipsetptr'></a>
-##ip/setptr
+###ip/setptr
 
 Url: `https://api.glesys.com/ip/setptr`
 
@@ -191,7 +204,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='ipresetptr'></a>
-##ip/resetptr
+###ip/resetptr
 
 Url: `https://api.glesys.com/ip/resetptr`
 

@@ -1,8 +1,21 @@
 #email module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Functions for managing email account and email aliases on domains._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [overview](#emailoverview)
 1. [globalquota](#emailglobalquota)
 1. [list](#emaillist)
@@ -16,7 +29,7 @@
 
 
 <a name='emailoverview'></a>
-##email/overview
+###email/overview
 
 Url: `https://api.glesys.com/email/overview`
 
@@ -35,7 +48,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailglobalquota'></a>
-##email/globalquota
+###email/globalquota
 
 Url: `https://api.glesys.com/email/globalquota`
 
@@ -54,7 +67,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaillist'></a>
-##email/list
+###email/list
 
 Url: `https://api.glesys.com/email/list`
 
@@ -76,7 +89,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaileditaccount'></a>
-##email/editaccount
+###email/editaccount
 
 Url: `https://api.glesys.com/email/editaccount`
 
@@ -95,7 +108,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaildelete'></a>
-##email/delete
+###email/delete
 
 Url: `https://api.glesys.com/email/delete`
 
@@ -114,7 +127,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcreateaccount'></a>
-##email/createaccount
+###email/createaccount
 
 Url: `https://api.glesys.com/email/createaccount`
 
@@ -133,7 +146,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailquota'></a>
-##email/quota
+###email/quota
 
 Url: `https://api.glesys.com/email/quota`
 
@@ -152,7 +165,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcreatealias'></a>
-##email/createalias
+###email/createalias
 
 Url: `https://api.glesys.com/email/createalias`
 
@@ -171,7 +184,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emaileditalias'></a>
-##email/editalias
+###email/editalias
 
 Url: `https://api.glesys.com/email/editalias`
 
@@ -190,7 +203,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='emailcosts'></a>
-##email/costs
+###email/costs
 
 Url: `https://api.glesys.com/email/costs`
 

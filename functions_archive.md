@@ -1,8 +1,21 @@
 #archive module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Manage archive volumes. Get information about archive volumes and create or edit volumes._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [details](#archivedetails)
 1. [delete](#archivedelete)
 1. [list](#archivelist)
@@ -14,7 +27,7 @@
 
 
 <a name='archivedetails'></a>
-##archive/details
+###archive/details
 
 Url: `https://api.glesys.com/archive/details`
 
@@ -33,7 +46,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivedelete'></a>
-##archive/delete
+###archive/delete
 
 Url: `https://api.glesys.com/archive/delete`
 
@@ -52,7 +65,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivelist'></a>
-##archive/list
+###archive/list
 
 Url: `https://api.glesys.com/archive/list`
 
@@ -71,7 +84,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivecreate'></a>
-##archive/create
+###archive/create
 
 Url: `https://api.glesys.com/archive/create`
 
@@ -90,7 +103,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivechangepassword'></a>
-##archive/changepassword
+###archive/changepassword
 
 Url: `https://api.glesys.com/archive/changepassword`
 
@@ -109,7 +122,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archiveresize'></a>
-##archive/resize
+###archive/resize
 
 Url: `https://api.glesys.com/archive/resize`
 
@@ -131,7 +144,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archivechangedescription'></a>
-##archive/changedescription
+###archive/changedescription
 
 Url: `https://api.glesys.com/archive/changedescription`
 
@@ -150,7 +163,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='archiveallowedarguments'></a>
-##archive/allowedarguments
+###archive/allowedarguments
 
 Url: `https://api.glesys.com/archive/allowedarguments`
 

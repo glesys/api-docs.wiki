@@ -1,8 +1,21 @@
 #server module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Manage servers in the GleSYS server platforms._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)
@@ -28,7 +41,7 @@
 
 
 <a name='serverlist'></a>
-##server/list
+###server/list
 
 Url: `https://api.glesys.com/server/list`
 
@@ -47,7 +60,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverdetails'></a>
-##server/details
+###server/details
 
 Url: `https://api.glesys.com/server/details`
 
@@ -67,7 +80,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstatus'></a>
-##server/status
+###server/status
 
 Url: `https://api.glesys.com/server/status`
 
@@ -91,7 +104,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverbackup'></a>
-##server/backup
+###server/backup
 
 Url: `https://api.glesys.com/server/backup`
 
@@ -110,7 +123,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverreboot'></a>
-##server/reboot
+###server/reboot
 
 Url: `https://api.glesys.com/server/reboot`
 
@@ -129,7 +142,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstop'></a>
-##server/stop
+###server/stop
 
 Url: `https://api.glesys.com/server/stop`
 
@@ -148,7 +161,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverstart'></a>
-##server/start
+###server/start
 
 Url: `https://api.glesys.com/server/start`
 
@@ -167,7 +180,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servercreate'></a>
-##server/create
+###server/create
 
 Url: `https://api.glesys.com/server/create`
 
@@ -190,7 +203,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverdestroy'></a>
-##server/destroy
+###server/destroy
 
 Url: `https://api.glesys.com/server/destroy`
 
@@ -211,7 +224,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serveredit'></a>
-##server/edit
+###server/edit
 
 Url: `https://api.glesys.com/server/edit`
 
@@ -233,7 +246,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverclone'></a>
-##server/clone
+###server/clone
 
 Url: `https://api.glesys.com/server/clone`
 
@@ -258,7 +271,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverlimits'></a>
-##server/limits
+###server/limits
 
 Url: `https://api.glesys.com/server/limits`
 
@@ -281,7 +294,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresetlimit'></a>
-##server/resetlimit
+###server/resetlimit
 
 Url: `https://api.glesys.com/server/resetlimit`
 
@@ -302,7 +315,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverconsole'></a>
-##server/console
+###server/console
 
 Url: `https://api.glesys.com/server/console`
 
@@ -324,7 +337,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresetpassword'></a>
-##server/resetpassword
+###server/resetpassword
 
 Url: `https://api.glesys.com/server/resetpassword`
 
@@ -343,7 +356,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servertemplates'></a>
-##server/templates
+###server/templates
 
 Url: `https://api.glesys.com/server/templates`
 
@@ -364,7 +377,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverallowedarguments'></a>
-##server/allowedarguments
+###server/allowedarguments
 
 Url: `https://api.glesys.com/server/allowedarguments`
 
@@ -384,7 +397,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverresourceusage'></a>
-##server/resourceusage
+###server/resourceusage
 
 Url: `https://api.glesys.com/server/resourceusage`
 
@@ -403,7 +416,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servercosts'></a>
-##server/costs
+###server/costs
 
 Url: `https://api.glesys.com/server/costs`
 
@@ -422,7 +435,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serverlistiso'></a>
-##server/listiso
+###server/listiso
 
 Url: `https://api.glesys.com/server/listiso`
 
@@ -441,7 +454,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='servermountiso'></a>
-##server/mountiso
+###server/mountiso
 
 Url: `https://api.glesys.com/server/mountiso`
 
@@ -460,7 +473,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='serveraddiso'></a>
-##server/addiso
+###server/addiso
 
 Url: `https://api.glesys.com/server/addiso`
 

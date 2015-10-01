@@ -1,15 +1,28 @@
 #api module
 
-<a name='top'></a>
 [Back to module list](API-modules)
 
+_Information about the GleSYS API, such as service information._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='top'></a>
 1. [maintenance](#apimaintenance)
 1. [serviceinfo](#apiserviceinfo)
 1. [listfunctions](#apilistfunctions)
 
 
 <a name='apimaintenance'></a>
-##api/maintenance
+###api/maintenance
 
 Url: `https://api.glesys.com/api/maintenance`
 
@@ -28,7 +41,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='apiserviceinfo'></a>
-##api/serviceinfo
+###api/serviceinfo
 
 Url: `https://api.glesys.com/api/serviceinfo`
 
@@ -47,7 +60,7 @@ Example:
 [Back to table of contents.](#top)
 
 <a name='apilistfunctions'></a>
-##api/listfunctions
+###api/listfunctions
 
 Url: `https://api.glesys.com/api/listfunctions`
 
