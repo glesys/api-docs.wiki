@@ -16,6 +16,7 @@ _List invoices and manage invoicing related settings._
 ##Functions
 
 <a name='top'></a>
+
 1. [allowedarguments](#invoiceallowedarguments)
 1. [billingperiod](#invoicebillingperiod)
 1. [settings](#invoicesettings)

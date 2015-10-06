@@ -16,6 +16,7 @@ _Create and manage loadbalander instances._
 ##Functions
 
 <a name='top'></a>
+
 1. [list](#loadbalancerlist)
 1. [details](#loadbalancerdetails)
 1. [create](#loadbalancercreate)

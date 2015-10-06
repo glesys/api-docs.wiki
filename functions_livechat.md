@@ -16,6 +16,7 @@ _Livechat with GleSYS support team._
 ##Functions
 
 <a name='top'></a>
+
 1. [newsession](#livechatnewsession)
 1. [getmessages](#livechatgetmessages)
 1. [closesession](#livechatclosesession)

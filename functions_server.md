@@ -16,6 +16,7 @@ _Manage servers in the GleSYS server platforms._
 ##Functions
 
 <a name='top'></a>
+
 1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)

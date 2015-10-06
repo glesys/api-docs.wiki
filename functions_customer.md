@@ -16,6 +16,7 @@ _Manage the current customer._
 ##Functions
 
 <a name='top'></a>
+
 1. [contactinfo](#customercontactinfo)
 
 

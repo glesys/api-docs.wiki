@@ -16,6 +16,7 @@ _List and manage transactions that have been created by the API._
 ##Functions
 
 <a name='top'></a>
+
 1. [list](#transactionlist)
 1. [cancel](#transactioncancel)
 1. [start](#transactionstart)

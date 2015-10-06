@@ -16,6 +16,7 @@ _Functions to manage domains and records, such as registrations, renewals or cha
 ##Functions
 
 <a name='top'></a>
+
 1. [list](#domainlist)
 1. [add](#domainadd)
 1. [register](#domainregister)

@@ -16,6 +16,7 @@ _Set up and handle VPN-accounts._
 ##Functions
 
 <a name='top'></a>
+
 1. [listusers](#vpnlistusers)
 1. [createuser](#vpncreateuser)
 1. [deleteuser](#vpndeleteuser)

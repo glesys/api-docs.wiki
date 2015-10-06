@@ -16,6 +16,7 @@ _Information about the GleSYS API, such as service information._
 ##Functions
 
 <a name='top'></a>
+
 1. [maintenance](#apimaintenance)
 1. [serviceinfo](#apiserviceinfo)
 1. [listfunctions](#apilistfunctions)

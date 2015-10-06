@@ -16,6 +16,7 @@ _Log in/out and manage the currently logged in user._
 ##Functions
 
 <a name='top'></a>
+
 1. [details](#userdetails)
 1. [edit](#useredit)
 1. [login](#userlogin)
