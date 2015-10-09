@@ -146,9 +146,9 @@ These are:
 * changelog
 * api
 
-The `changelog` and `api` modules are for information purposes, such as service problems and changelogs for the API.
-
 The `livechat` module can be used with both authentication and anonymously. The difference is only that the GleSYS support staff is able to verify that you have access to the account, if you are authenticated.
+
+The `changelog` and `api` modules are for information purposes, such as service problems and changelogs for the API. If authentication is supplied when calling these function, the authentication will be ignored, as it is not required.
 
 
 ###Backwards compatibility
