@@ -6,12 +6,7 @@ _Information about the GleSYS API, such as service information._
 
 ##Authentication
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
+Not required. 
 
 ##Functions
 

@@ -6,7 +6,7 @@ _Manage and use a users payment cards._
 
 ##Authentication
 
-* apikey: yes
+* apikey: no
 * user login
     * username: yes
     * cloudaccount: no

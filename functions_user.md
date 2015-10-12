@@ -6,7 +6,7 @@ _Log in/out and manage the currently logged in user._
 
 ##Authentication
 
-* apikey: yes
+* apikey: no
 * user login
     * username: yes
     * cloudaccount: no

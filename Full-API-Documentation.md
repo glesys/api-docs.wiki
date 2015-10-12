@@ -1775,12 +1775,7 @@ _Changelogs for services related to the API._
 
 ##Authentication
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: yes
+Not required. 
 
 ##Functions
 
@@ -2042,7 +2037,7 @@ _Manage and use a users payment cards._
 
 ##Authentication
 
-* apikey: yes
+* apikey: no
 * user login
     * username: yes
     * cloudaccount: no
@@ -2764,7 +2759,7 @@ _Log in/out and manage the currently logged in user._
 
 ##Authentication
 
-* apikey: yes
+* apikey: no
 * user login
     * username: yes
     * cloudaccount: no
@@ -2920,12 +2915,7 @@ _Information about the GleSYS API, such as service information._
 
 ##Authentication
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
+Not required. 
 
 ##Functions
 

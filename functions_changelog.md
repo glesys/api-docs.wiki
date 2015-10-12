@@ -6,12 +6,7 @@ _Changelogs for services related to the API._
 
 ##Authentication
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: yes
+Not required. 
 
 ##Functions
 
