@@ -115,9 +115,9 @@ He also has access to one customer. In this case it is the customer that owns th
 
 The user can now execute API calls, using HTTP authentication, with a username and the token as password:
 
-* `cl98765:8e729..4f974b`@`server/list` - Lists all servers on CL12345
-* `cl12345:8e729..4f974b`@`domain/list` - Lists all domains on CL45678
-* `12345:8e729..4f974b`@`invoice/list` - Lists all invoices on the customer 1234
+* `cl98765:8e729..4f974b`@`server/list` - Lists all servers on cl98765
+* `cl12345:8e729..4f974b`@`domain/list` - Lists all domains on cl12345
+* `12345:8e729..4f974b`@`invoice/list` - Lists all invoices on the customer 12345
 * `test@example.com:8e729..4f974b`@`user/enabletwofactor` - Enables twofactor authentication on the user login `test@example.com`
 
 
