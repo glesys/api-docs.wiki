@@ -253,7 +253,7 @@ You can choose both the input and output format of the request and output format
 ####Input
 You set the format of the data sent to the API by setting the `Content-Type` header in the request.
 
-We support two formats: `application/x-www-form-urlencoded` and `application/json`.
+We support two formats: `application/x-www-form-urlencoded` and `application/json`. Please note that data sent as `application/x-www-form-urlencoded` needs to be properly urlencoded and data sent as `application/json` needs to be a valid json-object.
 
 **Full example using urlencoded data:**
 
