@@ -37,7 +37,7 @@ Description: Add public sshkey to your account which can be used when deploying 
 
 Example: 
 
-    curl -X POST -d "sshkey=[data]&description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/add/
+    curl -X POST --data-urlencode "sshkey=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/add/
 
 [Back to table of contents.](#top)
 
@@ -75,7 +75,7 @@ Description: Remove specified sshkey.
 
 Example: 
 
-    curl -X POST -d "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
+    curl -X POST --data-urlencode "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
 
 [Back to table of contents.](#top)
 

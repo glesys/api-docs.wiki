@@ -158,7 +158,7 @@ Description: Pay one (or more) invoices with paypal
 
 Example: 
 
-    curl -X POST -d "invoicenumbers=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
+    curl -X POST --data-urlencode "invoicenumbers=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paybypaypal/
 
 [Back to table of contents.](#top)
 

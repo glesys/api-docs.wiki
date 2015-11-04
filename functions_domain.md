@@ -73,7 +73,7 @@ Description: Add a domain to our dns-system. Some default records will be create
 
 Example: 
 
-    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/add/
+    curl -X POST --data-urlencode "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/add/
 
 [Back to table of contents.](#top)
 
@@ -92,7 +92,7 @@ Description: Register a domain. The domain has to be added to the account first 
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/register/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "organizationnumber=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/register/
 
 [Back to table of contents.](#top)
 
@@ -111,7 +111,7 @@ Description: Transfer a domain to glesys. The domain has to be added to the acco
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&authcode=[data]&email=[data]&firstname=[data]&lastname=[data]&organization=[data]&organizationnumber=[data]&address=[data]&city=[data]&zipcode=[data]&country=[data]&phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/transfer/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "authcode=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "organizationnumber=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/transfer/
 
 [Back to table of contents.](#top)
 
@@ -130,7 +130,7 @@ Description: Renew a domain. The domain has to be added to the account first by 
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&numyears=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/renew/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "numyears=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/renew/
 
 [Back to table of contents.](#top)
 
@@ -149,7 +149,7 @@ Description: Activate/deactivate autorenewal for a domain.
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&autorenew=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/setautorenew/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "autorenew=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/setautorenew/
 
 [Back to table of contents.](#top)
 
@@ -168,7 +168,7 @@ Description: Gets detailed information about this domain. This is basically the 
 
 Example: 
 
-    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/details/
+    curl -X POST --data-urlencode "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/details/
 
 [Back to table of contents.](#top)
 
@@ -189,7 +189,7 @@ Description: Checks if the domain is available for registration.
 
 Example: 
 
-    curl -X POST -d "search=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/available/
+    curl -X POST --data-urlencode "search=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/available/
 
 [Back to table of contents.](#top)
 
@@ -227,7 +227,7 @@ Description: Edit soa for a domain in our dns-system
 
 Example: 
 
-    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/edit/
+    curl -X POST --data-urlencode "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/edit/
 
 [Back to table of contents.](#top)
 
@@ -248,7 +248,7 @@ Description: Deletes a domain from the dns system. By default, you will get an e
 
 Example: 
 
-    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/delete/
+    curl -X POST --data-urlencode "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/delete/
 
 [Back to table of contents.](#top)
 
@@ -267,7 +267,7 @@ Description: Update a records dns information
 
 Example: 
 
-    curl -X POST -d "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/updaterecord/
+    curl -X POST --data-urlencode "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/updaterecord/
 
 [Back to table of contents.](#top)
 
@@ -286,7 +286,7 @@ Description: List records for a given domain. This information includes the reco
 
 Example: 
 
-    curl -X POST -d "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/listrecords/
+    curl -X POST --data-urlencode "domainname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/listrecords/
 
 [Back to table of contents.](#top)
 
@@ -305,7 +305,7 @@ Description: Adds a dns record to a domain
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&host=[data]&type=[data]&data=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/addrecord/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "host=[data]" --data-urlencode "type=[data]" --data-urlencode "data=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/addrecord/
 
 [Back to table of contents.](#top)
 
@@ -324,7 +324,7 @@ Description: Removes a dns record from a domain. Get the recordid from domain/li
 
 Example: 
 
-    curl -X POST -d "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/deleterecord/
+    curl -X POST --data-urlencode "recordid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/deleterecord/
 
 [Back to table of contents.](#top)
 
@@ -363,7 +363,7 @@ Description: Change nameservers for a domain. Check the registrarinfo field in d
 
 Example: 
 
-    curl -X POST -d "domainname=[data]&ns1=[data]&ns2=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
+    curl -X POST --data-urlencode "domainname=[data]" --data-urlencode "ns1=[data]" --data-urlencode "ns2=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/domain/changenameservers/
 
 [Back to table of contents.](#top)
 
