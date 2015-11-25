@@ -167,6 +167,8 @@
 
 1. [details](#userdetails)
 1. [edit](#useredit)
+1. [addphonenumber](#useraddphonenumber)
+1. [removephonenumber](#userremovephonenumber)
 1. [login](#userlogin)
 1. [logout](#userlogout)
 1. [enabletwofactor](#userenabletwofactor)
@@ -2803,6 +2805,44 @@ Description: Update information about the current user.
 Example: 
 
     curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/edit/
+
+[Back to table of contents.](#top)
+
+<a name='useraddphonenumber'></a>
+###user/addphonenumber
+
+Url: `https://api.glesys.com/user/addphonenumber`
+
+Method: Only Https **POST**
+
+Required arguments: ***phonenumber***
+
+Optional arguments: ***description***
+
+Description: Add a phonenumber to the user.
+
+Example: 
+
+    curl -X POST --data-urlencode "phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/addphonenumber/
+
+[Back to table of contents.](#top)
+
+<a name='userremovephonenumber'></a>
+###user/removephonenumber
+
+Url: `https://api.glesys.com/user/removephonenumber`
+
+Method: Only Https **POST**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Remove a phonenumber from the user.
+
+Example: 
+
+    curl -X POST --data-urlencode "id=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/removephonenumber/
 
 [Back to table of contents.](#top)
 
