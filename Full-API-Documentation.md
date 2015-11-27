@@ -2023,7 +2023,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Provides information about the currently logged in account.
+Description: Provides information about the currently logged in account. PLEASE NOTE: maxnumemailaccount has been deprecated in favor of maxnumemailaccounts.
 
 Example: 
 
