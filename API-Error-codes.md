@@ -129,3 +129,6 @@
 * 1603 - Google Authenticator OTP required
 * 1604 - Yubikey OTP required
 * 1605 - Not logged in as a user
+
+## 17xx - invite
+* 1701 - Invalid invite code
