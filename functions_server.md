@@ -20,6 +20,7 @@ _Manage servers in the GleSYS server platforms._
 1. [list](#serverlist)
 1. [details](#serverdetails)
 1. [status](#serverstatus)
+1. [networkadapters](#servernetworkadapters)
 1. [backup](#serverbackup)
 1. [reboot](#serverreboot)
 1. [stop](#serverstop)
@@ -101,6 +102,25 @@ Description: Get status information about a server.
 Example: 
 
     curl -X POST --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/status/
+
+[Back to table of contents.](#top)
+
+<a name='servernetworkadapters'></a>
+###server/networkadapters
+
+Url: `https://api.glesys.com/server/networkadapters`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: List networkadapters for the server.
+
+Example: 
+
+    curl -X POST --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/networkadapters/
 
 [Back to table of contents.](#top)
 
