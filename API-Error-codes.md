@@ -132,6 +132,3 @@
 
 ## 17xx - invite
 * 1701 - Invalid invite code
-
-## 18xx - testaccount
-* 1801 - couldn't find testaccount
