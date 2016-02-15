@@ -19,3 +19,4 @@
 * [user](functions_user)
 * [api](functions_api)
 * [sshkey](functions_sshkey)
+* [testaccount](functions_testaccount)
