@@ -166,6 +166,7 @@
 
 ##user
 
+1. [register](#userregister)
 1. [details](#userdetails)
 1. [edit](#useredit)
 1. [addphonenumber](#useraddphonenumber)
@@ -2794,6 +2795,25 @@ _Log in/out and manage the currently logged in user._
 * anonymous: no
 
 ##Functions
+
+<a name='userregister'></a>
+###user/register
+
+Url: `https://api.glesys.com/user/register`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***fullname*** , ***username*** , ***password***
+
+Optional arguments: ***personalid***
+
+Description: Register a new user.
+
+Example: 
+
+    curl -X POST --data-urlencode "fullname=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/register/
+
+[Back to table of contents.](#top)
 
 <a name='userdetails'></a>
 ###user/details
