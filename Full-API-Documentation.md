@@ -1518,9 +1518,10 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota*** , ***rejectspam***
 
-Description: Edit an email account and change things like quota, password, autoresponse and antispam level. Allowed values for antispam is 0-5. Quota is in MB.
+Description: Edit an email account and change things like quota, password, autoresponse and antispam level.
+    Allowed values for antispam is 0-5. Quota is in MB. Set rejectspam to completely reject spam instead of just marking it as spam(defaults to false).
 
 Example: 
 
@@ -1556,9 +1557,9 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount*** , ***password***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondsaveemail*** , ***autorespondmessage*** , ***quota*** , ***rejectspam***
 
-Description: Create an email account. Allowed values for antispam is 0-5.
+Description: Create an email account. Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam (defaults to false).
 
 Example: 
 
