@@ -130,5 +130,8 @@
 * 1604 - Yubikey OTP required
 * 1605 - Not logged in as a user
 
-## 17xx - invite
+## 17XX - invite
 * 1701 - Invalid invite code
+
+## 18XX - Test account
+* 1801 - Test account already exist
