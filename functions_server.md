@@ -110,7 +110,7 @@ Example:
 
 Url: `https://api.glesys.com/server/networkadapters`
 
-Method: Only Https **POST**
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***serverid***
 
