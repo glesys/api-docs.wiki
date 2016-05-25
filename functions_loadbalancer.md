@@ -36,6 +36,8 @@ _Create and manage loadbalander instances._
 1. [addcertificate](#loadbalanceraddcertificate)
 1. [removecertificate](#loadbalancerremovecertificate)
 1. [listcertificate](#loadbalancerlistcertificate)
+1. [addtoblacklist](#loadbalanceraddtoblacklist)
+1. [removefromblacklist](#loadbalancerremovefromblacklist)
 
 
 <a name='loadbalancerlist'></a>
@@ -403,6 +405,44 @@ Description: List certificate attached to an loadbalancer instance.
 Example: 
 
     curl -X POST --data-urlencode "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalanceraddtoblacklist'></a>
+###loadbalancer/addtoblacklist
+
+Url: `https://api.glesys.com/loadbalancer/addtoblacklist`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***prefix***
+
+Optional arguments: None
+
+Description: Blocks ip or prefix from access any url on the loadbalancer
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/addtoblacklist/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancerremovefromblacklist'></a>
+###loadbalancer/removefromblacklist
+
+Url: `https://api.glesys.com/loadbalancer/removefromblacklist`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***prefix***
+
+Optional arguments: None
+
+Description: Removed an ip or prefix from loadbalancer blacklist
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefromblacklist/
 
 [Back to table of contents.](#top)
 
