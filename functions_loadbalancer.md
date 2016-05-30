@@ -36,6 +36,7 @@ _Create and manage loadbalander instances._
 1. [addcertificate](#loadbalanceraddcertificate)
 1. [removecertificate](#loadbalancerremovecertificate)
 1. [listcertificate](#loadbalancerlistcertificate)
+1. [errors](#loadbalancererrors)
 1. [addtoblacklist](#loadbalanceraddtoblacklist)
 1. [removefromblacklist](#loadbalancerremovefromblacklist)
 
@@ -125,7 +126,7 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***name*** , ***port*** , ***backendname***
 
-Optional arguments: ***sslcertificate***
+Optional arguments: ***sslcertificate*** , ***maxconnections*** , ***clienttimeout***
 
 Description: Creates a frontend on specified loadbalancer.
     It will bind to a port on the loadbalancer instance and forward it to the specified backend.
@@ -145,7 +146,7 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***frontendname***
 
-Optional arguments: ***sslcertificate*** , ***port***
+Optional arguments: ***sslcertificate*** , ***port*** , ***maxconnections*** , ***clienttimeout***
 
 Description: Edit a frontend on a loadbalancer.
 
@@ -164,7 +165,7 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***name***
 
-Optional arguments: ***mode*** , ***stickysession***
+Optional arguments: ***mode*** , ***stickysession*** , ***connecttimeout*** , ***responsetimeout***
 
 Description: Creates a backend on specified loadbalancer.
     It will forward traffic from related frontend to specified targets.
@@ -186,7 +187,7 @@ Method: Only Https **POST**
 
 Required arguments: ***loadbalancerid*** , ***backendname***
 
-Optional arguments: ***mode*** , ***stickysession***
+Optional arguments: ***mode*** , ***stickysession*** , ***connecttimeout*** , ***responsetimeout***
 
 Description: Edit a frontend on a loadbalancer.
 
@@ -405,6 +406,25 @@ Description: List certificate attached to an loadbalancer instance.
 Example: 
 
     curl -X POST --data-urlencode "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancererrors'></a>
+###loadbalancer/errors
+
+Url: `https://api.glesys.com/loadbalancer/errors`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***loadbalancerid***
+
+Optional arguments: None
+
+Description: Show loadbalancer errors
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/errors/
 
 [Back to table of contents.](#top)
 
