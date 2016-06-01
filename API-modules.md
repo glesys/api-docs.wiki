@@ -20,3 +20,5 @@
 * [api](functions_api)
 * [sshkey](functions_sshkey)
 * [testaccount](functions_testaccount)
+* [networkadapter](functions_networkadapter)
+* [network](functions_network)

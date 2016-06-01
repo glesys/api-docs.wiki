@@ -197,6 +197,21 @@
 1. [show](#testaccountshow)
 1. [create](#testaccountcreate)
 
+##networkadapter
+
+1. [details](#networkadapterdetails)
+1. [create](#networkadaptercreate)
+1. [edit](#networkadapteredit)
+1. [delete](#networkadapterdelete)
+
+##network
+
+1. [list](#networklist)
+1. [details](#networkdetails)
+1. [create](#networkcreate)
+1. [delete](#networkdelete)
+1. [edit](#networkedit)
+
 #server module
 
 [Back to module list](API-modules)
@@ -3248,6 +3263,211 @@ Description: Create a new testaccount for the currently logged in user.
 Example: 
 
     curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/create/
+
+[Back to table of contents.](#top)
+
+#networkadapter module
+
+[Back to module list](API-modules)
+
+_Set up and handle network adapters._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='networkadapterdetails'></a>
+###networkadapter/details
+
+Url: `https://api.glesys.com/networkadapter/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***networkadapterid***
+
+Optional arguments: None
+
+Description: Details for a network adapter.
+
+Example: 
+
+    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/details/
+
+[Back to table of contents.](#top)
+
+<a name='networkadaptercreate'></a>
+###networkadapter/create
+
+Url: `https://api.glesys.com/networkadapter/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid***
+
+Optional arguments: ***bandwidth*** , ***adaptertype*** , ***networkid***
+
+Description: Create a network adapter.
+
+Example: 
+
+    curl -X POST --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/create/
+
+[Back to table of contents.](#top)
+
+<a name='networkadapteredit'></a>
+###networkadapter/edit
+
+Url: `https://api.glesys.com/networkadapter/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***networkadapterid***
+
+Optional arguments: ***bandwidth*** , ***networkid***
+
+Description: Edit a network adapter.
+
+Example: 
+
+    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/edit/
+
+[Back to table of contents.](#top)
+
+<a name='networkadapterdelete'></a>
+###networkadapter/delete
+
+Url: `https://api.glesys.com/networkadapter/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***networkadapterid***
+
+Optional arguments: None
+
+Description: Delete a network adapter.
+
+Example: 
+
+    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/delete/
+
+[Back to table of contents.](#top)
+
+#network module
+
+[Back to module list](API-modules)
+
+_Set up and manage Networks._
+
+##Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+##Functions
+
+<a name='networklist'></a>
+###network/list
+
+Url: `https://api.glesys.com/network/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List your networks.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/list/
+
+[Back to table of contents.](#top)
+
+<a name='networkdetails'></a>
+###network/details
+
+Url: `https://api.glesys.com/network/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***networkid***
+
+Optional arguments: None
+
+Description: Details for a specific network
+
+Example: 
+
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/details/
+
+[Back to table of contents.](#top)
+
+<a name='networkcreate'></a>
+###network/create
+
+Url: `https://api.glesys.com/network/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***datacenter*** , ***description***
+
+Optional arguments: None
+
+Description: Create a network
+
+Example: 
+
+    curl -X POST --data-urlencode "datacenter=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/create/
+
+[Back to table of contents.](#top)
+
+<a name='networkdelete'></a>
+###network/delete
+
+Url: `https://api.glesys.com/network/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***networkid***
+
+Optional arguments: None
+
+Description: Delete a network
+
+Example: 
+
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/delete/
+
+[Back to table of contents.](#top)
+
+<a name='networkedit'></a>
+###network/edit
+
+Url: `https://api.glesys.com/network/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***networkid***
+
+Optional arguments: ***description***
+
+Description: Edit a network
+
+Example: 
+
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/edit/
 
 [Back to table of contents.](#top)
 
