@@ -26,7 +26,7 @@ _Manage the current customer._
 
 Url: `https://api.glesys.com/customer/info`
 
-Method: Only Https **GET**
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
