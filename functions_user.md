@@ -44,7 +44,7 @@ Description: Register a new user.
 
 Example: 
 
-    curl -X POST --data-urlencode "fullname=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/register/
+    curl -X PATCH --data-urlencode "fullname=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/register/
 
 [Back to table of contents.](#top)
 
@@ -63,7 +63,7 @@ Description: Get information about the currently logged in user. Username, name,
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/details/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/details/
 
 [Back to table of contents.](#top)
 
@@ -82,7 +82,7 @@ Description: Update information about the current user.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/edit/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/edit/
 
 [Back to table of contents.](#top)
 
@@ -101,7 +101,7 @@ Description: Add a phonenumber to the user.
 
 Example: 
 
-    curl -X POST --data-urlencode "phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/addphonenumber/
+    curl -X PATCH --data-urlencode "phonenumber=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/addphonenumber/
 
 [Back to table of contents.](#top)
 
@@ -120,7 +120,7 @@ Description: Remove a phonenumber from the user.
 
 Example: 
 
-    curl -X POST --data-urlencode "id=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/removephonenumber/
+    curl -X PATCH --data-urlencode "id=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/removephonenumber/
 
 [Back to table of contents.](#top)
 
@@ -145,7 +145,7 @@ connections from just a few ip adresses and can limit which functions they can b
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/login/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/login/
 
 [Back to table of contents.](#top)
 
@@ -164,7 +164,7 @@ Description: Destroy the current user session.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/logout/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/logout/
 
 [Back to table of contents.](#top)
 
@@ -183,7 +183,7 @@ Description: Enable twofactor authentication for the currently logged in user.
 
 Example: 
 
-    curl -X POST --data-urlencode "method=[data]" --data-urlencode "secret=[data]" --data-urlencode "verification=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/enabletwofactor/
+    curl -X PATCH --data-urlencode "method=[data]" --data-urlencode "secret=[data]" --data-urlencode "verification=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/enabletwofactor/
 
 [Back to table of contents.](#top)
 
@@ -202,7 +202,7 @@ Description: Disable twofactor authentication for the currently logged in user.
 
 Example: 
 
-    curl -X POST --data-urlencode "password=[data]" --data-urlencode "otp=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/disabletwofactor/
+    curl -X PATCH --data-urlencode "password=[data]" --data-urlencode "otp=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/disabletwofactor/
 
 [Back to table of contents.](#top)
 
@@ -221,7 +221,7 @@ Description: Change password for the currently logged in user. This require otp-
 
 Example: 
 
-    curl -X POST --data-urlencode "currentpassword=[data]" --data-urlencode "newpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
+    curl -X PATCH --data-urlencode "currentpassword=[data]" --data-urlencode "newpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
 
 [Back to table of contents.](#top)
 

@@ -38,7 +38,7 @@ Description: List all vpn-users on this account
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/listusers/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/listusers/
 
 [Back to table of contents.](#top)
 
@@ -57,7 +57,7 @@ Description: Create a new vpn-user. Usernames has to be prefixed with your accou
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/createuser/
 
 [Back to table of contents.](#top)
 
@@ -76,7 +76,7 @@ Description: Delete a vpn-user from this account.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
+    curl -X PATCH --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/deleteuser/
 
 [Back to table of contents.](#top)
 
@@ -95,7 +95,7 @@ Description: Enable/disable and change password for an vpn-user.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
+    curl -X PATCH --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/vpn/edituser/
 
 [Back to table of contents.](#top)
 

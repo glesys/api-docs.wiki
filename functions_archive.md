@@ -42,7 +42,7 @@ Description: Get detailed information about an archive volume.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/details/
+    curl -X PATCH --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/details/
 
 [Back to table of contents.](#top)
 
@@ -61,7 +61,7 @@ Description: Delete a archive volume. All files on the volume are permanently de
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/delete/
+    curl -X PATCH --data-urlencode "username=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/delete/
 
 [Back to table of contents.](#top)
 
@@ -80,7 +80,7 @@ Description: Lists all active disks on this account.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/list/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/list/
 
 [Back to table of contents.](#top)
 
@@ -99,7 +99,7 @@ Description: Create a new backup volume. Size is in gigabytes.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" --data-urlencode "size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/create/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "password=[data]" --data-urlencode "size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/create/
 
 [Back to table of contents.](#top)
 
@@ -118,7 +118,7 @@ Description: Change the password for an archive user.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changepassword/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changepassword/
 
 [Back to table of contents.](#top)
 
@@ -140,7 +140,7 @@ Description: Resize an archive volume. It is only
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/resize/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "size=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/resize/
 
 [Back to table of contents.](#top)
 
@@ -159,7 +159,7 @@ Description: Change the description of an archive.
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changedescription/
+    curl -X PATCH --data-urlencode "username=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/changedescription/
 
 [Back to table of contents.](#top)
 
@@ -179,7 +179,7 @@ Description: Lists the allowed arguments for some
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/allowedarguments/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/archive/allowedarguments/
 
 [Back to table of contents.](#top)
 

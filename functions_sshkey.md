@@ -37,7 +37,7 @@ Description: Add public sshkey to your account which can be used when deploying 
 
 Example: 
 
-    curl -X POST --data-urlencode "sshkey=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/add/
+    curl -X PATCH --data-urlencode "sshkey=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/add/
 
 [Back to table of contents.](#top)
 
@@ -56,7 +56,7 @@ Description: List your saved sshkeys.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/list/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/list/
 
 [Back to table of contents.](#top)
 
@@ -75,7 +75,7 @@ Description: Remove specified sshkey.
 
 Example: 
 
-    curl -X POST --data-urlencode "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
+    curl -X PATCH --data-urlencode "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
 
 [Back to table of contents.](#top)
 

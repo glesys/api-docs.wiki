@@ -38,7 +38,7 @@ Description: List transactions for this account.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/list/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/list/
 
 [Back to table of contents.](#top)
 
@@ -57,7 +57,7 @@ Description: Cancel a pending transaction.
 
 Example: 
 
-    curl -X POST --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
+    curl -X PATCH --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/cancel/
 
 [Back to table of contents.](#top)
 
@@ -76,7 +76,7 @@ Description: Start a pending transaction immediately.
 
 Example: 
 
-    curl -X POST --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
+    curl -X PATCH --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/start/
 
 [Back to table of contents.](#top)
 
@@ -95,7 +95,7 @@ Description: Acknowledges the failed transaction, which will stop the alerts of 
 
 Example: 
 
-    curl -X POST --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
+    curl -X PATCH --data-urlencode "transactionid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/acknowledge/
 
 [Back to table of contents.](#top)
 

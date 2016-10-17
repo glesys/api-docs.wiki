@@ -35,7 +35,7 @@ Description: List all the contact persons for this customer.
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/list/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/list/
 
 [Back to table of contents.](#top)
 

@@ -35,7 +35,7 @@ Description: Provides information about the currently logged in account. PLEASE 
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/info/
+    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/account/info/
 
 [Back to table of contents.](#top)
 

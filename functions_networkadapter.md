@@ -38,7 +38,7 @@ Description: Details for a network adapter.
 
 Example: 
 
-    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/details/
+    curl -X PATCH --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/details/
 
 [Back to table of contents.](#top)
 
@@ -57,7 +57,7 @@ Description: Create a network adapter.
 
 Example: 
 
-    curl -X POST --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/create/
+    curl -X PATCH --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/create/
 
 [Back to table of contents.](#top)
 
@@ -76,7 +76,7 @@ Description: Edit a network adapter.
 
 Example: 
 
-    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/edit/
+    curl -X PATCH --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/edit/
 
 [Back to table of contents.](#top)
 
@@ -95,7 +95,7 @@ Description: Delete a network adapter.
 
 Example: 
 
-    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/delete/
+    curl -X PATCH --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/delete/
 
 [Back to table of contents.](#top)
 
