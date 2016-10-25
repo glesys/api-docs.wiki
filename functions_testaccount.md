@@ -36,7 +36,7 @@ Description: Get information about the current users testaccount. Username is nu
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/show/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/show/
 
 [Back to table of contents.](#top)
 
@@ -55,7 +55,7 @@ Description: Create a new testaccount for the currently logged in user.
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/create/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/create/
 
 [Back to table of contents.](#top)
 

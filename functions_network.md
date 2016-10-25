@@ -39,7 +39,7 @@ Description: List your networks.
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/list/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/list/
 
 [Back to table of contents.](#top)
 
@@ -58,7 +58,7 @@ Description: Details for a specific network
 
 Example: 
 
-    curl -X PATCH --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/details/
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/details/
 
 [Back to table of contents.](#top)
 
@@ -77,7 +77,7 @@ Description: Create a network
 
 Example: 
 
-    curl -X PATCH --data-urlencode "datacenter=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/create/
+    curl -X POST --data-urlencode "datacenter=[data]" --data-urlencode "description=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/create/
 
 [Back to table of contents.](#top)
 
@@ -96,7 +96,7 @@ Description: Delete a network
 
 Example: 
 
-    curl -X PATCH --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/delete/
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/delete/
 
 [Back to table of contents.](#top)
 
@@ -115,7 +115,7 @@ Description: Edit a network
 
 Example: 
 
-    curl -X PATCH --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/edit/
+    curl -X POST --data-urlencode "networkid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/network/edit/
 
 [Back to table of contents.](#top)
 

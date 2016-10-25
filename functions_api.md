@@ -32,7 +32,7 @@ Description: Get a list of GleSYS services that are in maintenance mode.
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/maintenance/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/maintenance/
 
 [Back to table of contents.](#top)
 
@@ -51,7 +51,7 @@ Description: Service information. This is also available on drift.glesys.se.
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/serviceinfo/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/serviceinfo/
 
 [Back to table of contents.](#top)
 
@@ -70,7 +70,7 @@ Description: List all functions in the api
 
 Example: 
 
-    curl -X PATCH -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/listfunctions/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/api/listfunctions/
 
 [Back to table of contents.](#top)
 
