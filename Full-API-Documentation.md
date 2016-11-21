@@ -2902,7 +2902,7 @@ Url: `https://api.glesys.com/user/register`
 
 Method: Both Https **POST** and **GET**
 
-Required arguments: ***fullname*** , ***username*** , ***password***
+Required arguments: ***name*** , ***username*** , ***password***
 
 Optional arguments: ***personalid***
 
@@ -2910,7 +2910,7 @@ Description: Register a new user.
 
 Example: 
 
-    curl -X POST --data-urlencode "fullname=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/register/
+    curl -X POST --data-urlencode "name=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/register/
 
 [Back to table of contents.](#top)
 
