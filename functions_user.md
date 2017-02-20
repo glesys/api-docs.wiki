@@ -27,6 +27,7 @@ _Log in/out and manage the currently logged in user._
 1. [enabletwofactor](#userenabletwofactor)
 1. [disabletwofactor](#userdisabletwofactor)
 1. [changepassword](#userchangepassword)
+1. [search](#usersearch)
 
 
 <a name='userregister'></a>
@@ -222,6 +223,25 @@ Description: Change password for the currently logged in user. This require otp-
 Example: 
 
     curl -X POST --data-urlencode "currentpassword=[data]" --data-urlencode "newpassword=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/changepassword/
+
+[Back to table of contents.](#top)
+
+<a name='usersearch'></a>
+###user/search
+
+Url: `https://api.glesys.com/user/search`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a dataset for service entites on the projects and organizations this user has access to. This dataset can be used for searches.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/search/
 
 [Back to table of contents.](#top)
 
