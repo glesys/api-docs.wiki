@@ -180,7 +180,7 @@
 1. [enabletwofactor](#userenabletwofactor)
 1. [disabletwofactor](#userdisabletwofactor)
 1. [changepassword](#userchangepassword)
-1. [search](#usersearch)
+1. [searchdata](#usersearchdata)
 
 ##api
 
@@ -3092,10 +3092,10 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='usersearch'></a>
-###user/search
+<a name='usersearchdata'></a>
+###user/searchdata
 
-Url: `https://api.glesys.com/user/search`
+Url: `https://api.glesys.com/user/searchdata`
 
 Method: Both Https **POST** and **GET**
 
@@ -3107,7 +3107,7 @@ Description: Get a dataset for service entites on the projects and organizations
 
 Example: 
 
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/search/
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/searchdata/
 
 [Back to table of contents.](#top)
 
