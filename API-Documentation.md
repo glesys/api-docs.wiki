@@ -216,8 +216,6 @@
 
 #server module
 
-[Back to module list](API-modules)
-
 _Manage servers in the GleSYS server platforms._
 
 ##Authentication
@@ -703,8 +701,6 @@ Example:
 
 #ip module
 
-[Back to module list](API-modules)
-
 _Functions for managing IP adresses, and their PTR records._
 
 ##Authentication
@@ -914,8 +910,6 @@ Example:
 [Back to table of contents.](#top)
 
 #domain module
-
-[Back to module list](API-modules)
 
 _Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
 
@@ -1281,8 +1275,6 @@ Example:
 
 #archive module
 
-[Back to module list](API-modules)
-
 _Manage archive volumes. Get information about archive volumes and create or edit volumes._
 
 ##Authentication
@@ -1453,8 +1445,6 @@ Example:
 [Back to table of contents.](#top)
 
 #email module
-
-[Back to module list](API-modules)
 
 _Functions for managing email account and email aliases on domains._
 
@@ -1665,8 +1655,6 @@ Example:
 
 #invoice module
 
-[Back to module list](API-modules)
-
 _List invoices and manage invoicing related settings._
 
 ##Authentication
@@ -1818,8 +1806,6 @@ Example:
 
 #changelog module
 
-[Back to module list](API-modules)
-
 _Changelogs for services related to the API._
 
 ##Authentication
@@ -1867,8 +1853,6 @@ Example:
 [Back to table of contents.](#top)
 
 #customer module
-
-[Back to module list](API-modules)
 
 _Manage the current customer._
 
@@ -1926,8 +1910,6 @@ Example:
 [Back to table of contents.](#top)
 
 #livechat module
-
-[Back to module list](API-modules)
 
 _Livechat with GleSYS support team._
 
@@ -2066,8 +2048,6 @@ Example:
 
 #account module
 
-[Back to module list](API-modules)
-
 _Functions to manage the current account._
 
 ##Authentication
@@ -2101,8 +2081,6 @@ Example:
 [Back to table of contents.](#top)
 
 #paymentcard module
-
-[Back to module list](API-modules)
 
 _Manage and use a users payment cards._
 
@@ -2217,8 +2195,6 @@ Example:
 
 #contactperson module
 
-[Back to module list](API-modules)
-
 _List contact persons. This module is deprecated._
 
 ##Authentication
@@ -2252,8 +2228,6 @@ Example:
 [Back to table of contents.](#top)
 
 #transaction module
-
-[Back to module list](API-modules)
 
 _List and manage transactions that have been created by the API._
 
@@ -2346,8 +2320,6 @@ Example:
 
 #vpn module
 
-[Back to module list](API-modules)
-
 _Set up and handle VPN-accounts._
 
 ##Authentication
@@ -2438,8 +2410,6 @@ Example:
 [Back to table of contents.](#top)
 
 #loadbalancer module
-
-[Back to module list](API-modules)
 
 _Create and manage loadbalander instances._
 
@@ -2881,8 +2851,6 @@ Example:
 
 #user module
 
-[Back to module list](API-modules)
-
 _Log in/out and manage the currently logged in user._
 
 ##Authentication
@@ -3113,8 +3081,6 @@ Example:
 
 #api module
 
-[Back to module list](API-modules)
-
 _Information about the GleSYS API, such as service information._
 
 ##Authentication
@@ -3181,8 +3147,6 @@ Example:
 [Back to table of contents.](#top)
 
 #sshkey module
-
-[Back to module list](API-modules)
 
 _Module for managing SSH keys that can be used for GleSYS servers._
 
@@ -3256,8 +3220,6 @@ Example:
 
 #testaccount module
 
-[Back to module list](API-modules)
-
 _Manage testaccounts that can be used to test the api, for free._
 
 ##Authentication
@@ -3310,8 +3272,6 @@ Example:
 [Back to table of contents.](#top)
 
 #networkadapter module
-
-[Back to module list](API-modules)
 
 _Set up and handle network adapters._
 
@@ -3403,8 +3363,6 @@ Example:
 [Back to table of contents.](#top)
 
 #network module
-
-[Back to module list](API-modules)
 
 _Set up and manage Networks._
 
