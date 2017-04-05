@@ -1,4 +1,4 @@
-#Full API Documentation
+#API Documentation
 
 <a name='top'></a>
 ##server
