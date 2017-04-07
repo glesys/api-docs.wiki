@@ -1,4 +1,4 @@
-#Introduction to GleSYS API
+# Introduction to GleSYS API
 
 - [Background and introduction](#background-and-introduction)
 - [Authentication / authorization](#authentication--authorization)
@@ -21,7 +21,7 @@
     - [cURL](#curl)
     - [Wiztools RESTClient](#wiztools-restclient)
 
-##Background and introduction
+## Background and introduction
 The purpose of the GleSYS API (application programming interface) is to allow our customers to access their services and make changes from any script. We don't want our API to be a limited subset  of functions compared to our control panel. If you can do it on [customer.glesys.com](https://customer.glesys.com),
 you should be able to do it through api.glesys.com. We are not fully there yet but we are working hard on getting there.
 
@@ -34,7 +34,7 @@ any examples, feedback or suggestions to [support@glesys.se](mailto:support@gles
 There might be some good discounts in it for you!
 
 
-##Authentication / Authorization
+## Authentication / Authorization
 
 There are two ways of authenticating against the GleSYS API:
 
@@ -136,7 +136,7 @@ A general overview:
 Please look at the API documentation for full details.
 
 
-###Anonymous authentication
+### Anonymous authentication
 
 Some modules in the API can be accessed anonymously. No authentication needs to be supplied for these.
 
@@ -151,27 +151,27 @@ The `livechat` module can be used with both authentication and anonymously. The 
 The `changelog` and `api` modules are for information purposes, such as service problems and changelogs for the API. If authentication is supplied when calling these function, the authentication will be ignored, as it is not required.
 
 
-###Backwards compatibility
+### Backwards compatibility
 
 We previously used cloud accounts directly for logging in to our control panel and API. We have since then worked on improving this by adding real users. This means that multiple persons can access the same cloud account and have twofactor authentication, payment cards and more, independent from each other. It also means that you won’t have to log in and out of different cloud accounts to manage all your GleSYS services.
 
 To stay backwards compatible we have migrated all our previous cloud account logins to user logins. These work exactly as a regular login (where an email address is the username). These user logins uses the cloud account name as the username and the password that was previously set on the cloud account as the password. These users have access to their own cloud account and customer. We will provide functionality in our controlpanel to help you converting this cloud account based login to a real, emailaddress based, login.
 
-##API documentation
+## API documentation
 The [documentation for all API functions](https://github.com/GleSYS/API/wiki/API-Documentation) is automatically generated and delivered by a call to the API. More information on how to access the documentation this way is available in the [Construction of API calls](#apicalls) section.
     
 If you feel that anything is missing or unclear in this documentation, please let us know by sending an email to <mailto:support@glesys.se>.
 
 
-###Introduction to GleSYS API
+### Introduction to GleSYS API
 This document.
 
 
-###Examples
+### Examples
 [In our examples repository on github](https://github.com/GleSYS/API) we are trying to build a collection of examples that you can use directly or modify to fit your needs. If you write a script that uses our API, please consider sharing it. We reward examples with discounts!
 
 
-##RESTful (Not really)
+## RESTful (Not really)
 All calls to GleSYS API are made through the HTTP protocol. The supported methods are POST and GET. All calls support POST but not all support GET. It is insecure to send passwords and other sensitive information in URLs so functions that need this type of information doesn't support GET. For a full list of functions and what methods they support go to the [API Documentation](https://github.com/GleSYS/API/wiki/API-Documentation).
 
 RESTful APIs often use the GET, POST, PUT and DELETE methods of the HTTP protocol. We think this would make our API overcomplicated. Our API started out very small and simple and have gradually grown. Because of this we choose to only use the POST method and a clear module/function structure. We have also added support for the GET method to some functions. If a function supports both POST and GET, it doesn't matter what method you use, they are
@@ -181,10 +181,10 @@ The reason for adding support for GET is that it is so simple to use. You could 
 If you use a web browser you can even leave out the username and password, visit _https://api.glesys.com/server/list_ and let the browser ask you for the information.
 
 
-##Construction of API calls
+## Construction of API calls
 
 
-###URL
+### URL
 The URL of an API call is constructed in the following manner.
 
 `https://api.glesys.com/module/function/`
@@ -195,7 +195,7 @@ If you request the URL `https://api.glesys.com/server/list` you make a call to t
 If you make a request directly to `https://api.glesys.com/` without supplying a module or a function, you will get a list of all available modules. If you make a request to an existing module but leave out the name of the function, you will get a list of all functions that are available in this module (ex: `https://api.glesys.se/server` ). The same information is also available on the [API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation).
 
 
-###Arguments
+### Arguments
 Many of the functions also take arguments. Some of the arguments are required and some of them are optional. For a full list of arguments for each function, and which are required or optional, take a look at the [API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation)
         
 If you use the POST method the arguments should be provided in the body of the request. It could look like this:
@@ -245,12 +245,12 @@ will result in the following output.
 This makes the API somewhat self documenting.
 
 
-###Formats
+### Formats
 
 You can choose both the input and output format of the request and output format.
 
 
-####Input
+#### Input
 You set the format of the data sent to the API by setting the `Content-Type` header in the request.
 
 We support two formats: `application/x-www-form-urlencoded` and `application/json`. Please note that data sent as `application/x-www-form-urlencoded` needs to be properly urlencoded and data sent as `application/json` needs to be a valid json-object.
@@ -280,7 +280,7 @@ We support two formats: `application/x-www-form-urlencoded` and `application/jso
     {"serverid":"vz1152749"}
 
 
-####Output
+#### Output
 You can also change the format of the output from the API. You do this by setting the format argument. This can be added to the URL both for GET and POST requests.
 
 If you want to list all servers on your account in JSON format you can do so by using the following URL.
@@ -297,15 +297,15 @@ We are open for suggestions so feel free to contact us if you think a format is 
 XML is the standard format, however, requests made with the content-type `application/json` will automatically return data in json format.
 
 
-##Testing
+## Testing
 
 
-###cURL
+### cURL
 To use cURL it is probably the easiest way to test our API. Just visit the
 [API Documentation page](https://github.com/GleSYS/API/wiki/API-Documentation) and copy the curl examples that are available for each of the functions. Just change the username, API key, set the parameters to real values and run the command.
 
 
-###Wiztools RESTClient
+### Wiztools RESTClient
 Another great way to test our API is to download the Wiztools RESTClient. It is based on Java and should be able to run on most platforms. It can be found here:
 <http://code.google.com/p/rest-client/>
 
