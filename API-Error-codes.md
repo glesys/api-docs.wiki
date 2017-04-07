@@ -1,4 +1,4 @@
-#API Error codes
+# API Error codes
 
 ## Generic
 * 200 - OK
