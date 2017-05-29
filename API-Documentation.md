@@ -745,8 +745,8 @@ Required arguments: None
 
 Optional arguments: ***used*** , ***serverid*** , ***ipversion*** , ***datacenter*** , ***platform***
 
-Description: List all ip adresses that are reserved
-        on this account. This is both ip-adresses that are beeing used by
+Description: List all ip addresses that are reserved
+        on this account. This is both ip-addresses that are being used by
         servers and those that are free, on this account. You are able to filter
         the results using the optional arguments.
 
