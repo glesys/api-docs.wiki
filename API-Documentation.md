@@ -99,6 +99,11 @@
 1. [api](#changelogapi)
 1. [controlpanel](#changelogcontrolpanel)
 
+## country
+
+1. [list](#countrylist)
+1. [details](#countrydetails)
+
 ## customer
 
 1. [info](#customerinfo)
@@ -1849,6 +1854,61 @@ Description: Returns the changelog for glesys controlpanel (https://customer.gle
 Example: 
 
     curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/changelog/controlpanel/
+
+[Back to table of contents.](#top)
+
+# country module
+
+_Information about available country data._
+
+## Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+## Functions
+
+<a name='countrylist'></a>
+### country/list
+
+Url: `https://api.glesys.com/country/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: ***eumembers***
+
+Description: Fetch a list of all known countries and territories. Optional boolean
+argument 'eumembers' controls wheter only return EU countries and
+territories.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/country/list/
+
+[Back to table of contents.](#top)
+
+<a name='countrydetails'></a>
+### country/details
+
+Url: `https://api.glesys.com/country/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***iso***
+
+Optional arguments: None
+
+Description: Fetch info about a specific country identified by the ISO 3166-1 alpha2 code.
+
+Example: 
+
+    curl -X POST --data-urlencode "iso=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/country/details/
 
 [Back to table of contents.](#top)
 
