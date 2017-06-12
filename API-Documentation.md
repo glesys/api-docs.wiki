@@ -1698,8 +1698,8 @@ Required arguments: None
 
 Optional arguments: ***account*** , ***interval***
 
-Description: Change the billing period of this account or another account on this customer. 
-        You can choose between 1 or 3 months. Not all customers are allowed to change their billing period. 
+Description: Change the billing period of this account or another account on this customer.
+        You can choose between 1 or 3 months. Not all customers are allowed to change their billing period.
         The limit mainly applies to new customers.
 
 Example: 
