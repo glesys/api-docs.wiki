@@ -154,21 +154,21 @@
 1. [details](#loadbalancerdetails)
 1. [create](#loadbalancercreate)
 1. [edit](#loadbalanceredit)
+1. [destroy](#loadbalancerdestroy)
 1. [addfrontend](#loadbalanceraddfrontend)
 1. [editfrontend](#loadbalancereditfrontend)
+1. [removefrontend](#loadbalancerremovefrontend)
 1. [addbackend](#loadbalanceraddbackend)
 1. [editbackend](#loadbalancereditbackend)
+1. [removebackend](#loadbalancerremovebackend)
 1. [addtarget](#loadbalanceraddtarget)
-1. [removetarget](#loadbalancerremovetarget)
+1. [edittarget](#loadbalanceredittarget)
 1. [enabletarget](#loadbalancerenabletarget)
 1. [disabletarget](#loadbalancerdisabletarget)
-1. [edittarget](#loadbalanceredittarget)
-1. [removebackend](#loadbalancerremovebackend)
-1. [removefrontend](#loadbalancerremovefrontend)
-1. [destroy](#loadbalancerdestroy)
+1. [removetarget](#loadbalancerremovetarget)
 1. [addcertificate](#loadbalanceraddcertificate)
-1. [removecertificate](#loadbalancerremovecertificate)
 1. [listcertificate](#loadbalancerlistcertificate)
+1. [removecertificate](#loadbalancerremovecertificate)
 1. [errors](#loadbalancererrors)
 1. [addtoblacklist](#loadbalanceraddtoblacklist)
 1. [removefromblacklist](#loadbalancerremovefromblacklist)
@@ -2560,6 +2560,25 @@ Example:
 
 [Back to table of contents.](#top)
 
+<a name='loadbalancerdestroy'></a>
+### loadbalancer/destroy
+
+Url: `https://api.glesys.com/loadbalancer/destroy`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***keepip***
+
+Optional arguments: None
+
+Description: Completly destroys a specified loadbalancer instance
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "keepip=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
+
+[Back to table of contents.](#top)
+
 <a name='loadbalanceraddfrontend'></a>
 ### loadbalancer/addfrontend
 
@@ -2596,6 +2615,25 @@ Description: Edit a frontend on a loadbalancer.
 Example: 
 
     curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/editfrontend/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancerremovefrontend'></a>
+### loadbalancer/removefrontend
+
+Url: `https://api.glesys.com/loadbalancer/removefrontend`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***frontendname***
+
+Optional arguments: None
+
+Description: Remove a specifed fronted.
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
 
 [Back to table of contents.](#top)
 
@@ -2640,6 +2678,25 @@ Example:
 
 [Back to table of contents.](#top)
 
+<a name='loadbalancerremovebackend'></a>
+### loadbalancer/removebackend
+
+Url: `https://api.glesys.com/loadbalancer/removebackend`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***backendname***
+
+Optional arguments: None
+
+Description: Remove a specified backend.
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
+
+[Back to table of contents.](#top)
+
 <a name='loadbalanceraddtarget'></a>
 ### loadbalancer/addtarget
 
@@ -2660,22 +2717,22 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='loadbalancerremovetarget'></a>
-### loadbalancer/removetarget
+<a name='loadbalanceredittarget'></a>
+### loadbalancer/edittarget
 
-Url: `https://api.glesys.com/loadbalancer/removetarget`
+Url: `https://api.glesys.com/loadbalancer/edittarget`
 
 Method: Only Https **POST**
 
-Required arguments: ***loadbalancerid*** , ***backendname*** , ***name***
+Required arguments: ***loadbalancerid*** , ***backendname*** , ***targetname***
 
-Optional arguments: None
+Optional arguments: ***ipaddress*** , ***port*** , ***weight***
 
-Description: Removes specified target
+Description: Edit the options for the specified target.
 
 Example: 
 
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" --data-urlencode "name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" --data-urlencode "targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
 
 [Back to table of contents.](#top)
 
@@ -2717,79 +2774,22 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='loadbalanceredittarget'></a>
-### loadbalancer/edittarget
+<a name='loadbalancerremovetarget'></a>
+### loadbalancer/removetarget
 
-Url: `https://api.glesys.com/loadbalancer/edittarget`
-
-Method: Only Https **POST**
-
-Required arguments: ***loadbalancerid*** , ***backendname*** , ***targetname***
-
-Optional arguments: ***ipaddress*** , ***port*** , ***weight***
-
-Description: Edit the options for the specified target.
-
-Example: 
-
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" --data-urlencode "targetname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/edittarget/
-
-[Back to table of contents.](#top)
-
-<a name='loadbalancerremovebackend'></a>
-### loadbalancer/removebackend
-
-Url: `https://api.glesys.com/loadbalancer/removebackend`
+Url: `https://api.glesys.com/loadbalancer/removetarget`
 
 Method: Only Https **POST**
 
-Required arguments: ***loadbalancerid*** , ***backendname***
+Required arguments: ***loadbalancerid*** , ***backendname*** , ***name***
 
 Optional arguments: None
 
-Description: Remove a specified backend.
+Description: Removes specified target
 
 Example: 
 
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removebackend/
-
-[Back to table of contents.](#top)
-
-<a name='loadbalancerremovefrontend'></a>
-### loadbalancer/removefrontend
-
-Url: `https://api.glesys.com/loadbalancer/removefrontend`
-
-Method: Only Https **POST**
-
-Required arguments: ***loadbalancerid*** , ***frontendname***
-
-Optional arguments: None
-
-Description: Remove a specifed fronted.
-
-Example: 
-
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "frontendname=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removefrontend/
-
-[Back to table of contents.](#top)
-
-<a name='loadbalancerdestroy'></a>
-### loadbalancer/destroy
-
-Url: `https://api.glesys.com/loadbalancer/destroy`
-
-Method: Only Https **POST**
-
-Required arguments: ***loadbalancerid*** , ***keepip***
-
-Optional arguments: None
-
-Description: Completly destroys a specified loadbalancer instance
-
-Example: 
-
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "keepip=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/destroy/
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "backendname=[data]" --data-urlencode "name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removetarget/
 
 [Back to table of contents.](#top)
 
@@ -2814,25 +2814,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='loadbalancerremovecertificate'></a>
-### loadbalancer/removecertificate
-
-Url: `https://api.glesys.com/loadbalancer/removecertificate`
-
-Method: Only Https **POST**
-
-Required arguments: ***loadbalancerid*** , ***certificatename***
-
-Optional arguments: None
-
-Description: Removes ssl certificate from loadbalancer instance.
-
-Example: 
-
-    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "certificatename=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
-
-[Back to table of contents.](#top)
-
 <a name='loadbalancerlistcertificate'></a>
 ### loadbalancer/listcertificate
 
@@ -2849,6 +2830,25 @@ Description: List certificate attached to an loadbalancer instance.
 Example: 
 
     curl -X POST --data-urlencode "loadbalancerid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/listcertificate/
+
+[Back to table of contents.](#top)
+
+<a name='loadbalancerremovecertificate'></a>
+### loadbalancer/removecertificate
+
+Url: `https://api.glesys.com/loadbalancer/removecertificate`
+
+Method: Only Https **POST**
+
+Required arguments: ***loadbalancerid*** , ***certificatename***
+
+Optional arguments: None
+
+Description: Removes ssl certificate from loadbalancer instance.
+
+Example: 
+
+    curl -X POST --data-urlencode "loadbalancerid=[data]" --data-urlencode "certificatename=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/loadbalancer/removecertificate/
 
 [Back to table of contents.](#top)
 
