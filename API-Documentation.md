@@ -426,9 +426,10 @@ Required arguments: ***serverid*** , ***keepip***
 
 Optional arguments: None
 
-Description: Destroy a server and remove all files
-        on it. This change is final and cannot be undone. You will NOT
-        be asked for confirmation.
+Description: Destroy a server and remove all files on
+        it. This change is final and cannot be undone. You will NOT be asked for
+        confirmation. Pass `keepip=yes` to keep the server's IP addresses on
+        your account – or `keepip=no` to release them back to the public pool.
 
 Example: 
 
