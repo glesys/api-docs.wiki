@@ -3180,7 +3180,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Service information. This is also available on drift.glesys.se.
+Description: Service information. This is also available on status.glesys.com.
 
 Example: 
 
