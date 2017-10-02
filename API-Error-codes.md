@@ -132,6 +132,7 @@
 
 ## 17XX - invite
 * 1701 - Invalid invite code
+* 1702 - Invites can only be accepted on email address based logins.
 
 ## 18XX - Test account
 * 1801 - Test account already exist
