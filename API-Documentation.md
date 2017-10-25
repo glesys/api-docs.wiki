@@ -108,6 +108,12 @@
 
 1. [info](#customerinfo)
 1. [contactinfo](#customercontactinfo)
+1. [listcollaborators](#customerlistcollaborators)
+1. [listprojects](#customerlistprojects)
+1. [editcollaborator](#customereditcollaborator)
+1. [removecollaborator](#customerremovecollaborator)
+1. [createproject](#customercreateproject)
+1. [renameproject](#customerrenameproject)
 
 ## livechat
 
@@ -185,6 +191,7 @@
 1. [enabletwofactor](#userenabletwofactor)
 1. [disabletwofactor](#userdisabletwofactor)
 1. [changepassword](#userchangepassword)
+1. [listorganizations](#userlistorganizations)
 1. [searchdata](#usersearchdata)
 
 ## api
@@ -198,11 +205,6 @@
 1. [add](#sshkeyadd)
 1. [list](#sshkeylist)
 1. [remove](#sshkeyremove)
-
-## testaccount
-
-1. [show](#testaccountshow)
-1. [create](#testaccountcreate)
 
 ## networkadapter
 
@@ -1474,9 +1476,12 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: None
+Optional arguments: ***filter*** , ***page***
 
-Description: Returns a overview of all domains and count of emailaccounts and alias.
+Description: Returns an overview of all domains and the number of email accounts and aliases. The
+        results can be paginated by passing the `page` parameter and the relevant pagination information will be available in the 
+        `meta` property of the response object. The results can be filtered using the `filter` parameter. 
+    
 
 Example: 
 
@@ -1967,6 +1972,124 @@ Description: List and change contact and invoicing information about this custom
 Example: 
 
     curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/contactinfo/
+
+[Back to table of contents.](#top)
+
+<a name='customerlistcollaborators'></a>
+### customer/listcollaborators
+
+Url: `https://api.glesys.com/customer/listcollaborators`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists the collaborators for the organization. Collaborators can be
+        given access to projects within the organization. Organization owners has full access to the organization,
+        including billing.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/listcollaborators/
+
+[Back to table of contents.](#top)
+
+<a name='customerlistprojects'></a>
+### customer/listprojects
+
+Url: `https://api.glesys.com/customer/listprojects`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List all Projects for this Organization. This endpoint is not accessible with an API key.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/listprojects/
+
+[Back to table of contents.](#top)
+
+<a name='customereditcollaborator'></a>
+### customer/editcollaborator
+
+Url: `https://api.glesys.com/customer/editcollaborator`
+
+Method: Only Https **POST**
+
+Required arguments: ***collaboratorid***
+
+Optional arguments: ***isowner*** , ***projectaccess***
+
+Description: Edit a collaborator. Project should be specified in the format
+        `cl21345:full,cl6789:read`.
+    
+
+Example: 
+
+    curl -X POST --data-urlencode "collaboratorid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/editcollaborator/
+
+[Back to table of contents.](#top)
+
+<a name='customerremovecollaborator'></a>
+### customer/removecollaborator
+
+Url: `https://api.glesys.com/customer/removecollaborator`
+
+Method: Only Https **POST**
+
+Required arguments: ***collaboratorid***
+
+Optional arguments: None
+
+Description: Removes a collaborator from the organization.
+
+Example: 
+
+    curl -X POST --data-urlencode "collaboratorid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/removecollaborator/
+
+[Back to table of contents.](#top)
+
+<a name='customercreateproject'></a>
+### customer/createproject
+
+Url: `https://api.glesys.com/customer/createproject`
+
+Method: Only Https **POST**
+
+Required arguments: ***name***
+
+Optional arguments: None
+
+Description: Create a new project. Requires authentication as a user.
+
+Example: 
+
+    curl -X POST --data-urlencode "name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/createproject/
+
+[Back to table of contents.](#top)
+
+<a name='customerrenameproject'></a>
+### customer/renameproject
+
+Url: `https://api.glesys.com/customer/renameproject`
+
+Method: Only Https **POST**
+
+Required arguments: ***accountname*** , ***name***
+
+Optional arguments: None
+
+Description: Rename a project. accountname should be set to the projects accountname. Ex: CL12345. Requires authentication as a user.
+
+Example: 
+
+    curl -X POST --data-urlencode "accountname=[data]" --data-urlencode "name=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/renameproject/
 
 [Back to table of contents.](#top)
 
@@ -2534,7 +2657,10 @@ Required arguments: ***name*** , ***datacenter***
 
 Optional arguments: ***ip*** , ***ipv6***
 
-Description: Creates a new loadbalancer instance. Not supplying an ip or the string 'any' will result in one being randomly assigned. 'none' can be used in place of an ip to not assign one.
+Description: Creates a new loadbalancer with the
+    provided `name` in the specified `datacenter`. At least one of `ip` and
+    `ipv6` has to be present with a value other than `none` (default). Valid
+    values are IPv4/IPv6 addresses or `any` (to randomly assign a new IP).
 
 Example: 
 
@@ -3121,6 +3247,25 @@ Example:
 
 [Back to table of contents.](#top)
 
+<a name='userlistorganizations'></a>
+### user/listorganizations
+
+Url: `https://api.glesys.com/user/listorganizations`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists information about the organizations your user belongs to.
+
+Example: 
+
+    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/listorganizations/
+
+[Back to table of contents.](#top)
+
 <a name='usersearchdata'></a>
 ### user/searchdata
 
@@ -3276,59 +3421,6 @@ Description: Remove specified sshkey.
 Example: 
 
     curl -X POST --data-urlencode "sshkeyids=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/sshkey/remove/
-
-[Back to table of contents.](#top)
-
-# testaccount module
-
-_Manage testaccounts that can be used to test the api, for free._
-
-## Authentication
-
-* apikey: no
-* user login
-    * username: yes
-    * cloudaccount: no
-    * customernumber: no
-* anonymous: no
-
-## Functions
-
-<a name='testaccountshow'></a>
-### testaccount/show
-
-Url: `https://api.glesys.com/testaccount/show`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Get information about the current users testaccount. Username is null if no testaccount has been created for this user.
-
-Example: 
-
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/show/
-
-[Back to table of contents.](#top)
-
-<a name='testaccountcreate'></a>
-### testaccount/create
-
-Url: `https://api.glesys.com/testaccount/create`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Create a new testaccount for the currently logged in user.
-
-Example: 
-
-    curl -X POST -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/testaccount/create/
 
 [Back to table of contents.](#top)
 
