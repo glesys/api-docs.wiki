@@ -208,8 +208,8 @@
 
 ## networkadapter
 
-1. [details](#networkadapterdetails)
 1. [create](#networkadaptercreate)
+1. [details](#networkadapterdetails)
 1. [edit](#networkadapteredit)
 1. [delete](#networkadapterdelete)
 
@@ -3439,25 +3439,6 @@ _Set up and handle network adapters._
 
 ## Functions
 
-<a name='networkadapterdetails'></a>
-### networkadapter/details
-
-Url: `https://api.glesys.com/networkadapter/details`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***networkadapterid***
-
-Optional arguments: None
-
-Description: Details for a network adapter.
-
-Example: 
-
-    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/details/
-
-[Back to table of contents.](#top)
-
 <a name='networkadaptercreate'></a>
 ### networkadapter/create
 
@@ -3474,6 +3455,25 @@ Description: Create a network adapter.
 Example: 
 
     curl -X POST --data-urlencode "serverid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/create/
+
+[Back to table of contents.](#top)
+
+<a name='networkadapterdetails'></a>
+### networkadapter/details
+
+Url: `https://api.glesys.com/networkadapter/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***networkadapterid***
+
+Optional arguments: None
+
+Description: Details for a network adapter.
+
+Example: 
+
+    curl -X POST --data-urlencode "networkadapterid=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/networkadapter/details/
 
 [Back to table of contents.](#top)
 
