@@ -3167,7 +3167,7 @@ connections from just a few ip adresses and can limit which functions they can b
 
 Example: 
 
-    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" -k --basic -u [API-USER]:[API-KEY] https://api.glesys.com/user/login/
+    curl -X POST --data-urlencode "username=[data]" --data-urlencode "password=[data]" https://api.glesys.com/user/login/
 
 [Back to table of contents.](#top)
 
