@@ -3060,7 +3060,7 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: ***name*** , ***username*** , ***password***
 
-Optional arguments: ***personalid***
+Optional arguments: None
 
 Description: Register a new user.
 
