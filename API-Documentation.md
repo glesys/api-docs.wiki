@@ -172,11 +172,9 @@
 
 ## user
 
-1. [register](#userregister)
+1. [createorganization](#usercreateorganization)
 1. [details](#userdetails)
 1. [edit](#useredit)
-1. [addphonenumber](#useraddphonenumber)
-1. [removephonenumber](#userremovephonenumber)
 1. [login](#userlogin)
 1. [logout](#userlogout)
 1. [enabletwofactor](#userenabletwofactor)
@@ -2906,31 +2904,26 @@ _Log in/out and manage the currently logged in user._
 
 ## Authentication
 
-* apikey: no
-* user login
-    * username: yes
-    * cloudaccount: no
-    * customernumber: no
-* anonymous: no
+Not required. 
 
 ## Functions
 
-<a name='userregister'></a>
-### user/register
+<a name='usercreateorganization'></a>
+### user/createorganization
 
-Url: `https://api.glesys.com/user/register`
+Url: `https://api.glesys.com/user/createorganization`
 
-Method: Both Https **POST** and **GET**
+Method: Only Https **POST**
 
-Required arguments: ***name*** , ***username*** , ***password***
+Required arguments: ***country*** , ***type*** , ***name***
 
 Optional arguments: None
 
-Description: Register a new user.
+Description: Create an organization for the current user.
 
 Example: 
 
-    curl -X POST --data-urlencode "name=[data]" --data-urlencode "username=[data]" --data-urlencode "password=[data]" https://api.glesys.com/user/register/
+    curl -X POST --data-urlencode "country=[data]" --data-urlencode "type=[data]" --data-urlencode "name=[data]" https://api.glesys.com/user/createorganization/
 
 [Back to table of contents.](#top)
 
@@ -2972,44 +2965,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='useraddphonenumber'></a>
-### user/addphonenumber
-
-Url: `https://api.glesys.com/user/addphonenumber`
-
-Method: Only Https **POST**
-
-Required arguments: ***phonenumber***
-
-Optional arguments: ***description***
-
-Description: Add a phonenumber to the user.
-
-Example: 
-
-    curl -X POST --data-urlencode "phonenumber=[data]" https://api.glesys.com/user/addphonenumber/
-
-[Back to table of contents.](#top)
-
-<a name='userremovephonenumber'></a>
-### user/removephonenumber
-
-Url: `https://api.glesys.com/user/removephonenumber`
-
-Method: Only Https **POST**
-
-Required arguments: ***id***
-
-Optional arguments: None
-
-Description: Remove a phonenumber from the user.
-
-Example: 
-
-    curl -X POST --data-urlencode "id=[data]" https://api.glesys.com/user/removephonenumber/
-
-[Back to table of contents.](#top)
-
 <a name='userlogin'></a>
 ### user/login
 
@@ -3022,7 +2977,7 @@ Required arguments: ***username*** , ***password***
 Optional arguments: ***otp*** , ***ip***
 
 Description: This function is used to login with an username and password.
-If twofactor authentication is enabled, an authentication token is required.
+    If twofactor authentication is enabled, an authentication token is required.
 You will be provided with an temporary api-key that can be used together with any of the accounts that is listed in the account.
 One of these accounts and the api-key can be used as authentication for subsequent api requests.
 Script that needs to use the api should generally not use this. Using non-temporary api-keys created through the Control Panel
