@@ -1889,8 +1889,8 @@ Required arguments: None
 Optional arguments: ***eumembers***
 
 Description: Fetch a list of all known countries and territories. Optional boolean
-argument 'eumembers' controls wheter only return EU countries and
-territories.
+    argument 'eumembers' controls wheter only return EU countries and
+    territories.
 
 Example: 
 
@@ -2904,7 +2904,12 @@ _Log in/out and manage the currently logged in user._
 
 ## Authentication
 
-Not required. 
+* apikey: no
+* user login
+    * username: yes
+    * cloudaccount: no
+    * customernumber: no
+* anonymous: no
 
 ## Functions
 
