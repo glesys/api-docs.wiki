@@ -102,7 +102,6 @@
 ## country
 
 1. [list](#countrylist)
-1. [details](#countrydetails)
 
 ## customer
 
@@ -1886,34 +1885,13 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: ***eumembers***
+Optional arguments: None
 
-Description: Fetch a list of all known countries and territories. Optional boolean
-    argument 'eumembers' controls wheter only return EU countries and
-    territories.
+Description: Fetch a list of all known countries and territories.
 
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/country/list/
-
-[Back to table of contents.](#top)
-
-<a name='countrydetails'></a>
-### country/details
-
-Url: `https://api.glesys.com/country/details`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***iso***
-
-Optional arguments: None
-
-Description: Fetch info about a specific country identified by the ISO 3166-1 alpha2 code.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "iso=[data]" https://api.glesys.com/country/details/
 
 [Back to table of contents.](#top)
 
