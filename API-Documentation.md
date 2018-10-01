@@ -5,9 +5,9 @@
 
 1. [list](#serverlist)
 1. [details](#serverdetails)
-1. [status](#serverstatus)
 1. [networkadapters](#servernetworkadapters)
 1. [backup](#serverbackup)
+1. [status](#serverstatus)
 1. [reboot](#serverreboot)
 1. [stop](#serverstop)
 1. [start](#serverstart)
@@ -94,11 +94,6 @@
 1. [paymenthistory](#invoicepaymenthistory)
 1. [paybypaypal](#invoicepaybypaypal)
 
-## changelog
-
-1. [api](#changelogapi)
-1. [controlpanel](#changelogcontrolpanel)
-
 ## country
 
 1. [list](#countrylist)
@@ -125,10 +120,6 @@
 1. [edit](#paymentcardedit)
 1. [add](#paymentcardadd)
 1. [payinvoices](#paymentcardpayinvoices)
-
-## contactperson
-
-1. [list](#contactpersonlist)
 
 ## transaction
 
@@ -273,30 +264,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='serverstatus'></a>
-### server/status
-
-Url: `https://api.glesys.com/server/status`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***serverid***
-
-Optional arguments: ***statustype***
-
-Description: Get status information about a server.
-        This information may contain on/off-status, cpu/memory/hdd-usage,
-        bandwidth consumption and uptime. Not all information is supported
-        by all platforms. To get specific details use the statustype
-        parameter (comma separated for multiple).
-        Cpu-, memory-, disk- and bandwidth-usage is cached for one minute.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/status/
-
-[Back to table of contents.](#top)
-
 <a name='servernetworkadapters'></a>
 ### server/networkadapters
 
@@ -332,6 +299,30 @@ Description: Enable or disable backup for a server. Currently only supported for
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" --data-urlencode "enabled=[data]" https://api.glesys.com/server/backup/
+
+[Back to table of contents.](#top)
+
+<a name='serverstatus'></a>
+### server/status
+
+Url: `https://api.glesys.com/server/status`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***serverid***
+
+Optional arguments: ***statustype***
+
+Description: Get status information about a server.
+        This information may contain on/off-status, cpu/memory/hdd-usage,
+        bandwidth consumption and uptime. Not all information is supported
+        by all platforms. To get specific details use the statustype
+        parameter (comma separated for multiple).
+        Cpu-, memory-, disk- and bandwidth-usage is cached for one minute.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/status/
 
 [Back to table of contents.](#top)
 
@@ -1400,7 +1391,7 @@ Required arguments: ***username*** , ***size***
 
 Optional arguments: None
 
-Description: Resize an archive volume. It is only 
+Description: Resize an archive volume. It is only
         possible to upgrade the size of the disk. Downgrading is currently
         not supported. If you need to downgrade, please create a new volume
         and transfer all data to the new volume. Then delete the old volume.
@@ -1477,8 +1468,8 @@ Required arguments: None
 Optional arguments: ***filter*** , ***page***
 
 Description: Returns an overview of all domains and the number of email accounts and aliases. The
-        results can be paginated by passing the `page` parameter and the relevant pagination information will be available in the 
-        `meta` property of the response object. The results can be filtered using the `filter` parameter. 
+        results can be paginated by passing the `page` parameter and the relevant pagination information will be available in the
+        `meta` property of the response object. The results can be filtered using the `filter` parameter.
     
 
 Example: 
@@ -1810,54 +1801,6 @@ Description: Pay one (or more) invoices with paypal
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "invoicenumbers=[data]" https://api.glesys.com/invoice/paybypaypal/
-
-[Back to table of contents.](#top)
-
-# changelog module
-
-_Changelogs for services related to the API._
-
-## Authentication
-
-Not required. 
-
-## Functions
-
-<a name='changelogapi'></a>
-### changelog/api
-
-Url: `https://api.glesys.com/changelog/api`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Returns the changelog for api (https://api.glesys.com)
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/changelog/api/
-
-[Back to table of contents.](#top)
-
-<a name='changelogcontrolpanel'></a>
-### changelog/controlpanel
-
-Url: `https://api.glesys.com/changelog/controlpanel`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Returns the changelog for glesys controlpanel (https://customer.glesys.com)
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/changelog/controlpanel/
 
 [Back to table of contents.](#top)
 
@@ -2214,40 +2157,6 @@ Description: Pay one (or more) invoices with an payment card
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "invoicenumbers=[data]" --data-urlencode "paymentcardid=[data]" https://api.glesys.com/paymentcard/payinvoices/
-
-[Back to table of contents.](#top)
-
-# contactperson module
-
-_List contact persons. This module is deprecated._
-
-## Authentication
-
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-## Functions
-
-<a name='contactpersonlist'></a>
-### contactperson/list
-
-Url: `https://api.glesys.com/contactperson/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List all the contact persons for this customer.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/contactperson/list/
 
 [Back to table of contents.](#top)
 
