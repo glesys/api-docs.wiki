@@ -100,7 +100,6 @@
 
 ## customer
 
-1. [info](#customerinfo)
 1. [contactinfo](#customercontactinfo)
 1. [listcollaborators](#customerlistcollaborators)
 1. [listprojects](#customerlistprojects)
@@ -1852,28 +1851,6 @@ _Manage the current customer._
 * anonymous: no
 
 ## Functions
-
-<a name='customerinfo'></a>
-### customer/info
-
-Url: `https://api.glesys.com/customer/info`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Show basic information about the customer. This includes customernumber, contactinfo and sla-information.
-        The sla levels are called base, bronze, gold and platinum. All customers have at least base level.
-        If base level is active for this customer, the pincode, phonenumber and cost.amount-fields will be null.
-        
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/info/
-
-[Back to table of contents.](#top)
 
 <a name='customercontactinfo'></a>
 ### customer/contactinfo
