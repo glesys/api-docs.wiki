@@ -313,11 +313,11 @@ Required arguments: ***serverid***
 Optional arguments: ***statustype***
 
 Description: Get status information about a server.
-        This information may contain on/off-status, cpu/memory/hdd-usage,
-        bandwidth consumption and uptime. Not all information is supported
+        This information may contain on/off-status, CPU/memory/disk-usage
+        and uptime. Not all information is supported
         by all platforms. To get specific details use the statustype
         parameter (comma separated for multiple).
-        Cpu-, memory-, disk- and bandwidth-usage is cached for one minute.
+        CPU/memory/disk-usage is cached for one minute.
 
 Example: 
 
