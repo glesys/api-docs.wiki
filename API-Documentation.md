@@ -1716,7 +1716,7 @@ Method: Only Https **POST**
 
 Required arguments: None
 
-Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber*** , ***paymentdays***
+Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
 
 Description: Change invoice method and invoice email address.
 
