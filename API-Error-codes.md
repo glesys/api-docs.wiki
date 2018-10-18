@@ -96,7 +96,6 @@
 * 1201 - snailmail is only available to sweden, norway, finland and denmark
 * 1202 - Unable to contact the database of this country to validate vat number.
 * 1203 - Unable to validate VAT number against European Commissions database.
-* 1204 - You are not allowed to change the billing period of this account.
 * 1205 - Invalid invoice number
 * 1206 - Invalid payment card
 * 1207 - Card payment error
