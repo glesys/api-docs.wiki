@@ -1861,7 +1861,7 @@ Method: Only Https **POST**
 
 Required arguments: None
 
-Optional arguments: ***companyname*** , ***invoicereference*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress***
+Optional arguments: ***name*** , ***invoicereference*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress***
 
 Description: List and change contact and invoicing information about this customer.
         You can also set if you want an separate invoice address or not.
