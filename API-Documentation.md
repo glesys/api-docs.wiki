@@ -91,7 +91,6 @@
 1. [settings](#invoicesettings)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
-1. [paymenthistory](#invoicepaymenthistory)
 1. [paybypaypal](#invoicepaybypaypal)
 
 ## country
@@ -1762,25 +1761,6 @@ Description: Shows an estimation of what the next invoice will look like.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/next/
-
-[Back to table of contents.](#top)
-
-<a name='invoicepaymenthistory'></a>
-### invoice/paymenthistory
-
-Url: `https://api.glesys.com/invoice/paymenthistory`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List payments made by this customer.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/paymenthistory/
 
 [Back to table of contents.](#top)
 
