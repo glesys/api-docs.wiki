@@ -51,7 +51,7 @@ The three different types of contexts (as provided by the login with a temporary
 
 ### Permanent API key
 
-An API key is created for a cloud account and it's customer. You can create and mange your API keys in the the control panel [API keys page](https://customer.glesys.com/#api/keys). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
+An API key is created for a cloud account and it's customer. You can create and mange your API keys in the the control panel [API keys page](https://cloud.glesys.com/#/api-access). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
 
 _Examples:_
 
