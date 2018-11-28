@@ -1862,7 +1862,7 @@ Method: Only Https **POST**
 
 Required arguments: None
 
-Optional arguments: ***name*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***invoicereference*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress***
+Optional arguments: ***name*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***invoicereference*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress*** , ***vatnumber***
 
 Description: Change settings for an organization.
 
