@@ -100,6 +100,7 @@
 ## customer
 
 1. [contactinfo](#customercontactinfo)
+1. [settings](#customersettings)
 1. [listcollaborators](#customerlistcollaborators)
 1. [listprojects](#customerlistprojects)
 1. [editcollaborator](#customereditcollaborator)
@@ -1849,6 +1850,25 @@ Description: List and change contact and invoicing information about this custom
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/contactinfo/
+
+[Back to table of contents.](#top)
+
+<a name='customersettings'></a>
+### customer/settings
+
+Url: `https://api.glesys.com/customer/settings`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***name*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***invoicereference*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress***
+
+Description: Change settings for an organization.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/settings/
 
 [Back to table of contents.](#top)
 
