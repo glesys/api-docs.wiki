@@ -2103,9 +2103,9 @@ Url: `https://api.glesys.com/paymentcard/add`
 
 Method: Only Https **POST**
 
-Required arguments: ***description*** , ***language***
+Required arguments: ***language***
 
-Optional arguments: ***customernumber***
+Optional arguments: ***description*** , ***customernumber***
 
 Description: Get an url that needs to be visited to add a new payment card.
     The language parameter determines the language of the website the url points to. Can be EN or SV.
@@ -2114,7 +2114,7 @@ Description: Get an url that needs to be visited to add a new payment card.
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "description=[data]" --data-urlencode "language=[data]" https://api.glesys.com/paymentcard/add/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "language=[data]" https://api.glesys.com/paymentcard/add/
 
 [Back to table of contents.](#top)
 
