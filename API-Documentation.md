@@ -116,7 +116,6 @@
 
 1. [list](#paymentcardlist)
 1. [delete](#paymentcarddelete)
-1. [edit](#paymentcardedit)
 1. [add](#paymentcardadd)
 1. [payinvoices](#paymentcardpayinvoices)
 
@@ -2074,25 +2073,6 @@ Description: Remove a paymentcard from GleSYS systems.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "paymentcardid=[data]" https://api.glesys.com/paymentcard/delete/
-
-[Back to table of contents.](#top)
-
-<a name='paymentcardedit'></a>
-### paymentcard/edit
-
-Url: `https://api.glesys.com/paymentcard/edit`
-
-Method: Only Https **POST**
-
-Required arguments: ***paymentcardid***
-
-Optional arguments: ***description*** , ***sort*** , ***autodebit***
-
-Description: Edit the description, autodebit and sort of an payment card.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "paymentcardid=[data]" https://api.glesys.com/paymentcard/edit/
 
 [Back to table of contents.](#top)
 
