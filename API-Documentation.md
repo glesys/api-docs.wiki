@@ -2047,7 +2047,7 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: ***customernumber***
+Optional arguments: None
 
 Description: List paymentcards.
 
