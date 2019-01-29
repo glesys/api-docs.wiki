@@ -88,7 +88,6 @@
 
 1. [allowedarguments](#invoiceallowedarguments)
 1. [billingperiod](#invoicebillingperiod)
-1. [settings](#invoicesettings)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paybypaypal](#invoicepaybypaypal)
@@ -99,7 +98,6 @@
 
 ## customer
 
-1. [contactinfo](#customercontactinfo)
 1. [settings](#customersettings)
 1. [listcollaborators](#customerlistcollaborators)
 1. [listprojects](#customerlistprojects)
@@ -1706,25 +1704,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='invoicesettings'></a>
-### invoice/settings
-
-Url: `https://api.glesys.com/invoice/settings`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***invoicemethod*** , ***invoiceemailaddress*** , ***vatnumber***
-
-Description: Change invoice method and invoice email address.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/settings/
-
-[Back to table of contents.](#top)
-
 <a name='invoicelist'></a>
 ### invoice/list
 
@@ -1831,26 +1810,6 @@ _Manage the current customer._
 * anonymous: no
 
 ## Functions
-
-<a name='customercontactinfo'></a>
-### customer/contactinfo
-
-Url: `https://api.glesys.com/customer/contactinfo`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***name*** , ***invoicereference*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress***
-
-Description: List and change contact and invoicing information about this customer.
-        You can also set if you want an separate invoice address or not.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/customer/contactinfo/
-
-[Back to table of contents.](#top)
 
 <a name='customersettings'></a>
 ### customer/settings
