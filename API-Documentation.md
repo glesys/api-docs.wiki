@@ -104,7 +104,6 @@
 1. [editcollaborator](#customereditcollaborator)
 1. [removecollaborator](#customerremovecollaborator)
 1. [createproject](#customercreateproject)
-1. [renameproject](#customerrenameproject)
 
 ## account
 
@@ -205,6 +204,10 @@
 1. [deletevolume](#filestoragedeletevolume)
 1. [resourceusage](#filestorageresourceusage)
 1. [listplans](#filestoragelistplans)
+
+## project
+
+1. [rename](#projectrename)
 
 # server module
 
@@ -1929,25 +1932,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='customerrenameproject'></a>
-### customer/renameproject
-
-Url: `https://api.glesys.com/customer/renameproject`
-
-Method: Only Https **POST**
-
-Required arguments: ***accountname*** , ***name***
-
-Optional arguments: None
-
-Description: Rename a project. accountname should be set to the projects accountname. Ex: CL12345. Requires authentication as a user.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "accountname=[data]" --data-urlencode "name=[data]" https://api.glesys.com/customer/renameproject/
-
-[Back to table of contents.](#top)
-
 # account module
 
 _Functions to manage the current account._
@@ -3397,6 +3381,40 @@ Description: List all available plans.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/filestorage/listplans/
+
+[Back to table of contents.](#top)
+
+# project module
+
+_Manage your projects._
+
+## Authentication
+
+* apikey: no
+* user login
+    * username: yes
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+## Functions
+
+<a name='projectrename'></a>
+### project/rename
+
+Url: `https://api.glesys.com/project/rename`
+
+Method: Only Https **POST**
+
+Required arguments: ***name***
+
+Optional arguments: None
+
+Description: Rename a project.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "name=[data]" https://api.glesys.com/project/rename/
 
 [Back to table of contents.](#top)
 
