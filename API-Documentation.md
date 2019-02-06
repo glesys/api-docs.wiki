@@ -86,7 +86,6 @@
 
 ## invoice
 
-1. [allowedarguments](#invoiceallowedarguments)
 1. [billingperiod](#invoicebillingperiod)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
@@ -1666,25 +1665,6 @@ _List invoices and manage invoicing related settings._
 * anonymous: no
 
 ## Functions
-
-<a name='invoiceallowedarguments'></a>
-### invoice/allowedarguments
-
-Url: `https://api.glesys.com/invoice/allowedarguments`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Gets a list of the values that the invoice functions allow.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/allowedarguments/
-
-[Back to table of contents.](#top)
 
 <a name='invoicebillingperiod'></a>
 ### invoice/billingperiod
