@@ -207,6 +207,7 @@
 ## project
 
 1. [rename](#projectrename)
+1. [delete](#projectdelete)
 
 # server module
 
@@ -3395,6 +3396,25 @@ Description: Rename a project.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "name=[data]" https://api.glesys.com/project/rename/
+
+[Back to table of contents.](#top)
+
+<a name='projectdelete'></a>
+### project/delete
+
+Url: `https://api.glesys.com/project/delete`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Request to delete a project.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/project/delete/
 
 [Back to table of contents.](#top)
 
