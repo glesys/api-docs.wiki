@@ -166,6 +166,7 @@
 1. [changepassword](#userchangepassword)
 1. [listorganizations](#userlistorganizations)
 1. [searchdata](#usersearchdata)
+1. [signup](#usersignup)
 
 ## api
 
@@ -2874,6 +2875,25 @@ Description: Get a dataset for service entites on the projects and organizations
 Example: 
 
     curl -X POST  https://api.glesys.com/user/searchdata/
+
+[Back to table of contents.](#top)
+
+<a name='usersignup'></a>
+### user/signup
+
+Url: `https://api.glesys.com/user/signup`
+
+Method: Only Https **POST**
+
+Required arguments: ***name*** , ***email*** , ***password*** , ***locale*** , ***ip*** , ***useragent***
+
+Optional arguments: None
+
+Description: Signup to create a new user.
+
+Example: 
+
+    curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "ip=[data]" --data-urlencode "useragent=[data]" https://api.glesys.com/user/signup/
 
 [Back to table of contents.](#top)
 
