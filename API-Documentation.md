@@ -167,6 +167,7 @@
 1. [listorganizations](#userlistorganizations)
 1. [searchdata](#usersearchdata)
 1. [signup](#usersignup)
+1. [confirm](#userconfirm)
 
 ## api
 
@@ -2894,6 +2895,25 @@ Description: Signup to create a new user.
 Example: 
 
     curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "ip=[data]" --data-urlencode "useragent=[data]" https://api.glesys.com/user/signup/
+
+[Back to table of contents.](#top)
+
+<a name='userconfirm'></a>
+### user/confirm
+
+Url: `https://api.glesys.com/user/confirm`
+
+Method: Only Https **POST**
+
+Required arguments: ***token***
+
+Optional arguments: None
+
+Description: Confirm signup.
+
+Example: 
+
+    curl -X POST --data-urlencode "token=[data]" https://api.glesys.com/user/confirm/
 
 [Back to table of contents.](#top)
 
