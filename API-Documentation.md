@@ -2885,15 +2885,16 @@ Url: `https://api.glesys.com/user/signup`
 
 Method: Only Https **POST**
 
-Required arguments: ***name*** , ***email*** , ***password*** , ***locale*** , ***ip*** , ***useragent***
+Required arguments: ***name*** , ***email*** , ***password*** , ***locale*** , ***ip*** , ***useragent*** , ***termsofservice***
 
 Optional arguments: None
 
 Description: Signup to create a new user.
+To proceed with a sign up you need to accept the Terms of Service and the Privacy Policy, they are available at https://glesys.com/terms-policies.
 
 Example: 
 
-    curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "ip=[data]" --data-urlencode "useragent=[data]" https://api.glesys.com/user/signup/
+    curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "ip=[data]" --data-urlencode "useragent=[data]" --data-urlencode "termsofservice=[data]" https://api.glesys.com/user/signup/
 
 [Back to table of contents.](#top)
 
