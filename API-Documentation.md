@@ -357,7 +357,7 @@ Required arguments: ***serverid***
 
 Optional arguments: ***type*** , ***transactionstarttime***
 
-Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms. Only Xen supports a hard power off.
+Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms.
 
 Example: 
 
@@ -396,8 +396,7 @@ Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***temp
 Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword***
 
 Description: Create a new virtual server.
-        An Xen server needs an ip-address when created. If you use the word 'any' as an argument,
-        instead of an ip address, one will be choosen for you, automatically.
+        If you use the word 'any' as an argument, instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you, both for ipv4 and for ipv6.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
@@ -834,7 +833,7 @@ Description: Add an ip-adress to an server or loadbalancer.
         The ip has to be free, but reserved on this account. You are able to list
         ip-adresses with ip/listown and reserve on this account by using ip/take.
         To find free ips you can use ip/listfree. When adding an ip to
-        an Xen or VMware server you have to configure the server yourself, unless the
+        a VMware server you have to configure the server yourself, unless the
         ip was added during the creation of the server (server/create). You
         can get detailed information such as gateway and netmask using the
         ip/details-function. You must specify one of serverid or loadbalancerid but
