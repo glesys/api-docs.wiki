@@ -2885,7 +2885,7 @@ Url: `https://api.glesys.com/user/signup`
 
 Method: Only Https **POST**
 
-Required arguments: ***name*** , ***email*** , ***password*** , ***locale*** , ***ip*** , ***useragent*** , ***termsofservice***
+Required arguments: ***name*** , ***email*** , ***password*** , ***locale*** , ***useragent*** , ***termsofservice***
 
 Optional arguments: None
 
@@ -2894,7 +2894,7 @@ To proceed with a sign up you need to accept the Terms of Service and the Privac
 
 Example: 
 
-    curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "ip=[data]" --data-urlencode "useragent=[data]" --data-urlencode "termsofservice=[data]" https://api.glesys.com/user/signup/
+    curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "useragent=[data]" --data-urlencode "termsofservice=[data]" https://api.glesys.com/user/signup/
 
 [Back to table of contents.](#top)
 
