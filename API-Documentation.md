@@ -2286,7 +2286,7 @@ Method: Only Https **POST**
 
 Required arguments: ***name*** , ***datacenter***
 
-Optional arguments: ***ip*** , ***ipv6***
+Optional arguments: None
 
 Description: Creates a new loadbalancer with the
     provided `name` in the specified `datacenter`. At least one of `ip` and
@@ -2325,7 +2325,7 @@ Url: `https://api.glesys.com/loadbalancer/destroy`
 
 Method: Only Https **POST**
 
-Required arguments: ***loadbalancerid*** , ***keepip***
+Required arguments: ***loadbalancerid***
 
 Optional arguments: None
 
@@ -2333,7 +2333,7 @@ Description: Completly destroys a specified loadbalancer instance
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" --data-urlencode "keepip=[data]" https://api.glesys.com/loadbalancer/destroy/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" https://api.glesys.com/loadbalancer/destroy/
 
 [Back to table of contents.](#top)
 
