@@ -29,9 +29,7 @@
 * 618 - server/edit + server/create, limitation because of api test account
 * 619 - server/* HnConnectionException
 * 620 - server/console, server not started
-* 621 - server , could not find server on serverplatform
 * 622 - server/create, Could not create server. Maintenance.
-* 623 - server/backup, Invalid backup type and server platform combination.
 * 624 - server/create, Password is required for the specified template
 
 ## 7XX - ip
