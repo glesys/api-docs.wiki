@@ -2748,7 +2748,7 @@ Method: Only Https **POST**
 
 Required arguments: ***username*** , ***password***
 
-Optional arguments: ***otp*** , ***ip***
+Optional arguments: ***otp***
 
 Description: This function is used to login with an username and password.
     If twofactor authentication is enabled, an authentication token is required.
