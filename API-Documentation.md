@@ -257,7 +257,7 @@ Required arguments: ***serverid***
 Optional arguments: ***includestate***
 
 Description: Get detailed information about a server such as hostname, hardware configuration (cpu, memory and disk), ip adresses, cost, transfer, os and more.
-        'state' in the output will be set to null if the input parameter 'includestate' is set to false. If it is set to true it will return 'running', 'stopped' or 'locked'. The default value for 'includestate' is false, for performance reasons.
+    Set 'includestate' to true to include 'isrunning', 'islocked' and 'status' to the response. The 'status'-field can be either 'running', 'updating' or 'ready'. These fields replaces the deprecated 'state'-field. These fields are not included by default for performance reasons.
 
 Example: 
 
@@ -315,11 +315,10 @@ Required arguments: ***serverid***
 Optional arguments: ***statustype***
 
 Description: Get status information about a server.
-        This information may contain on/off-status, CPU/memory/disk-usage
-        and uptime. Not all information is supported
-        by all platforms. To get specific details use the statustype
-        parameter (comma separated for multiple).
+        This information may contain on/off-status, CPU/memory/disk-usage and uptime. Not all information is supported
+        by all platforms. To get specific details use the statustype parameter (comma separated for multiple).
         CPU/memory/disk-usage is cached for one minute.
+        The 'isrunning'-, 'islocked'- and 'status'-fields replaces the deprecated 'state'-field. The 'status'-field can be either 'running', 'updating' or 'ready'.
 
 Example: 
 
