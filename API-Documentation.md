@@ -198,6 +198,13 @@
 
 ## filestorage
 
+1. [createvolume](#filestoragecreatevolume)
+1. [listvolumes](#filestoragelistvolumes)
+1. [volumedetails](#filestoragevolumedetails)
+1. [editvolume](#filestorageeditvolume)
+1. [deletevolume](#filestoragedeletevolume)
+1. [resourceusage](#filestorageresourceusage)
+1. [listplans](#filestoragelistplans)
 
 ## project
 
@@ -3251,13 +3258,151 @@ Example:
 
 # filestorage module
 
-__
+_Manage file storages._
 
 ## Authentication
 
-Not required. 
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
 
 ## Functions
+
+<a name='filestoragecreatevolume'></a>
+### filestorage/createvolume
+
+Url: `https://api.glesys.com/filestorage/createvolume`
+
+Method: Only Https **POST**
+
+Required arguments: ***datacenter*** , ***planid***
+
+Optional arguments: ***name*** , ***autopromotion***
+
+Description: Create a new file storage.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "datacenter=[data]" --data-urlencode "planid=[data]" https://api.glesys.com/filestorage/createvolume/
+
+[Back to table of contents.](#top)
+
+<a name='filestoragelistvolumes'></a>
+### filestorage/listvolumes
+
+Url: `https://api.glesys.com/filestorage/listvolumes`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List file storages.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/filestorage/listvolumes/
+
+[Back to table of contents.](#top)
+
+<a name='filestoragevolumedetails'></a>
+### filestorage/volumedetails
+
+Url: `https://api.glesys.com/filestorage/volumedetails`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Details for a file storage.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "volumeid=[data]" https://api.glesys.com/filestorage/volumedetails/
+
+[Back to table of contents.](#top)
+
+<a name='filestorageeditvolume'></a>
+### filestorage/editvolume
+
+Url: `https://api.glesys.com/filestorage/editvolume`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid***
+
+Optional arguments: ***accesslist*** , ***planid*** , ***autopromotion***
+
+Description: Create a file storage
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "volumeid=[data]" https://api.glesys.com/filestorage/editvolume/
+
+[Back to table of contents.](#top)
+
+<a name='filestoragedeletevolume'></a>
+### filestorage/deletevolume
+
+Url: `https://api.glesys.com/filestorage/deletevolume`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Edit a file storage.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "volumeid=[data]" https://api.glesys.com/filestorage/deletevolume/
+
+[Back to table of contents.](#top)
+
+<a name='filestorageresourceusage'></a>
+### filestorage/resourceusage
+
+Url: `https://api.glesys.com/filestorage/resourceusage`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Resource usage for a file storage.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "volumeid=[data]" https://api.glesys.com/filestorage/resourceusage/
+
+[Back to table of contents.](#top)
+
+<a name='filestoragelistplans'></a>
+### filestorage/listplans
+
+Url: `https://api.glesys.com/filestorage/listplans`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: ***volumeid***
+
+Description: List all available plans.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/filestorage/listplans/
+
+[Back to table of contents.](#top)
 
 # project module
 
