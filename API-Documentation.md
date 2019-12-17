@@ -967,15 +967,18 @@ Url: `https://api.glesys.com/domain/register`
 
 Method: Only Https **POST**
 
-Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***nationalid*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
 
 Optional arguments: ***fax*** , ***numyears***
 
-Description: Register a domain. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+Description: Register a domain. The domain has to be added to the account first by calling domain/add.
+    Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides
+    how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+    The nationalid-field replaces the previous organizationnumber-field, which is deprecated.
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "organizationnumber=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" https://api.glesys.com/domain/register/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "nationalid=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" https://api.glesys.com/domain/register/
 
 [Back to table of contents.](#top)
 
@@ -986,15 +989,18 @@ Url: `https://api.glesys.com/domain/transfer`
 
 Method: Only Https **POST**
 
-Required arguments: ***domainname*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***organizationnumber*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+Required arguments: ***domainname*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***nationalid*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
 
 Optional arguments: ***fax*** , ***numyears***
 
-Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add. Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add.
+    Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many
+    years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+    The nationalid-field replaces the previous organizationnumber-field, which is deprecated.
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" --data-urlencode "authcode=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "organizationnumber=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" https://api.glesys.com/domain/transfer/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" --data-urlencode "authcode=[data]" --data-urlencode "email=[data]" --data-urlencode "firstname=[data]" --data-urlencode "lastname=[data]" --data-urlencode "organization=[data]" --data-urlencode "nationalid=[data]" --data-urlencode "address=[data]" --data-urlencode "city=[data]" --data-urlencode "zipcode=[data]" --data-urlencode "country=[data]" --data-urlencode "phonenumber=[data]" https://api.glesys.com/domain/transfer/
 
 [Back to table of contents.](#top)
 
@@ -1009,7 +1015,7 @@ Required arguments: ***domainname*** , ***numyears***
 
 Optional arguments: None
 
-Description: Renew a domain. The domain has to be added to the account first by calling domain/add. 
+Description: Renew a domain. The domain has to be added to the account first by calling domain/add.
 
 Example: 
 
