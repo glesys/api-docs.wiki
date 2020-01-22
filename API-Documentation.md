@@ -26,6 +26,7 @@
 1. [listiso](#serverlistiso)
 1. [mountiso](#servermountiso)
 1. [addiso](#serveraddiso)
+1. [estimatedcost](#serverestimatedcost)
 
 ## ip
 
@@ -692,6 +693,25 @@ Description: Add a iso for future usage with server/mountiso. Upload the iso to 
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "archiveusername=[data]" --data-urlencode "archivepassword=[data]" --data-urlencode "archivepath=[data]" https://api.glesys.com/server/addiso/
+
+[Back to table of contents.](#top)
+
+<a name='serverestimatedcost'></a>
+### server/estimatedcost
+
+Url: `https://api.glesys.com/server/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***serverid*** , ***cpucores*** , ***disksize*** , ***memorysize*** , ***bandwidth*** , ***campaigncode***
+
+Description: Estimate cost for a server, new or existing.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/estimatedcost/
 
 [Back to table of contents.](#top)
 
