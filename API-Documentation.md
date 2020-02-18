@@ -17,6 +17,7 @@
 1. [clone](#serverclone)
 1. [limits](#serverlimits)
 1. [resetlimit](#serverresetlimit)
+1. [listbackups](#serverlistbackups)
 1. [console](#serverconsole)
 1. [resetpassword](#serverresetpassword)
 1. [templates](#servertemplates)
@@ -516,6 +517,25 @@ Description: Only for OpenVZ. Resets the failcount
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" --data-urlencode "type=[data]" https://api.glesys.com/server/resetlimit/
+
+[Back to table of contents.](#top)
+
+<a name='serverlistbackups'></a>
+### server/listbackups
+
+Url: `https://api.glesys.com/server/listbackups`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: List available backups for a server.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/listbackups/
 
 [Back to table of contents.](#top)
 
