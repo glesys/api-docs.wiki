@@ -400,6 +400,9 @@ Description: Create a new virtual server.
         If you use the word 'any' as an argument, instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you, both for ipv4 and for ipv6.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
+        The `users` argument is required when `platform` is set to `KVM`.
+        For any user supplied in the `users` argument a password and/or a public SSH key is required.
+        Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
 
 Example: 
 
