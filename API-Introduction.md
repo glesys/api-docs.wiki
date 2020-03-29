@@ -142,11 +142,8 @@ Some modules in the API can be accessed anonymously. No authentication needs to 
 
 These are:
 
-* livechat
 * changelog
 * api
-
-The `livechat` module can be used with both authentication and anonymously. The difference is only that the GleSYS support staff is able to verify that you have access to the account, if you are authenticated.
 
 The `changelog` and `api` modules are for information purposes, such as service problems and changelogs for the API. If authentication is supplied when calling these function, the authentication will be ignored, as it is not required.
 
@@ -251,52 +248,41 @@ You can choose both the input and output format of the request and output format
 
 
 #### Input
-You set the format of the data sent to the API by setting the `Content-Type` header in the request.
+You set the format of the data sent to the API by setting `Content-Type: application/json` or `Content-Type: application/x-www-form-urlencoded` in your request. `application/json` is the recommended format.
 
-We support two formats: `application/x-www-form-urlencoded` and `application/json`. Please note that data sent as `application/x-www-form-urlencoded` needs to be properly urlencoded and data sent as `application/json` needs to be a valid json-object.
+Please note that the request body needs to be a valid JSON object when using `application/json` and properly URL encoded data when using `application/x-www-form-urlencoded`.
 
-**Full example using urlencoded data:**
+**Full example using `application/json`:**
 
-    POST /server/details HTTP/1.1
-    Authorization: Basic ...
-    Content-Type: application/x-www-form-urlencoded
-    Host: api.glesys.com
-    Connection: close
-    User-Agent: SomeApiClient
-    Content-Length: 18
+    > POST /server/details HTTP/1.1
+    > Host: api.glesys.com
+    > Authorization: Basic ...
+    > Accept: application/json
+    > Content-Type: application/json
+    > Content-Length: 28
     
-    serverid=vz1234567
+    | {
+    | 	"serverid": "vz1234567"
+    | }
     
-**Full example using jsonencoded data:**
+**Full example using `application/x-www-form-urlencoded`:**
     
-    POST /server/details HTTP/1.1
-    Authorization: Basic ...
-    Content-Type: application/json
-    Host: api.glesys.com
-    Connection: close
-    User-Agent: SomeApiClient
-    Content-Length: 24
+    > POST /server/details HTTP/1.1
+    > Host: api.glesys.com
+    > Authorization: Basic ...
+    > Accept: application/json
+    > Content-Type: application/x-www-form-urlencoded
+    > Content-Length: 18
     
-    {"serverid":"vz1152749"}
+    | serverid=vz1234567
 
 
 #### Output
-You can also change the format of the output from the API. You do this by setting the format argument. This can be added to the URL both for GET and POST requests.
+You can also change the format of the output from the API. You do this by setting `Accept: application/json` or `Accept: application/xml`.
 
-If you want to list all servers on your account in JSON format you can do so by using the following URL.
+Due to legacy reasons `application/xml` will be used if the `Accept` header is omitted from the request.
 
-`https://CL12345:API-KEY@api.glesys.com/server/list/format/json`
-
-At this moment we have support for the following formats:
-`xml, rawxml, json, serialize, php`
-
-The format can also be set together with the other arguments in the POST data.
-
-We are open for suggestions so feel free to contact us if you think a format is missing.
-
-XML is the standard format, however, requests made with the content-type `application/json` will automatically return data in json format.
-
-
+We recommend setting `Accept: application/json` in all of your requests.
 ## Testing
 
 
