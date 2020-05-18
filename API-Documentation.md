@@ -404,7 +404,7 @@ Description: Create a new virtual server.
         The `users` argument is required when `platform` is set to `KVM`.
         For any user supplied in the `users` argument a password and/or a public SSH key is required.
         Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
-        To enable backup for KVM supply a schedule. 'daily' is currently the only supported frequency.
+        To enable backup for KVM supply a schedule. Supported frequencies are 'daily' and 'weekly'.
         Example: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
         
 
@@ -470,7 +470,7 @@ Description: Edit the configuration of a server.
         You can change such parameters as amount of cpu cores, memory, hdd and transfer.
         Most arguments are optional so you can change all, none or just a few of the parameters at a time.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
-        To edit backup for KVM supply a new or empty schedule. 'daily' is currently the only supported frequency.
+        To edit backup for KVM supply a new or empty schedule. Supported frequencies are 'daily' and 'weekly'.
         Update: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
         Delete: `{ "backupschedules": [] }`
 
