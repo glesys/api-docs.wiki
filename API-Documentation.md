@@ -29,6 +29,7 @@
 1. [mountiso](#servermountiso)
 1. [addiso](#serveraddiso)
 1. [estimatedcost](#serverestimatedcost)
+1. [previewcloudconfig](#serverpreviewcloudconfig)
 
 ## ip
 
@@ -395,7 +396,7 @@ Method: Only Https **POST**
 
 Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename*** , ***disksize*** , ***memorysize*** , ***cpucores***
 
-Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword*** , ***users*** , ***backupschedules***
+Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword*** , ***users*** , ***backupschedules*** , ***cloudconfig*** , ***cloudconfigparams***
 
 Description: Create a new virtual server.
         If you use the word 'any' as an argument, instead of an ip address, one will be choosen for you, automatically.
@@ -406,6 +407,9 @@ Description: Create a new virtual server.
         Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
         To enable backup for KVM supply a schedule. Supported frequencies are 'daily' and 'weekly'.
         Example: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
+        Supports passing of a cloud config template written in the mustache templating language via the 'cloudconfig' argument. The 'cloudconfigparams' and 'users' will be
+        available when rendering the template. To try out rendering you template, the server/previewcloudconfig endpoint can be used. Cloud config is only supported on the
+        KVM-platform.
         
 
 Example: 
@@ -761,6 +765,25 @@ Description: Estimate cost for a server, new or existing.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/estimatedcost/
+
+[Back to table of contents.](#top)
+
+<a name='serverpreviewcloudconfig'></a>
+### server/previewcloudconfig
+
+Url: `https://api.glesys.com/server/previewcloudconfig`
+
+Method: Only Https **POST**
+
+Required arguments: ***cloudconfig***
+
+Optional arguments: ***cloudconfigparams*** , ***users***
+
+Description: Preview a cloud config mustache template. A list of parameters to be used when rendering the template can be provided, along with a list of users in the same format as the server/create endpoint.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "cloudconfig=[data]" https://api.glesys.com/server/previewcloudconfig/
 
 [Back to table of contents.](#top)
 
