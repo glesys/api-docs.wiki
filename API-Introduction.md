@@ -22,7 +22,7 @@
     - [Wiztools RESTClient](#wiztools-restclient)
 
 ## Background and introduction
-The purpose of the GleSYS API (application programming interface) is to allow our customers to access their services and make changes from any script. We don't want our API to be a limited subset  of functions compared to our control panel. If you can do it on [customer.glesys.com](https://customer.glesys.com),
+The purpose of the GleSYS API (application programming interface) is to allow our customers to access their services and make changes from any script. We don't want our API to be a limited subset  of functions compared to our control panel. If you can do it on [cloud.glesys.com](https://cloud.glesys.com),
 you should be able to do it through api.glesys.com. We are not fully there yet but we are working hard on getting there.
 
 Please let us know if you find any bugs or if you have any suggestions on how we can improve our API or our Control Panel.
@@ -51,7 +51,7 @@ The three different types of contexts (as provided by the login with a temporary
 
 ### Permanent API key
 
-An API key is created for a cloud account and it's customer. You can create and mange your API keys in the the control panel [API keys page](https://cloud.glesys.com/#/api-access). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
+An API key is created for a cloud account and its customer. You can create and mange your API keys in the the control panel [API keys page](https://cloud.glesys.com/#/api-access). Each key has a list of hosts that are allowed to use the key. Only these hosts can use the key. You can supply an IP address, an IP range or a hostname for the host.
 
 _Examples:_
 
@@ -157,7 +157,7 @@ To stay backwards compatible we have migrated all our previous cloud account log
 ## API documentation
 The [documentation for all API functions](https://github.com/GleSYS/API/wiki/API-Documentation) is automatically generated and delivered by a call to the API. More information on how to access the documentation this way is available in the [Construction of API calls](#apicalls) section.
     
-If you feel that anything is missing or unclear in this documentation, please let us know by sending an email to <mailto:support@glesys.se>.
+If you feel that anything is missing or unclear in this documentation, please let us know by sending an email to [support@glesys.se](mailto:support@glesys.se).
 
 
 ### Introduction to GleSYS API
