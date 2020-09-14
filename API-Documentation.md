@@ -215,6 +215,16 @@
 1. [rename](#projectrename)
 1. [delete](#projectdelete)
 
+## objectstorage
+
+1. [instancedetails](#objectstorageinstancedetails)
+1. [listinstances](#objectstoragelistinstances)
+1. [createinstance](#objectstoragecreateinstance)
+1. [editinstance](#objectstorageeditinstance)
+1. [deleteinstance](#objectstoragedeleteinstance)
+1. [createcredential](#objectstoragecreatecredential)
+1. [deletecredential](#objectstoragedeletecredential)
+
 # server module
 
 _Manage servers in the GleSYS server platforms._
@@ -3552,6 +3562,154 @@ Description: Request to delete a project.
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/project/delete/
+
+[Back to table of contents.](#top)
+
+# objectstorage module
+
+_Manage your Object Storage Instances_
+
+## Authentication
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+## Functions
+
+<a name='objectstorageinstancedetails'></a>
+### objectstorage/instancedetails
+
+Url: `https://api.glesys.com/objectstorage/instancedetails`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***instanceid***
+
+Optional arguments: None
+
+Description: Get detailed information of an Object Storage Instance such as datacenter, descriptions and associated credentials.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/instancedetails/
+
+[Back to table of contents.](#top)
+
+<a name='objectstoragelistinstances'></a>
+### objectstorage/listinstances
+
+Url: `https://api.glesys.com/objectstorage/listinstances`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***projectkey***
+
+Optional arguments: None
+
+Description: Get a list of Object Storage Instances for a project
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "projectkey=[data]" https://api.glesys.com/objectstorage/listinstances/
+
+[Back to table of contents.](#top)
+
+<a name='objectstoragecreateinstance'></a>
+### objectstorage/createinstance
+
+Url: `https://api.glesys.com/objectstorage/createinstance`
+
+Method: Only Https **POST**
+
+Required arguments: ***projectkey*** , ***datacenter***
+
+Optional arguments: ***description***
+
+Description: Create a new Object Storage Instance. Your first credentials will be created automatically
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "projectkey=[data]" --data-urlencode "datacenter=[data]" https://api.glesys.com/objectstorage/createinstance/
+
+[Back to table of contents.](#top)
+
+<a name='objectstorageeditinstance'></a>
+### objectstorage/editinstance
+
+Url: `https://api.glesys.com/objectstorage/editinstance`
+
+Method: Only Https **POST**
+
+Required arguments: ***instanceid***
+
+Optional arguments: ***description***
+
+Description: Update the description of an Object Storage Instance.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/editinstance/
+
+[Back to table of contents.](#top)
+
+<a name='objectstoragedeleteinstance'></a>
+### objectstorage/deleteinstance
+
+Url: `https://api.glesys.com/objectstorage/deleteinstance`
+
+Method: Only Https **POST**
+
+Required arguments: ***instanceid***
+
+Optional arguments: None
+
+Description: Delete an Object Storage Instance together with credentials and all of your files. This change is final and cannot be undone. You will NOT be asked for confirmation.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/deleteinstance/
+
+[Back to table of contents.](#top)
+
+<a name='objectstoragecreatecredential'></a>
+### objectstorage/createcredential
+
+Url: `https://api.glesys.com/objectstorage/createcredential`
+
+Method: Only Https **POST**
+
+Required arguments: ***instanceid***
+
+Optional arguments: ***description***
+
+Description: Create credentials for an Object Storage Instance.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/createcredential/
+
+[Back to table of contents.](#top)
+
+<a name='objectstoragedeletecredential'></a>
+### objectstorage/deletecredential
+
+Url: `https://api.glesys.com/objectstorage/deletecredential`
+
+Method: Only Https **POST**
+
+Required arguments: ***credentialid*** , ***instanceid***
+
+Optional arguments: None
+
+Description: Delete credentials for an Object Storage Instance. This will not delete any associated files
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "credentialid=[data]" --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/deletecredential/
 
 [Back to table of contents.](#top)
 
