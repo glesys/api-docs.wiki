@@ -224,6 +224,7 @@
 1. [deleteinstance](#objectstoragedeleteinstance)
 1. [createcredential](#objectstoragecreatecredential)
 1. [deletecredential](#objectstoragedeletecredential)
+1. [estimatedcost](#objectstorageestimatedcost)
 
 # server module
 
@@ -3710,6 +3711,25 @@ Description: Delete credentials for an Object Storage Instance. This will not de
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "credentialid=[data]" --data-urlencode "instanceid=[data]" https://api.glesys.com/objectstorage/deletecredential/
+
+[Back to table of contents.](#top)
+
+<a name='objectstorageestimatedcost'></a>
+### objectstorage/estimatedcost
+
+Url: `https://api.glesys.com/objectstorage/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***instanceid*** , ***averageUsageInGib***
+
+Description: Get cost for new or existing Object Storage Instance.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/objectstorage/estimatedcost/
 
 [Back to table of contents.](#top)
 
