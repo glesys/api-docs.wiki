@@ -842,7 +842,7 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: ***used*** , ***serverid*** , ***ipversion*** , ***datacenter*** , ***platform***
+Optional arguments: ***used*** , ***ipversion*** , ***datacenter*** , ***platform***
 
 Description: List all ip addresses that are reserved
         on this account. This is both ip-addresses that are being used by
