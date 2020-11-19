@@ -3628,7 +3628,7 @@ Method: Only Https **POST**
 
 Required arguments: ***projectkey*** , ***datacenter***
 
-Optional arguments: ***description***
+Optional arguments: ***description*** , ***createinitialbucket***
 
 Description: Create a new Object Storage Instance. Your first credentials will be created automatically
 
