@@ -3448,7 +3448,7 @@ Required arguments: ***volumeid***
 
 Optional arguments: ***accesslist*** , ***planid*** , ***autopromotion***
 
-Description: Create a file storage
+Description: Edit a file storage
 
 Example: 
 
@@ -3467,7 +3467,7 @@ Required arguments: ***volumeid***
 
 Optional arguments: None
 
-Description: Edit a file storage.
+Description: Delete a file storage.
 
 Example: 
 
