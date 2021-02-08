@@ -78,4 +78,4 @@ If you don't want to use the `{{> users }}` partial you can still access the pro
 - cloud-config modules 👉 https://cloudinit.readthedocs.io/en/latest/topics/modules.html
 - Mustache templating 👉 https://mustache.github.io
 - `server/create` endpoint 👉 https://github.com/glesys/api/wiki/API-Documentation#servercreate
-- `server/serverpreviewcloudconfig ` endpoint 👉 https://github.com/glesys/api/wiki/API-Documentation#serverpreviewcloudconfig
+- `server/previewcloudconfig` endpoint 👉 https://github.com/glesys/api/wiki/API-Documentation#serverpreviewcloudconfig
