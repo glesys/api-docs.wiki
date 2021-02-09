@@ -27,7 +27,6 @@
 1. [costs](#servercosts)
 1. [listiso](#serverlistiso)
 1. [mountiso](#servermountiso)
-1. [addiso](#serveraddiso)
 1. [estimatedcost](#serverestimatedcost)
 1. [previewcloudconfig](#serverpreviewcloudconfig)
 
@@ -738,25 +737,6 @@ Description: Mount one of the isos listed in server/listiso on a virtual machine
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/mountiso/
-
-[Back to table of contents.](#top)
-
-<a name='serveraddiso'></a>
-### server/addiso
-
-Url: `https://api.glesys.com/server/addiso`
-
-Method: Only Https **POST**
-
-Required arguments: ***archiveusername*** , ***archivepassword*** , ***archivepath***
-
-Optional arguments: None
-
-Description: Add a iso for future usage with server/mountiso. Upload the iso to an GleSYS archive volume and provide the path to the iso together with the username and password to the archive volume.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "archiveusername=[data]" --data-urlencode "archivepassword=[data]" --data-urlencode "archivepath=[data]" https://api.glesys.com/server/addiso/
 
 [Back to table of contents.](#top)
 
