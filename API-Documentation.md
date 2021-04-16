@@ -154,8 +154,8 @@
 1. [listcertificate](#loadbalancerlistcertificate)
 1. [removecertificate](#loadbalancerremovecertificate)
 1. [errors](#loadbalancererrors)
-1. [addtoblacklist](#loadbalanceraddtoblacklist)
-1. [removefromblacklist](#loadbalancerremovefromblacklist)
+1. [addtoblocklist](#loadbalanceraddtoblocklist)
+1. [removefromblocklist](#loadbalancerremovefromblocklist)
 
 ## user
 
@@ -2717,10 +2717,10 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='loadbalanceraddtoblacklist'></a>
-### loadbalancer/addtoblacklist
+<a name='loadbalanceraddtoblocklist'></a>
+### loadbalancer/addtoblocklist
 
-Url: `https://api.glesys.com/loadbalancer/addtoblacklist`
+Url: `https://api.glesys.com/loadbalancer/addtoblocklist`
 
 Method: Only Https **POST**
 
@@ -2732,14 +2732,14 @@ Description: Blocks ip or prefix from access any url on the loadbalancer
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" https://api.glesys.com/loadbalancer/addtoblacklist/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" https://api.glesys.com/loadbalancer/addtoblocklist/
 
 [Back to table of contents.](#top)
 
-<a name='loadbalancerremovefromblacklist'></a>
-### loadbalancer/removefromblacklist
+<a name='loadbalancerremovefromblocklist'></a>
+### loadbalancer/removefromblocklist
 
-Url: `https://api.glesys.com/loadbalancer/removefromblacklist`
+Url: `https://api.glesys.com/loadbalancer/removefromblocklist`
 
 Method: Only Https **POST**
 
@@ -2747,11 +2747,11 @@ Required arguments: ***loadbalancerid*** , ***prefix***
 
 Optional arguments: None
 
-Description: Removed an ip or prefix from loadbalancer blacklist
+Description: Removed an ip or prefix from loadbalancer blocklist
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" https://api.glesys.com/loadbalancer/removefromblacklist/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "loadbalancerid=[data]" --data-urlencode "prefix=[data]" https://api.glesys.com/loadbalancer/removefromblocklist/
 
 [Back to table of contents.](#top)
 
