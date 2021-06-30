@@ -211,6 +211,7 @@
 
 ## project
 
+1. [edit](#projectedit)
 1. [rename](#projectrename)
 1. [delete](#projectdelete)
 
@@ -3507,6 +3508,25 @@ _Manage your projects._
 * anonymous: no
 
 ## Functions
+
+<a name='projectedit'></a>
+### project/edit
+
+Url: `https://api.glesys.com/project/edit`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***name*** , ***color***
+
+Description: Edit a project.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/project/edit/
+
+[Back to table of contents.](#top)
 
 <a name='projectrename'></a>
 ### project/rename
