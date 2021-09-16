@@ -89,7 +89,6 @@
 
 ## invoice
 
-1. [billingperiod](#invoicebillingperiod)
 1. [list](#invoicelist)
 1. [next](#invoicenext)
 1. [paybypaypal](#invoicepaybypaypal)
@@ -1756,27 +1755,6 @@ _List invoices and manage invoicing related settings._
 * anonymous: no
 
 ## Functions
-
-<a name='invoicebillingperiod'></a>
-### invoice/billingperiod
-
-Url: `https://api.glesys.com/invoice/billingperiod`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***account*** , ***interval***
-
-Description: Change the billing period of this account or another account on this customer.
-        You can choose between 1 or 3 months. Not all customers are allowed to change their billing period.
-        The limit mainly applies to new customers.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/invoice/billingperiod/
-
-[Back to table of contents.](#top)
 
 <a name='invoicelist'></a>
 ### invoice/list
