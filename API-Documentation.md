@@ -2356,9 +2356,7 @@ Required arguments: ***name*** , ***datacenter***
 Optional arguments: None
 
 Description: Creates a new loadbalancer with the
-    provided `name` in the specified `datacenter`. At least one of `ip` and
-    `ipv6` has to be present with a value other than `none` (default). Valid
-    values are IPv4/IPv6 addresses or `any` (to randomly assign a new IP).
+    provided `name` in the specified `datacenter`.
 
 Example: 
 
@@ -2495,7 +2493,7 @@ Required arguments: ***loadbalancerid*** , ***backendname***
 
 Optional arguments: ***mode*** , ***stickysession*** , ***connecttimeout*** , ***responsetimeout***
 
-Description: Edit a frontend on a loadbalancer.
+Description: Edit a backend on a loadbalancer.
 
 Example: 
 
