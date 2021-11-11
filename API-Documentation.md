@@ -9,6 +9,7 @@
 1. [backup](#serverbackup)
 1. [status](#serverstatus)
 1. [reboot](#serverreboot)
+1. [reset](#serverreset)
 1. [stop](#serverstop)
 1. [start](#serverstart)
 1. [create](#servercreate)
@@ -356,6 +357,25 @@ Description: Reboots a server. Does the same thing as server/stop with type set 
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/reboot/
+
+[Back to table of contents.](#top)
+
+<a name='serverreset'></a>
+### server/reset
+
+Url: `https://api.glesys.com/server/reset`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Resets a server. Comparable to reboot but forcefully shuts the server down and starts it up again, without breaking power to the server. Currently only supported for KVM servers.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "serverid=[data]" https://api.glesys.com/server/reset/
 
 [Back to table of contents.](#top)
 
