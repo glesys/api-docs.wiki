@@ -52,6 +52,7 @@
 1. [renew](#domainrenew)
 1. [setautorenew](#domainsetautorenew)
 1. [details](#domaindetails)
+1. [export](#domainexport)
 1. [available](#domainavailable)
 1. [pricelist](#domainpricelist)
 1. [edit](#domainedit)
@@ -1161,6 +1162,25 @@ Description: Gets detailed information about this domain. This is basically the 
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" https://api.glesys.com/domain/details/
+
+[Back to table of contents.](#top)
+
+<a name='domainexport'></a>
+### domain/export
+
+Url: `https://api.glesys.com/domain/export`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Fetch the zone file for a domain.
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "domainname=[data]" https://api.glesys.com/domain/export/
 
 [Back to table of contents.](#top)
 
