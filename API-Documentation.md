@@ -458,7 +458,7 @@ Method: Only Https **POST**
 
 Required arguments: ***backupid***
 
-Optional arguments: None
+Optional arguments: ***datacenter***
 
 Description: Create a server from backup. Currently only supported for KVM servers.
 
