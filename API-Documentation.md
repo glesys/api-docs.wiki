@@ -14,6 +14,7 @@
 1. [start](#serverstart)
 1. [create](#servercreate)
 1. [createfrombackup](#servercreatefrombackup)
+1. [createmanualbackup](#servercreatemanualbackup)
 1. [destroy](#serverdestroy)
 1. [edit](#serveredit)
 1. [clone](#serverclone)
@@ -465,6 +466,25 @@ Description: Create a server from backup. Currently only supported for KVM serve
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "backupid=[data]" https://api.glesys.com/server/createfrombackup/
+
+[Back to table of contents.](#top)
+
+<a name='servercreatemanualbackup'></a>
+### server/createmanualbackup
+
+Url: `https://api.glesys.com/server/createmanualbackup`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/createmanualbackup/
 
 [Back to table of contents.](#top)
 
