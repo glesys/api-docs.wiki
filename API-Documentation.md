@@ -15,6 +15,7 @@
 1. [create](#servercreate)
 1. [createfrombackup](#servercreatefrombackup)
 1. [createmanualbackup](#servercreatemanualbackup)
+1. [deletemanualbackup](#serverdeletemanualbackup)
 1. [destroy](#serverdestroy)
 1. [edit](#serveredit)
 1. [clone](#serverclone)
@@ -485,6 +486,25 @@ Description: TODO
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/createmanualbackup/
+
+[Back to table of contents.](#top)
+
+<a name='serverdeletemanualbackup'></a>
+### server/deletemanualbackup
+
+Url: `https://api.glesys.com/server/deletemanualbackup`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/server/deletemanualbackup/
 
 [Back to table of contents.](#top)
 
