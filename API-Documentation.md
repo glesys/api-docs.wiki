@@ -116,10 +116,7 @@
 
 ## paymentcard
 
-1. [list](#paymentcardlist)
-1. [delete](#paymentcarddelete)
 1. [add](#paymentcardadd)
-1. [payinvoices](#paymentcardpayinvoices)
 
 ## transaction
 
@@ -2110,44 +2107,6 @@ _Manage and use a users payment cards._
 
 ## Functions
 
-<a name='paymentcardlist'></a>
-### paymentcard/list
-
-Url: `https://api.glesys.com/paymentcard/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List paymentcards.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/paymentcard/list/
-
-[Back to table of contents.](#top)
-
-<a name='paymentcarddelete'></a>
-### paymentcard/delete
-
-Url: `https://api.glesys.com/paymentcard/delete`
-
-Method: Only Https **POST**
-
-Required arguments: ***paymentcardid***
-
-Optional arguments: None
-
-Description: Remove a paymentcard from GleSYS systems.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "paymentcardid=[data]" https://api.glesys.com/paymentcard/delete/
-
-[Back to table of contents.](#top)
-
 <a name='paymentcardadd'></a>
 ### paymentcard/add
 
@@ -2157,35 +2116,14 @@ Method: Only Https **POST**
 
 Required arguments: ***language***
 
-Optional arguments: ***description*** , ***customernumber***
+Optional arguments: ***cutomernumber***
 
-Description: Get an url that needs to be visited to add a new payment card.
+Description: Get an url that needs to be visited to add a new payment card for an organization.
     The language parameter determines the language of the website the url points to. Can be EN or SV.
-    Cards are tied to a specific card for autodebit purposes. The card will only be used to autodebit that customers
-    invoices, if autodebit is enabled.
 
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "language=[data]" https://api.glesys.com/paymentcard/add/
-
-[Back to table of contents.](#top)
-
-<a name='paymentcardpayinvoices'></a>
-### paymentcard/payinvoices
-
-Url: `https://api.glesys.com/paymentcard/payinvoices`
-
-Method: Only Https **POST**
-
-Required arguments: ***invoicenumbers*** , ***paymentcardid***
-
-Optional arguments: None
-
-Description: Pay one (or more) invoices with an payment card
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "invoicenumbers=[data]" --data-urlencode "paymentcardid=[data]" https://api.glesys.com/paymentcard/payinvoices/
 
 [Back to table of contents.](#top)
 
