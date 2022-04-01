@@ -118,13 +118,6 @@
 
 1. [add](#paymentcardadd)
 
-## transaction
-
-1. [list](#transactionlist)
-1. [cancel](#transactioncancel)
-1. [start](#transactionstart)
-1. [acknowledge](#transactionacknowledge)
-
 ## vpn
 
 1. [listusers](#vpnlistusers)
@@ -350,7 +343,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***transactionstarttime***
+Optional arguments: None
 
 Description: Reboots a server. Does the same thing as server/stop with type set to reboot.
 
@@ -388,7 +381,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***type*** , ***transactionstarttime***
+Optional arguments: ***type***
 
 Description: Shutdown, power off or reboot a server. Not all shutdown types are supported on all platforms.
 
@@ -2124,97 +2117,6 @@ Description: Get an url that needs to be visited to add a new payment card for a
 Example: 
 
     curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "language=[data]" https://api.glesys.com/paymentcard/add/
-
-[Back to table of contents.](#top)
-
-# transaction module
-
-_List and manage transactions that have been created by the API._
-
-## Authentication
-
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-## Functions
-
-<a name='transactionlist'></a>
-### transaction/list
-
-Url: `https://api.glesys.com/transaction/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List transactions for this account.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/transaction/list/
-
-[Back to table of contents.](#top)
-
-<a name='transactioncancel'></a>
-### transaction/cancel
-
-Url: `https://api.glesys.com/transaction/cancel`
-
-Method: Only Https **POST**
-
-Required arguments: ***transactionid***
-
-Optional arguments: None
-
-Description: Cancel a pending transaction.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "transactionid=[data]" https://api.glesys.com/transaction/cancel/
-
-[Back to table of contents.](#top)
-
-<a name='transactionstart'></a>
-### transaction/start
-
-Url: `https://api.glesys.com/transaction/start`
-
-Method: Only Https **POST**
-
-Required arguments: ***transactionid***
-
-Optional arguments: None
-
-Description: Start a pending transaction immediately.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "transactionid=[data]" https://api.glesys.com/transaction/start/
-
-[Back to table of contents.](#top)
-
-<a name='transactionacknowledge'></a>
-### transaction/acknowledge
-
-Url: `https://api.glesys.com/transaction/acknowledge`
-
-Method: Only Https **POST**
-
-Required arguments: ***transactionid***
-
-Optional arguments: None
-
-Description: Acknowledges the failed transaction, which will stop the alerts of it.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "transactionid=[data]" https://api.glesys.com/transaction/acknowledge/
 
 [Back to table of contents.](#top)
 
