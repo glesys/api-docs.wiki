@@ -163,6 +163,8 @@
 1. [listorganizations](#userlistorganizations)
 1. [searchdata](#usersearchdata)
 1. [signup](#usersignup)
+1. [supportchallenge](#usersupportchallenge)
+1. [initiatesupportchallenge](#userinitiatesupportchallenge)
 1. [confirm](#userconfirm)
 
 ## api
@@ -2880,6 +2882,44 @@ To proceed with a sign up you need to accept the Terms of Service and the Privac
 Example: 
 
     curl -X POST --data-urlencode "name=[data]" --data-urlencode "email=[data]" --data-urlencode "password=[data]" --data-urlencode "locale=[data]" --data-urlencode "useragent=[data]" --data-urlencode "termsofservice=[data]" https://api.glesys.com/user/signup/
+
+[Back to table of contents.](#top)
+
+<a name='usersupportchallenge'></a>
+### user/supportchallenge
+
+Url: `https://api.glesys.com/user/supportchallenge`
+
+Method: Only Https **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST  https://api.glesys.com/user/supportchallenge/
+
+[Back to table of contents.](#top)
+
+<a name='userinitiatesupportchallenge'></a>
+### user/initiatesupportchallenge
+
+Url: `https://api.glesys.com/user/initiatesupportchallenge`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+Example: 
+
+    curl -X POST  https://api.glesys.com/user/initiatesupportchallenge/
 
 [Back to table of contents.](#top)
 
