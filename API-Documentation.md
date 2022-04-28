@@ -1303,9 +1303,9 @@ Url: `https://api.glesys.com/domain/updaterecord`
 
 Method: Only Https **POST**
 
-Required arguments: ***recordid***, ***type***
+Required arguments: ***recordid***
 
-Optional arguments: ***ttl*** , ***host*** , ***data***
+Optional arguments: ***ttl*** , ***host*** , ***type*** , ***data***
 
 Description: Update a records dns information
 
