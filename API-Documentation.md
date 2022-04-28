@@ -2890,7 +2890,7 @@ Example:
 
 Url: `https://api.glesys.com/user/supportchallenge`
 
-Method: Only Https **GET**
+Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
