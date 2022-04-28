@@ -1311,7 +1311,7 @@ Description: Update a records dns information
 
 Example: 
 
-    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "recordid=[data]" https://api.glesys.com/domain/updaterecord/
+    curl -X POST --basic -u [API-USER]:[API-KEY] --data-urlencode "recordid=[data]" --data-urlencode "type=[data]" https://api.glesys.com/domain/updaterecord/
 
 [Back to table of contents.](#top)
 
