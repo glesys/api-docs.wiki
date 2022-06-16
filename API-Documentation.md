@@ -424,6 +424,8 @@ Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***temp
 Optional arguments: ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword*** , ***users*** , ***backupschedules*** , ***cloudconfig*** , ***cloudconfigparams***
 
 Description: Create a new virtual server.
+        While both id, tag or name for templates can be used as the `templatename` argument, it is recommended that you use id.
+        Available templates can be found via the `server/templates` endpoint.
         If you use the word 'any' as an argument, instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you, both for ipv4 and for ipv6.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
