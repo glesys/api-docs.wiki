@@ -1405,7 +1405,7 @@ Required arguments: ***domainname*** , ***ns1*** , ***ns2***
 
 Optional arguments: ***ns3*** , ***ns4***
 
-Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain.
+Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain. Glue records currently only supported at .nu and .se.
 
 Example: 
 
