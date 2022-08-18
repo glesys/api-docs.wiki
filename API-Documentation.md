@@ -671,6 +671,7 @@ Required arguments: ***serverid*** , ***rootpassword***
 Optional arguments: None
 
 Description: Reset the root-password of a OpenVZ-server to a password of your choice.
+        The password needs to be at least 8 characters.
 
 Example: 
 
