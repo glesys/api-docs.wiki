@@ -81,7 +81,6 @@
 ## email
 
 1. [overview](#emailoverview)
-1. [globalquota](#emailglobalquota)
 1. [list](#emaillist)
 1. [editaccount](#emaileditaccount)
 1. [delete](#emaildelete)
@@ -1641,25 +1640,6 @@ Example:
 
 [Back to table of contents.](#top)
 
-<a name='emailglobalquota'></a>
-### email/globalquota
-
-Url: `https://api.glesys.com/email/globalquota`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***globalquota***
-
-Description: Enables the user to set and get the global quota. The global quota is the total amount of space that is allowed to be allocated to email accounts. The globalquota argument should be in MB.
-
-Example: 
-
-    curl -X POST --basic -u [API-USER]:[API-KEY] https://api.glesys.com/email/globalquota/
-
-[Back to table of contents.](#top)
-
 <a name='emaillist'></a>
 ### email/list
 
@@ -1675,6 +1655,7 @@ Description: Gets a list of all accounts and aliases of a domain with full detai
         possible to filter the results by setting the optional filter parameter to an existing alias or account. Example:
         user@example.com.
         Please note that if you are getting the list using HTTP GET, you need to escape the @ in the filter (@ == %40).
+        DEPRECATION: The 'quota' field is deprecated and has been replaced with 'quotaingib'.
 
 Example: 
 
@@ -1691,10 +1672,11 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondmessage*** , ***quota*** , ***rejectspam***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
 
 Description: Edit an email account and change things like quota, password, autoresponse and antispam level.
-    Allowed values for antispam is 0-5. Quota is in MB. Set rejectspam to completely reject spam instead of just marking it as spam(defaults to false).
+        Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam(defaults to false).
+        DEPRECATION: The 'quota' parameter is deprecated and has been replaced with 'quotaingib'.
 
 Example: 
 
@@ -1730,9 +1712,10 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount*** , ***password***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quota*** , ***rejectspam***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
 
 Description: Create an email account. Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam (defaults to false).
+        DEPRECATION: The 'quota' parameter is deprecated and has been replaced with 'quotaingib'.
 
 Example: 
 
@@ -1752,6 +1735,7 @@ Required arguments: ***emailaccount***
 Optional arguments: None
 
 Description: Gets quota information about an account. How much is being used and how much is available.
+        DEPRECATION: The 'quota' and 'used' fields are deprecated and have been replaced with 'quotaingib' and 'usedquotainmib'
 
 Example: 
 
