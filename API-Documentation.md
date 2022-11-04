@@ -236,7 +236,7 @@ Description: Create an copy (clone) of another server.
         the cloning is done. This has to be done manually. The ip-adresses
         are not moved from the original servers. The clone will not have any
         ip-address so if one is needed it should be added by the ip/add-function.
-        Cloning is only supported on the OpenVZ- and VmWare-platforms.
+        Cloning is only supported on the VMware platform.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
 
 ### server/limits
