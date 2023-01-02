@@ -1096,7 +1096,7 @@ Url: `https://api.glesys.com/invoice/paybypaypal`
 
 Method: Only Https **POST**
 
-Required arguments: ***invoicenumbers***
+Required arguments: ***invoiceids***
 
 Optional arguments: None
 
@@ -1150,7 +1150,8 @@ Required arguments: None
 
 Optional arguments: ***name*** , ***address*** , ***zipcode*** , ***city*** , ***nationalidnumber*** , ***invoicereference*** , ***phonenumber*** , ***email*** , ***invoiceaddress*** , ***invoicezipcode*** , ***invoicecity*** , ***separateinvoiceaddress*** , ***vatnumber*** , ***paymentmethod***
 
-Description: Change settings for an organization.
+Description: Change settings for an organization. NOTE! The
+        field canpayinvoicesmanuallyusingpaypal is deprecated and can be removed without notice.
 
 ### customer/listcollaborators
 
