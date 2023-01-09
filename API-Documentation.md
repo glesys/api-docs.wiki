@@ -501,17 +501,16 @@ Method: Only Https **POST**
 
 Required arguments: ***ipaddress***
 
-Optional arguments: ***serverid*** , ***loadbalancerid***
+Optional arguments: ***serverid***
 
-Description: Add an ip-adress to an server or loadbalancer.
+Description: Add an ip-adress to an server.
         The ip has to be free, but reserved on this account. You are able to list
         ip-adresses with ip/listown and reserve on this account by using ip/take.
         To find free ips you can use ip/listfree. When adding an ip to
         a VMware server you have to configure the server yourself, unless the
         ip was added during the creation of the server (server/create). You
         can get detailed information such as gateway and netmask using the
-        ip/details-function. You must specify one of serverid or loadbalancerid but
-        not both
+        ip/details-function.
 
 ### ip/remove
 
