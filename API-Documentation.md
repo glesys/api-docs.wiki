@@ -971,9 +971,9 @@ Method: Only Https **POST**
 
 Required arguments: ***emailaccount***
 
-Optional arguments: ***antispamlevel*** , ***antivirus*** , ***password*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
 
-Description: Edit an email account and change things like quota, password, autoresponse and antispam level.
+Description: Edit an email account and change things like quota, autoresponse and antispam level.
         Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam(defaults to false).
         DEPRECATION: The 'quota' parameter is deprecated and has been replaced with 'quotaingib'.
 
@@ -995,7 +995,7 @@ Url: `https://api.glesys.com/email/createaccount`
 
 Method: Only Https **POST**
 
-Required arguments: ***emailaccount*** , ***password***
+Required arguments: ***emailaccount***
 
 Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
 
@@ -1050,6 +1050,18 @@ Required arguments: None
 Optional arguments: None
 
 Description: Get email related costs and pricelists.
+
+### email/resetpassword
+
+Url: `https://api.glesys.com/email/resetpassword`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailaccount***
+
+Optional arguments: None
+
+Description: Reset password for an email account.
 
 ## Invoice module
 
