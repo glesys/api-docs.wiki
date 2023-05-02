@@ -1843,7 +1843,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Service information. This is also available on status.glesys.com.
+Description: Deprecated. Please use https://status.glesys.com/api/v2/summary.json instead.
 
 ### api/listfunctions
 
