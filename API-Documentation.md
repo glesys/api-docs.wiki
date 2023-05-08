@@ -794,18 +794,6 @@ Optional arguments: ***ns3*** , ***ns4***
 
 Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain. Glue records currently only supported at .nu and .se.
 
-### domain/legacywebhosting
-
-Url: `https://api.glesys.com/domain/legacywebhosting`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List domains on the account that have been migrated from web hosting accounts.
-
 ## Archive module
 
 _Manage archive volumes. Get information about archive volumes and create or edit volumes._
