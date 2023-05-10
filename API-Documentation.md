@@ -432,7 +432,7 @@ Required arguments: ***ipversion*** , ***datacenter*** , ***platform***
 Optional arguments: None
 
 Description: Get a list of all ip adresses that are
-        available and not used on any account or server.
+        available and not used on any project or server.
 
 ### ip/listown
 
@@ -445,8 +445,8 @@ Required arguments: None
 Optional arguments: ***used*** , ***ipversion*** , ***datacenter*** , ***platform***
 
 Description: List all ip addresses that are reserved
-        on this account. This is both ip-addresses that are being used by
-        servers and those that are free, on this account. You are able to filter
+        on this project. This is both ip-addresses that are being used by
+        servers and those that are free, on this project. You are able to filter
         the results using the optional arguments.
 
 ### ip/details
@@ -473,9 +473,9 @@ Required arguments: ***ipaddress***
 
 Optional arguments: None
 
-Description: Take an free ip and add it to this account.
+Description: Take an free ip and add it to this project.
         You can list free ips with the function ip/listfree. Once you have
-        reserved an free ip on this account you can add it to a server with
+        reserved an free ip on this project you can add it to a server with
         the ip/add function.
 
 ### ip/release
@@ -504,8 +504,8 @@ Required arguments: ***ipaddress***
 Optional arguments: ***serverid***
 
 Description: Add an ip-adress to an server.
-        The ip has to be free, but reserved on this account. You are able to list
-        ip-adresses with ip/listown and reserve on this account by using ip/take.
+        The ip has to be free, but reserved on this project. You are able to list
+        ip-adresses with ip/listown and reserve on this project by using ip/take.
         To find free ips you can use ip/listfree. When adding an ip to
         a VMware server you have to configure the server yourself, unless the
         ip was added during the creation of the server (server/create). You
@@ -524,9 +524,9 @@ Optional arguments: ***release***
 
 Description: Remove an ip from a server. This does not
         release it back to GleSYS pool of free ips. It just removes it from
-        the server and keeps it on the account so that you can use it for
+        the server and keeps it on the project so that you can use it for
         other servers or the same server at a later time. If you want to
-        remove the ip from this account entirely, use the function ip/release.
+        remove the ip from this project entirely, use the function ip/release.
 
 ### ip/setptr
 
