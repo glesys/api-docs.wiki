@@ -142,14 +142,14 @@ Description: Create a new virtual server.
         If you use the word 'any' as an argument, instead of an ip address, one will be choosen for you, automatically.
         If you dont supply the ip argument, one will be choosen for you, both for ipv4 and for ipv6.
         If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
-        The `users` argument is required when `platform` is set to `KVM`.
-        For any user supplied in the `users` argument a password and/or a public SSH key is required.
-        Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
         To enable backup for KVM supply a schedule. Supported frequencies are 'daily' and 'weekly'.
         Example: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
         Supports passing of a cloud config template written in the mustache templating language via the 'cloudconfig' argument. The 'cloudconfigparams' and 'users' will be
         available when rendering the template. To try out rendering you template, the server/previewcloudconfig endpoint can be used. Cloud config is only supported on the
-        KVM-platform.
+        KVM platform.
+        The `users` argument is required when `platform` is set to `KVM` and no custom cloud config is passed. For VMware the `users` argument is required for cloud config based templates.
+        For any user supplied in the `users` argument a password and/or a public SSH key is required.
+        Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
         
 
 ### server/createfrombackup
