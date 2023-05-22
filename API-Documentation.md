@@ -794,6 +794,18 @@ Optional arguments: ***ns3*** , ***ns4***
 
 Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain. Glue records currently only supported at .nu and .se.
 
+### domain/generateauthcode
+
+Url: `https://api.glesys.com/domain/generateauthcode`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Generate auth-code for a domain.
+
 ## Archive module
 
 _Manage archive volumes. Get information about archive volumes and create or edit volumes._
