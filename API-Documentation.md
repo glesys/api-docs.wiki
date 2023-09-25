@@ -808,11 +808,116 @@ Description: Generate auth-code for a domain.
 
 ## Archive module
 
-__
+_Manage archive volumes. Get information about archive volumes and create or edit volumes._
 
 *Authentication:*
 
-Not required. 
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### archive/details
+
+Url: `https://api.glesys.com/archive/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***username***
+
+Optional arguments: None
+
+Description: Get detailed information about an archive volume.
+
+### archive/delete
+
+Url: `https://api.glesys.com/archive/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***username***
+
+Optional arguments: None
+
+Description: Delete a archive volume. All files on the volume are permanently destroyed.
+
+### archive/list
+
+Url: `https://api.glesys.com/archive/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists all active disks on this account.
+
+### archive/create
+
+Url: `https://api.glesys.com/archive/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***password*** , ***size***
+
+Optional arguments: None
+
+Description: Create a new backup volume. Size is in gigabytes.
+
+### archive/changepassword
+
+Url: `https://api.glesys.com/archive/changepassword`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***password***
+
+Optional arguments: None
+
+Description: Change the password for an archive user.
+
+### archive/resize
+
+Url: `https://api.glesys.com/archive/resize`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***size***
+
+Optional arguments: None
+
+Description: Resize an archive volume. It is only
+        possible to upgrade the size of the disk. Downgrading is currently
+        not supported. If you need to downgrade, please create a new volume
+        and transfer all data to the new volume. Then delete the old volume.
+
+### archive/changedescription
+
+Url: `https://api.glesys.com/archive/changedescription`
+
+Method: Only Https **POST**
+
+Required arguments: ***username*** , ***description***
+
+Optional arguments: None
+
+Description: Change the description of an archive.
+
+### archive/allowedarguments
+
+Url: `https://api.glesys.com/archive/allowedarguments`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists the allowed arguments for some
+        of the functions in this module such as archivesize.
 
 ## Email module
 
