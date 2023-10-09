@@ -1686,10 +1686,10 @@ Optional arguments: ***otp***
 
 Description: This function is used to login with an username and password.
     If twofactor authentication is enabled, an authentication token is required.
-You will be provided with an temporary api-key that can be used together with any of the accounts that is listed in the account.
-One of these accounts and the api-key can be used as authentication for subsequent api requests.
-Script that needs to use the api should generally not use this. Using non-temporary api-keys created through the Control Panel
-is far better for that usecase as they don't require you to share your password and OTP-devices and can be limited to accept
+You will be provided with an temporary API key that can be used together with any of the organizations or projects that the user has access to.
+One of these project keys or organization numbers and the API key can be used as authentication for subsequent API requests.
+Script that needs to use the API should generally not use this. Using non-temporary API keys created through GleSYS Cloud
+is far better for that use case as they don't require you to share your password and OTP-devices and can be limited to accept
 connections from just a few ip adresses and can limit which functions they can be used with.
 
 ### user/logout
