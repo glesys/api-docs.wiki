@@ -62,6 +62,21 @@ Optional arguments: None
 
 Description: Enable or disable backup for a server. Currently only supported for VMWare servers.
 
+### server/estimatedbackupcost
+
+Url: `https://api.glesys.com/server/estimatedbackupcost`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid***
+
+Optional arguments: ***enabled***
+
+Description: Estimate backup cost for existing servers. Currently only supported
+        for VMWare servers. The `current` object in the response contains the current backup cost for the server. The
+        `estimated` object in the response contains the estimated backup cost for the server including overrides. The
+        `diff` object in the response contains the difference between the `estimated` and `current` object.
+
 ### server/status
 
 Url: `https://api.glesys.com/server/status`
