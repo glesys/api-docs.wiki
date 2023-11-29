@@ -2310,3 +2310,97 @@ Optional arguments: ***instanceid*** , ***averageUsageInGib***
 
 Description: Get cost for new or existing Object Storage Instance.
 
+## Serverdisk module
+
+_missing_
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### serverdisk/create
+
+Url: `https://api.glesys.com/serverdisk/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid*** , ***name*** , ***sizeingib***
+
+Optional arguments: None
+
+Description: Create a new disk for a server.
+
+### serverdisk/reconfigure
+
+Url: `https://api.glesys.com/serverdisk/reconfigure`
+
+Method: Only Https **POST**
+
+Required arguments: ***id*** , ***sizeingib***
+
+Optional arguments: None
+
+Description: Reconfigure a disk. Currently only supports reconfiguring the size of the
+        disk. The new size cannot be lower or equal to the current size.
+
+### serverdisk/updatename
+
+Url: `https://api.glesys.com/serverdisk/updatename`
+
+Method: Only Https **POST**
+
+Required arguments: ***id*** , ***name***
+
+Optional arguments: None
+
+Description: Update the name for a disk.
+
+### serverdisk/delete
+
+Url: `https://api.glesys.com/serverdisk/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Delete a disk. This change is final and cannot be undone.
+
+### serverdisk/limits
+
+Url: `https://api.glesys.com/serverdisk/limits`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***serverid***
+
+Optional arguments: None
+
+Description: Show disk limits for a server. This includes the number of additional disks
+        allowed per server as well as the minimum and maximum size per disk. Note that the minimum and maximum size
+        allowed might vary depending on which data center the server belongs to.
+
+### serverdisk/estimatedcost
+
+Url: `https://api.glesys.com/serverdisk/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: ***serverid***
+
+Optional arguments: ***additionaldiskingibdelta***
+
+Description: Estimate additional disk cost for a server. The
+        `additionaldiskingibdelta` parameter can be used to calculate an estimate with an increased or decreased
+        amount of addtitional disk space. For example, setting this parameter to 10 for a server with 20 GiB in
+        additional disk space will result in an estimated cost for 30 GiB in addtional disk space. The `current` object
+        in the response contains the current additional disk cost for the server. The `estimated` object in the response
+        contains the estimated additional disk cost for the server including overrides. The `diff` object in the response
+        contains the difference between the `estimated` and `current` object.
+
