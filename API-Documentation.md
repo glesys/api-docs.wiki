@@ -2312,7 +2312,7 @@ Description: Get cost for new or existing Object Storage Instance.
 
 ## Serverdisk module
 
-_missing_
+_Manage additional disks for your servers. Currently only supported for the VMware platform._
 
 *Authentication:*
 
