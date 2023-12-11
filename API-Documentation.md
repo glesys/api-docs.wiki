@@ -1966,7 +1966,7 @@ Method: Only Https **POST**
 
 Required arguments: ***networkadapterid***
 
-Optional arguments: ***bandwidth*** , ***networkid***
+Optional arguments: ***bandwidth*** , ***networkid*** , ***name***
 
 Description: Edit a network adapter.
 
