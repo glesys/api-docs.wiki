@@ -1982,6 +1982,43 @@ Optional arguments: None
 
 Description: Delete a network adapter.
 
+## Networkcircuit module
+
+_View information about your network circuits._
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### networkcircuit/details
+
+Url: `https://api.glesys.com/networkcircuit/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***networkcircuitid***
+
+Optional arguments: None
+
+Description: Show information of a specific network circuit, including a verbose view of the billing.
+
+### networkcircuit/list
+
+Url: `https://api.glesys.com/networkcircuit/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of all network circuits in this project.
+
 ## Network module
 
 _Set up and manage Networks._
