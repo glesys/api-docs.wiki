@@ -1942,7 +1942,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***bandwidth*** , ***adaptertype*** , ***networkid***
+Optional arguments: ***bandwidth*** , ***adaptertype*** , ***networkid*** , ***name***
 
 Description: Create a network adapter.
 
