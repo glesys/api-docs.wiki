@@ -62,7 +62,7 @@ The cloud-config above tells the GleSYS API to run it through a Mustache templat
 
 This will create a server run the command `echo 'Hello Martin!'` on first boot as well as create a user named `mbagge`.
 
-You can preview the compiled cloud-config file using the [`server/previewcloudconfig`](https://github.com/glesys/api/wiki/API-Documentation#serverpreviewcloudconfig) endpoint.
+You can preview the compiled cloud-config file using the [`server/previewcloudconfig`](https://github.com/glesys/api-doc/wiki/API-Documentation#serverpreviewcloudconfig) endpoint.
 
 **A note on `users`**
 
