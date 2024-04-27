@@ -77,5 +77,5 @@ If you don't want to use the `{{> users }}` partial you can still access the pro
 - cloud-config 👉 https://cloudinit.readthedocs.io/en/latest/topics/format.html#cloud-config-data
 - cloud-config modules 👉 https://cloudinit.readthedocs.io/en/latest/topics/modules.html
 - Mustache templating 👉 https://mustache.github.io
-- `server/create` endpoint 👉 https://github.com/glesys/api/wiki/API-Documentation#servercreate
-- `server/previewcloudconfig` endpoint 👉 https://github.com/glesys/api/wiki/API-Documentation#serverpreviewcloudconfig
+- `server/create` endpoint 👉 https://github.com/glesys/api-docs/wiki/API-Documentation#servercreate
+- `server/previewcloudconfig` endpoint 👉 https://github.com/glesys/api-docs/wiki/API-Documentation#serverpreviewcloudconfig
