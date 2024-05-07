@@ -1128,31 +1128,6 @@ Optional arguments: None
 
 Description: Pay one (or more) invoices with paypal
 
-## Colocationrack module
-
-_missing_
-
-*Authentication:*
-
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-### colocationrack/list
-
-Url: `https://api.glesys.com/colocationrack/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: TODO
-
 ## Country module
 
 _Information about available country data._
