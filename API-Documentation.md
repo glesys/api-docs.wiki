@@ -425,11 +425,147 @@ Description: Preview a cloud config mustache template. A list of parameters to b
 
 ## Ip module
 
-__
+_Functions for managing IP adresses, and their PTR records._
 
 *Authentication:*
 
-Not required. 
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### ip/listfree
+
+Url: `https://api.glesys.com/ip/listfree`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***ipversion*** , ***datacenter*** , ***platform***
+
+Optional arguments: None
+
+Description: Get a list of all ip adresses that are
+        available and not used on any project or server.
+
+### ip/listown
+
+Url: `https://api.glesys.com/ip/listown`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: ***used*** , ***ipversion*** , ***datacenter*** , ***platform***
+
+Description: List all ip addresses that are reserved
+        on this project. This is both ip-addresses that are being used by
+        servers and those that are free, on this project. You are able to filter
+        the results using the optional arguments.
+
+### ip/details
+
+Url: `https://api.glesys.com/ip/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: None
+
+Description: Get detailed information about an
+        ip-address such as gateway and netmask. This information is not
+        available, or needed, on all platforms.
+
+### ip/take
+
+Url: `https://api.glesys.com/ip/take`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: None
+
+Description: Take an free ip and add it to this project.
+        You can list free ips with the function ip/listfree. Once you have
+        reserved an free ip on this project you can add it to a server with
+        the ip/add function.
+
+### ip/release
+
+Url: `https://api.glesys.com/ip/release`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: None
+
+Description: Return an unused ip-address to the pool
+        of free ips. This ip cannot be allocated to an server.
+        If it is, you have to remove it first with the ip/remove
+        function before you can release it with ip/release.
+
+### ip/add
+
+Url: `https://api.glesys.com/ip/add`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: ***serverid***
+
+Description: Add an ip-adress to an server.
+        The ip has to be free, but reserved on this project. You are able to list
+        ip-adresses with ip/listown and reserve on this project by using ip/take.
+        To find free ips you can use ip/listfree. When adding an ip to
+        a VMware server you have to configure the server yourself, unless the
+        ip was added during the creation of the server (server/create). You
+        can get detailed information such as gateway and netmask using the
+        ip/details-function.
+
+### ip/remove
+
+Url: `https://api.glesys.com/ip/remove`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: ***release***
+
+Description: Remove an ip from a server. This does not
+        release it back to GleSYS pool of free ips. It just removes it from
+        the server and keeps it on the project so that you can use it for
+        other servers or the same server at a later time. If you want to
+        remove the ip from this project entirely, use the function ip/release.
+
+### ip/setptr
+
+Url: `https://api.glesys.com/ip/setptr`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress*** , ***data***
+
+Optional arguments: None
+
+Description: Sets PTR data for an IP. Use ip/listown or ip/details to get current PTR data
+
+### ip/resetptr
+
+Url: `https://api.glesys.com/ip/resetptr`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipaddress***
+
+Optional arguments: None
+
+Description: Resets PTR to default value
 
 ## Domain module
 
@@ -800,11 +936,147 @@ Description: Lists the allowed arguments for some
 
 ## Email module
 
-__
+_Functions for managing email account and email aliases on domains._
 
 *Authentication:*
 
-Not required. 
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### email/overview
+
+Url: `https://api.glesys.com/email/overview`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: ***filter*** , ***page***
+
+Description: Returns an overview of all domains and the number of email accounts and aliases. The
+        results can be paginated by passing the `page` parameter and the relevant pagination information will be available in the
+        `meta` property of the response object. The results can be filtered using the `filter` parameter.
+    
+
+### email/list
+
+Url: `https://api.glesys.com/email/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: ***filter***
+
+Description: Gets a list of all accounts and aliases of a domain with full details. It is also
+        possible to filter the results by setting the optional filter parameter to an existing alias or account. Example:
+        user@example.com.
+        Please note that if you are getting the list using HTTP GET, you need to escape the @ in the filter (@ == %40).
+        DEPRECATION: The 'quota' field is deprecated and has been replaced with 'quotaingib'.
+
+### email/editaccount
+
+Url: `https://api.glesys.com/email/editaccount`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailaccount***
+
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
+
+Description: Edit an email account and change things like quota, autoresponse and antispam level.
+        Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam(defaults to false).
+        DEPRECATION: The 'quota' parameter is deprecated and has been replaced with 'quotaingib'.
+
+### email/delete
+
+Url: `https://api.glesys.com/email/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***email***
+
+Optional arguments: None
+
+Description: Delete an email-account or alias.
+
+### email/createaccount
+
+Url: `https://api.glesys.com/email/createaccount`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailaccount***
+
+Optional arguments: ***antispamlevel*** , ***antivirus*** , ***autorespond*** , ***autorespondmessage*** , ***quotaingib*** , ***rejectspam***
+
+Description: Create an email account. Allowed values for antispam is 0-5. Set rejectspam to completely reject spam instead of just marking it as spam (defaults to false).
+        DEPRECATION: The 'quota' parameter is deprecated and has been replaced with 'quotaingib'.
+
+### email/quota
+
+Url: `https://api.glesys.com/email/quota`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***emailaccount***
+
+Optional arguments: None
+
+Description: Gets quota information about an account. How much is being used and how much is available.
+        DEPRECATION: The 'quota' and 'used' fields are deprecated and have been replaced with 'quotaingib' and 'usedquotainmib'
+
+### email/createalias
+
+Url: `https://api.glesys.com/email/createalias`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailalias*** , ***goto***
+
+Optional arguments: None
+
+Description: Create an email alias.
+
+### email/editalias
+
+Url: `https://api.glesys.com/email/editalias`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailalias*** , ***goto***
+
+Optional arguments: None
+
+Description: Edit an email alias.
+
+### email/costs
+
+Url: `https://api.glesys.com/email/costs`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get email related costs and pricelists.
+
+### email/resetpassword
+
+Url: `https://api.glesys.com/email/resetpassword`
+
+Method: Only Https **POST**
+
+Required arguments: ***emailaccount***
+
+Optional arguments: None
+
+Description: Reset password for an email account.
 
 ## Invoice module
 
