@@ -567,6 +567,18 @@ Optional arguments: None
 
 Description: Resets PTR to default value
 
+### ip/estimatedcost
+
+Url: `https://api.glesys.com/ip/estimatedcost`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Estimate IP address costs for a project.
+
 ## Domain module
 
 _Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
