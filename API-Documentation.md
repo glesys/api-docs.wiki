@@ -2453,3 +2453,136 @@ Description: Estimate additional disk cost for a server. The
         contains the estimated additional disk cost for the server including overrides. The `diff` object in the response
         contains the difference between the `estimated` and `current` object.
 
+## Privatenetwork module
+
+_Manage your private networks_
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### privatenetwork/details
+
+Url: `https://api.glesys.com/privatenetwork/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***privatenetworkid***
+
+Optional arguments: None
+
+Description: Get detailed information of a private network.
+
+### privatenetwork/list
+
+Url: `https://api.glesys.com/privatenetwork/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of private networks for a project
+
+### privatenetwork/create
+
+Url: `https://api.glesys.com/privatenetwork/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***name***
+
+Optional arguments: None
+
+Description: Create a new private network.
+
+### privatenetwork/edit
+
+Url: `https://api.glesys.com/privatenetwork/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***privatenetworkid***
+
+Optional arguments: ***name***
+
+Description: Update the name of a private network.
+
+### privatenetwork/delete
+
+Url: `https://api.glesys.com/privatenetwork/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***privatenetworkid***
+
+Optional arguments: None
+
+Description: Delete a private network.
+
+### privatenetwork/listsegments
+
+Url: `https://api.glesys.com/privatenetwork/listsegments`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***privatenetworkid***
+
+Optional arguments: None
+
+Description: Get a list of network segments for a private network
+
+### privatenetwork/createsegment
+
+Url: `https://api.glesys.com/privatenetwork/createsegment`
+
+Method: Only Https **POST**
+
+Required arguments: ***ipv4subnet*** , ***name*** , ***privatenetworkid*** , ***platform*** , ***datacenter***
+
+Optional arguments: None
+
+Description: Create a new network segment.
+
+### privatenetwork/editsegment
+
+Url: `https://api.glesys.com/privatenetwork/editsegment`
+
+Method: Only Https **POST**
+
+Required arguments: ***id*** , ***name***
+
+Optional arguments: None
+
+Description: Update the name of a network segment.
+
+### privatenetwork/deletesegment
+
+Url: `https://api.glesys.com/privatenetwork/deletesegment`
+
+Method: Only Https **POST**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Delete a network segment.
+
+### privatenetwork/estimatedcost
+
+Url: `https://api.glesys.com/privatenetwork/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***privatenetworkid***
+
+Description: Get cost for new or existing private network.
+
