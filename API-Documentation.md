@@ -2443,7 +2443,7 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***additionaldiskingibdelta***
+Optional arguments: ***additionaldiskingibdelta*** , ***additionalgolddiskingibdelta*** , ***additionalsilverdiskingibdelta***
 
 Description: Estimate additional disk cost for a server. The
         `additionaldiskingibdelta` parameter can be used to calculate an estimate with an increased or decreased
