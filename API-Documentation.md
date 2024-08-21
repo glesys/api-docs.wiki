@@ -581,15 +581,7 @@ Description: Estimate IP address costs for a project.
 
 ## Domain module
 
-__
-
-*Authentication:*
-
-Not required. 
-
-## Archive module
-
-_Manage archive volumes. Get information about archive volumes and create or edit volumes._
+_Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
 
 *Authentication:*
 
@@ -600,33 +592,9 @@ _Manage archive volumes. Get information about archive volumes and create or edi
     * customernumber: no
 * anonymous: no
 
-### archive/details
+### domain/list
 
-Url: `https://api.glesys.com/archive/details`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***username***
-
-Optional arguments: None
-
-Description: Get detailed information about an archive volume.
-
-### archive/delete
-
-Url: `https://api.glesys.com/archive/delete`
-
-Method: Only Https **POST**
-
-Required arguments: ***username***
-
-Optional arguments: None
-
-Description: Delete a archive volume. All files on the volume are permanently destroyed.
-
-### archive/list
-
-Url: `https://api.glesys.com/archive/list`
+Url: `https://api.glesys.com/domain/list`
 
 Method: Both Https **POST** and **GET**
 
@@ -634,62 +602,203 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Lists all active disks on this account.
+Description: Get a list of all domains on this account. The glesysnameserver-item in the returned
+        data shows if this domain actually uses glesys nameservers or not. It looks in the domains NS-records for .namesystem.se
 
-### archive/create
+### domain/add
 
-Url: `https://api.glesys.com/archive/create`
-
-Method: Only Https **POST**
-
-Required arguments: ***username*** , ***password*** , ***size***
-
-Optional arguments: None
-
-Description: Create a new backup volume. Size is in gigabytes.
-
-### archive/changepassword
-
-Url: `https://api.glesys.com/archive/changepassword`
+Url: `https://api.glesys.com/domain/add`
 
 Method: Only Https **POST**
 
-Required arguments: ***username*** , ***password***
+Required arguments: ***domainname***
 
-Optional arguments: None
+Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum*** , ***createrecords***
 
-Description: Change the password for an archive user.
+Description: Add a domain to our dns-system. Some default records will be created on the domain.
+        If the optional argument create_records is set to 0, only NS and SOA records will be created by default.
 
-### archive/resize
+### domain/register
 
-Url: `https://api.glesys.com/archive/resize`
-
-Method: Only Https **POST**
-
-Required arguments: ***username*** , ***size***
-
-Optional arguments: None
-
-Description: Resize an archive volume. It is only
-        possible to upgrade the size of the disk. Downgrading is currently
-        not supported. If you need to downgrade, please create a new volume
-        and transfer all data to the new volume. Then delete the old volume.
-
-### archive/changedescription
-
-Url: `https://api.glesys.com/archive/changedescription`
+Url: `https://api.glesys.com/domain/register`
 
 Method: Only Https **POST**
 
-Required arguments: ***username*** , ***description***
+Required arguments: ***domainname*** , ***email*** , ***firstname*** , ***lastname*** , ***organization*** , ***nationalid*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+
+Optional arguments: ***fax*** , ***numyears***
+
+Description: Register a domain. The domain has to be added to the account first by calling domain/add.
+    Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides
+    how many years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+    The nationalid-field replaces the previous organizationnumber-field, which is deprecated.
+
+### domain/transfer
+
+Url: `https://api.glesys.com/domain/transfer`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***authcode*** , ***email*** , ***firstname*** , ***lastname*** , ***nationalid*** , ***address*** , ***city*** , ***zipcode*** , ***country*** , ***phonenumber***
+
+Optional arguments: ***organization*** , ***fax*** , ***numyears***
+
+Description: Transfer a domain to glesys. The domain has to be added to the account first by calling domain/add.
+    Always send puny-coded domains to the api if you have international characters in it. The optional argument numyears decides how many
+    years the domain in registered for. It defaults to the lowest number of years allowed for the tld.
+    The nationalid-field replaces the previous organizationnumber-field, which is deprecated.
+
+### domain/renew
+
+Url: `https://api.glesys.com/domain/renew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***numyears***
 
 Optional arguments: None
 
-Description: Change the description of an archive.
+Description: Renew a domain. The domain has to be added to the account first by calling domain/add.
 
-### archive/allowedarguments
+### domain/setautorenew
 
-Url: `https://api.glesys.com/archive/allowedarguments`
+Url: `https://api.glesys.com/domain/setautorenew`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***autorenew***
+
+Optional arguments: None
+
+Description: Activate/deactivate autorenewal for a domain.
+
+### domain/details
+
+Url: `https://api.glesys.com/domain/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Gets detailed information about this domain. This is basically the information available in the domains SOA-record.
+
+### domain/export
+
+Url: `https://api.glesys.com/domain/export`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Fetch the zone file for a domain.
+
+### domain/available
+
+Url: `https://api.glesys.com/domain/available`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***search***
+
+Optional arguments: None
+
+Description: Checks if the domain is available for registration.
+        You can either set search to the domain you are interested in or leave out the tld and search for all tlds that we offer for registration.
+        Example: example.com or example.
+
+### domain/pricelist
+
+Url: `https://api.glesys.com/domain/pricelist`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List all prices for all operations (registrations, transfers etc) for all TLDs supported by GleSYS.
+
+### domain/edit
+
+Url: `https://api.glesys.com/domain/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum***
+
+Description: Edit soa for a domain in our dns-system
+
+### domain/delete
+
+Url: `https://api.glesys.com/domain/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: ***forcedeleteemail***
+
+Description: Deletes a domain from the dns system. By default, you will get an error message if
+        you try to delete a domain with active email accounts or active email aliases. To override this,
+        and force the removal of all the emailaccounts on the domain, set the forcedeleteemail parameter to true.
+
+### domain/updaterecord
+
+Url: `https://api.glesys.com/domain/updaterecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***recordid***
+
+Optional arguments: ***ttl*** , ***host*** , ***type*** , ***data***
+
+Description: Update a records dns information
+
+### domain/listrecords
+
+Url: `https://api.glesys.com/domain/listrecords`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: List records for a given domain. This information includes the recordid.
+
+### domain/addrecord
+
+Url: `https://api.glesys.com/domain/addrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
+
+Optional arguments: ***ttl***
+
+Description: Adds a dns record to a domain
+
+### domain/deleterecord
+
+Url: `https://api.glesys.com/domain/deleterecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***recordid***
+
+Optional arguments: None
+
+Description: Removes a dns record from a domain. Get the recordid from domain/listrecords
+
+### domain/allowedarguments
+
+Url: `https://api.glesys.com/domain/allowedarguments`
 
 Method: Both Https **POST** and **GET**
 
@@ -698,7 +807,39 @@ Required arguments: None
 Optional arguments: None
 
 Description: Lists the allowed arguments for some
-        of the functions in this module such as archivesize.
+        of the functions in this module such as register. Some tlds require that the registering part has connections to the country.
+
+### domain/changenameservers
+
+Url: `https://api.glesys.com/domain/changenameservers`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***ns1*** , ***ns2***
+
+Optional arguments: ***ns3*** , ***ns4***
+
+Description: Change nameservers for a domain. Check the registrarinfo field in domain/details to know if this can be done for a domain. Glue records currently only supported at .nu and .se.
+
+### domain/generateauthcode
+
+Url: `https://api.glesys.com/domain/generateauthcode`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Generate auth-code for a domain.
+
+## Archive module
+
+__
+
+*Authentication:*
+
+Not required. 
 
 ## Email module
 
