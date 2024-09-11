@@ -2380,9 +2380,9 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid*** , ***name*** , ***sizeingib***
 
-Optional arguments: None
+Optional arguments: ***type***
 
-Description: Create a new disk for a server.
+Description: Create a new disk for a server. Allowed disk types are gold and silver.
 
 ### serverdisk/reconfigure
 
