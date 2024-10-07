@@ -1741,7 +1741,7 @@ Required arguments: ***method*** , ***secret*** , ***verification***
 
 Optional arguments: None
 
-Description: Enable twofactor authentication for the currently logged in user.
+Description: Set advanced Two-factor authentication method for the currently logged in user. By default the login procedure uses email based two-factor authentiication, it is possible to use a yubikey or TOTP as an advanced security measure beyond that.
 
 ### user/disabletwofactor
 
@@ -1753,7 +1753,7 @@ Required arguments: ***password*** , ***otp***
 
 Optional arguments: None
 
-Description: Disable twofactor authentication for the currently logged in user.
+Description: Revert to use email based two-factor authentication for the currently logged in user.
 
 ### user/changepassword
 
