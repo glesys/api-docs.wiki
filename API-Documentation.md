@@ -160,9 +160,8 @@ Description: Create a new virtual server.
         To enable backup for KVM supply a schedule. Supported frequencies are 'daily' and 'weekly'.
         Example: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
         Supports passing of a cloud config template written in the mustache templating language via the 'cloudconfig' argument. The 'cloudconfigparams' and 'users' will be
-        available when rendering the template. To try out rendering you template, the server/previewcloudconfig endpoint can be used. Cloud config is only supported on the
-        KVM platform.
-        The `users` argument is required when `platform` is set to `KVM` and no custom cloud config is passed. For VMware the `users` argument is required for cloud config based templates.
+        available when rendering the template. To try out rendering you template, the server/previewcloudconfig endpoint can be used.
+        The `users` argument is required unless a custom cloud config is passed.
         For any user supplied in the `users` argument a password and/or a public SSH key is required.
         Example: `{ "users": [{ "username": "cloud", "password": "correct-horse-battery-staple", "sshkeys": ["ssh-rsa AAAAB3Nz..."] }] }`
         
