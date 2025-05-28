@@ -5,8 +5,9 @@
 * 400 - Bad request (invalid input)
 * 401 - Unauthorized (login required, account locked, permission error)
 * 403 - Forbidden ( server locked and other reasons )
-* 419 - This function can only be executed with an CL-account
 * 405 - Not Allowed (managed server)
+* 419 - This function can only be executed with an CL-account
+* 422 - Unprocessable Content (backend validation)
 * 500 - Internal Server Error
 
 ## 6XX - server
