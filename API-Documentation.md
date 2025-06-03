@@ -578,6 +578,116 @@ Optional arguments: None
 
 Description: Estimate IP address costs for a project.
 
+## Database module
+
+_Manage your databases._
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### database/create
+
+Url: `https://api.glesys.com/database/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***plankey*** , ***engine*** , ***engineversion*** , ***datacenterkey*** , ***name***
+
+Optional arguments: None
+
+Description: Create a new database instance.
+
+### database/delete
+
+Url: `https://api.glesys.com/database/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Delete a database instance.
+
+### database/updateallowlist
+
+Url: `https://api.glesys.com/database/updateallowlist`
+
+Method: Only Https **POST**
+
+Required arguments: ***id*** , ***allowlist***
+
+Optional arguments: None
+
+Description: Update the allow list for a database instance.
+        Accepts an element in the `allowlist` array to be either a single IP address or a CIDR range.
+
+### database/list
+
+Url: `https://api.glesys.com/database/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of databases for a project.
+
+### database/details
+
+Url: `https://api.glesys.com/database/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Get details for a database instance.
+
+### database/connectiondetails
+
+Url: `https://api.glesys.com/database/connectiondetails`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***id***
+
+Optional arguments: None
+
+Description: Get the connection string for a database instance.
+
+### database/listplans
+
+Url: `https://api.glesys.com/database/listplans`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of available databases plans.
+
+### database/estimatedcost
+
+Url: `https://api.glesys.com/database/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***databaseid*** , ***plankey***
+
+Description: Estimate cost for a database instance, new or existing.
+
 ## Domain module
 
 _Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
