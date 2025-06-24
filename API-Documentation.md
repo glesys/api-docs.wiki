@@ -942,9 +942,21 @@ Optional arguments: None
 
 Description: Generate auth-code for a domain.
 
-### domain/enablednssec
+### domain/preparefordnssec
 
-Url: `https://api.glesys.com/domain/enablednssec`
+Url: `https://api.glesys.com/domain/preparefordnssec`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Feature under development. Must be enabled per organisation. Enables dnssec on the domain and generates cryptokeys.
+
+### domain/convertlegacydomain
+
+Url: `https://api.glesys.com/domain/convertlegacydomain`
 
 Method: Only Https **POST**
 
