@@ -2027,7 +2027,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Deprecated. Please use https://status.glesys.com/api/v2/summary.json instead.
+Description: Deprecated. Please use https://www.glesys-status.com/api/v1/status instead.
 
 ### api/listfunctions
 
