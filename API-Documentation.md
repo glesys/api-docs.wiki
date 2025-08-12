@@ -599,7 +599,7 @@ Method: Only Https **POST**
 
 Required arguments: ***plankey*** , ***engine*** , ***engineversion*** , ***datacenterkey*** , ***name***
 
-Optional arguments: None
+Optional arguments: ***allowlist***
 
 Description: Create a new database instance.
 
