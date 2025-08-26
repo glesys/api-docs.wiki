@@ -1922,7 +1922,7 @@ Required arguments: ***currentpassword*** , ***newpassword***
 
 Optional arguments: ***otp***
 
-Description: Change password for the currently logged in user. This require otp-authentication if it is enabled for the user.
+Description: Change password for the currently logged in user. This require otp-authentication if it is enabled for the user. All active sessions will be terminated.
 
 ### user/listorganizations
 
