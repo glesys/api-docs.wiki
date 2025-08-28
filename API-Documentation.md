@@ -873,7 +873,7 @@ Description: Update a records dns information
 
 Url: `https://api.glesys.com/domain/listrecords`
 
-Method: Only Https **POST**
+Method: Both Https **POST** and **GET**
 
 Required arguments: ***domainname***
 
