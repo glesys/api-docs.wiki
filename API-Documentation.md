@@ -2,7 +2,7 @@
 
 ## Server module
 
-_Manage servers in the GleSYS server platforms._
+_Manage servers in the Glesys server platforms._
 
 *Authentication:*
 
@@ -537,7 +537,7 @@ Required arguments: ***ipaddress***
 Optional arguments: ***release***
 
 Description: Remove an ip from a server. This does not
-        release it back to GleSYS pool of free ips. It just removes it from
+        release it back to Glesys pool of free ips. It just removes it from
         the server and keeps it on the project so that you can use it for
         other servers or the same server at a later time. If you want to
         remove the ip from this project entirely, use the function ip/release.
@@ -829,7 +829,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: List all prices for all operations (registrations, transfers etc) for all TLDs supported by GleSYS.
+Description: List all prices for all operations (registrations, transfers etc) for all TLDs supported by Glesys.
 
 ### domain/edit
 
@@ -1824,7 +1824,7 @@ Description: This function is used to login with an username and password.
     If twofactor authentication is enabled, an authentication token is required.
 You will be provided with an temporary API key that can be used together with any of the organizations or projects that the user has access to.
 One of these project keys or organization numbers and the API key can be used as authentication for subsequent API requests.
-Script that needs to use the API should generally not use this. Using non-temporary API keys created through GleSYS Cloud
+Script that needs to use the API should generally not use this. Using non-temporary API keys created through Glesys Cloud
 is far better for that use case as they don't require you to share your password and OTP-devices and can be limited to accept
 connections from just a few ip adresses and can limit which functions they can be used with.
 
@@ -1951,7 +1951,7 @@ Description: Confirm signup.
 
 ## Api module
 
-_Information about the GleSYS API, such as service information._
+_Information about the Glesys API, such as service information._
 
 *Authentication:*
 
@@ -1967,7 +1967,7 @@ Required arguments: None
 
 Optional arguments: None
 
-Description: Get a list of GleSYS services that are in maintenance mode.
+Description: Get a list of Glesys services that are in maintenance mode.
 
 ### api/serviceinfo
 
@@ -1995,7 +1995,7 @@ Description: List all functions in the api
 
 ## Sshkey module
 
-_Module for managing SSH keys that can be used for GleSYS servers._
+_Module for managing SSH keys that can be used for Glesys servers._
 
 *Authentication:*
 
