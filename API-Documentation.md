@@ -434,6 +434,18 @@ Optional arguments: None
 
 Description: TODO
 
+### server/listplans
+
+Url: `https://api.glesys.com/server/listplans`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List available server plans with sizes and templates.
+
 ## Ip module
 
 _Functions for managing IP adresses, and their PTR records._
