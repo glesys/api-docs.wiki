@@ -966,6 +966,30 @@ Optional arguments: None
 
 Description: Generate auth-code for a domain.
 
+### domain/adddnssecrecord
+
+Url: `https://api.glesys.com/domain/adddnssecrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***dnskey*** , ***flags*** , ***algorithm***
+
+Optional arguments: None
+
+Description: Add a custom DNSSEC record to a domain. The domain must have an active registration through Glesys. The DNSKEY must be valid base64-encoded data. Flags must be 256 (ZSK) or 257 (KSK). Maximum 10 custom records per domain.
+
+### domain/deletednssecrecord
+
+Url: `https://api.glesys.com/domain/deletednssecrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***recordid***
+
+Optional arguments: None
+
+Description: Delete a custom DNSSEC record from a domain. Only user-added records can be deleted. System-managed records must be removed by disabling DNSSEC. Get the recordid from domain/details.
+
 ## Archive module
 
 _Manage archive volumes. Get information about archive volumes and create or edit volumes._
