@@ -149,7 +149,7 @@ Method: Only Https **POST**
 
 Required arguments: ***datacenter*** , ***platform*** , ***hostname*** , ***templatename***
 
-Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***plansize*** , ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword*** , ***users*** , ***backupschedules*** , ***cloudconfig*** , ***cloudconfigparams***
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***plansizekey*** , ***description*** , ***ip*** , ***ipv6*** , ***transfer*** , ***bandwidth*** , ***campaigncode*** , ***sshkeyids*** , ***sshkey*** , ***rootpassword*** , ***users*** , ***backupschedules*** , ***cloudconfig*** , ***cloudconfigparams***
 
 Description: Create a new virtual server.
         While both id, tag or name for templates can be used as the `templatename` argument, it is recommended that you use id.
