@@ -422,18 +422,6 @@ Optional arguments: ***cloudconfigparams*** , ***users***
 
 Description: Preview a cloud config mustache template. A list of parameters to be used when rendering the template can be provided, along with a list of users in the same format as the server/create endpoint.
 
-### server/listgputypes
-
-Url: `https://api.glesys.com/server/listgputypes`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: TODO
-
 ### server/listplans
 
 Url: `https://api.glesys.com/server/listplans`
