@@ -1900,6 +1900,18 @@ Optional arguments: None
 
 Description: Lists information about the organizations your user belongs to.
 
+### user/listinvites
+
+Url: `https://api.glesys.com/user/listinvites`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Lists pending invitations where the invite's recipient email exactly matches the authenticated user's username.
+
 ### user/searchdata
 
 Url: `https://api.glesys.com/user/searchdata`
