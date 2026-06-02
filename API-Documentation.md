@@ -760,6 +760,18 @@ Optional arguments: None
 
 Description: Reset the password for a user on a database instance.
 
+### database/setuserpermissions
+
+Url: `https://api.glesys.com/database/setuserpermissions`
+
+Method: Only Https **POST**
+
+Required arguments: ***userid*** , ***permissions***
+
+Optional arguments: None
+
+Description: Set the full permission set for a user on a database instance. The passed permissions replace the existing set; anything not listed is revoked.
+
 ## Domain module
 
 _Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
