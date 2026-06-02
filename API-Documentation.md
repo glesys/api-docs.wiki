@@ -700,6 +700,66 @@ Optional arguments: ***databaseid*** , ***plankey***
 
 Description: Estimate cost for a database instance, new or existing.
 
+### database/createdatabase
+
+Url: `https://api.glesys.com/database/createdatabase`
+
+Method: Only Https **POST**
+
+Required arguments: ***instanceid*** , ***name***
+
+Optional arguments: None
+
+Description: Create a new logical database on a database instance.
+
+### database/deletedatabase
+
+Url: `https://api.glesys.com/database/deletedatabase`
+
+Method: Only Https **POST**
+
+Required arguments: ***databaseid***
+
+Optional arguments: None
+
+Description: Delete a logical database from a database instance.
+
+### database/createuser
+
+Url: `https://api.glesys.com/database/createuser`
+
+Method: Only Https **POST**
+
+Required arguments: ***instanceid*** , ***username***
+
+Optional arguments: None
+
+Description: Create a new user on a database instance.
+
+### database/deleteuser
+
+Url: `https://api.glesys.com/database/deleteuser`
+
+Method: Only Https **POST**
+
+Required arguments: ***userid***
+
+Optional arguments: None
+
+Description: Delete a user from a database instance.
+
+### database/resetuserpassword
+
+Url: `https://api.glesys.com/database/resetuserpassword`
+
+Method: Only Https **POST**
+
+Required arguments: ***userid***
+
+Optional arguments: None
+
+Description: Reset the password for a user on a database instance.
+
 ## Domain module
 
 _Functions to manage domains and records, such as registrations, renewals or changes to the DNS zone._
