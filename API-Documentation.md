@@ -672,9 +672,11 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: ***id***
 
-Optional arguments: None
+Optional arguments: ***databasename*** , ***username***
 
 Description: Get the connection string for a database instance.
+        Pass both `username` and `databasename` together to get the connection string for a specific user and logical database,
+        omit both for the default dbadmin user and defaultdb database.
 
 ### database/listplans
 
