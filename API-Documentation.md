@@ -331,7 +331,7 @@ Method: Both Https **POST** and **GET**
 
 Required arguments: None
 
-Optional arguments: None
+Optional arguments: ***projectkey***
 
 Description: Get a list of all operating system
         templates that are available when creating a server using the
