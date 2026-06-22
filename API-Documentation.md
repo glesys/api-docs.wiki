@@ -2789,7 +2789,11 @@ Method: Only Https **POST**
 
 Required arguments: None
 
-Optional arguments: ***privatenetworkid***
+Optional arguments: ***privatenetworkid*** , ***routablesegments***
 
-Description: Get cost for new or existing private network.
+Description: Estimate cost for a new or existing private network. The `current` object in the response contains the current
+cost. The `estimated` object contains the estimated cost when overrides are applied. The `diff` object contains
+the difference between `estimated` and `current`. The top-level `price`, `discount`, and `total` fields are
+deprecated; for existing private networks they mirror `current`, for new private networks they mirror
+`estimated`.
 
