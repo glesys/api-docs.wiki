@@ -2797,3 +2797,52 @@ the difference between `estimated` and `current`. The top-level `price`, `discou
 deprecated; for existing private networks they mirror `current`, for new private networks they mirror
 `estimated`.
 
+## Blockstorage module
+
+_Manage your Block Storage volumes._
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### blockstorage/list
+
+Url: `https://api.glesys.com/blockstorage/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***projectkey***
+
+Optional arguments: None
+
+Description: Get a list of Block Storage volumes for a project.
+
+### blockstorage/details
+
+Url: `https://api.glesys.com/blockstorage/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Get details for a Block Storage volume.
+
+### blockstorage/listtiers
+
+Url: `https://api.glesys.com/blockstorage/listtiers`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of available Block Storage tiers.
+
