@@ -2566,6 +2566,18 @@ Optional arguments: ***instanceid*** , ***averageUsageInGib***
 
 Description: Get cost for new or existing Object Storage Instance.
 
+### objectstorage/costs
+
+Url: `https://api.glesys.com/objectstorage/costs`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***projectkey***
+
+Optional arguments: ***instanceid*** , ***includelines***
+
+Description: Get the current monthly cost per Object Storage Instance for a project. Pass includelines=yes for the per-line breakdown.
+
 ## Serverdisk module
 
 _Manage additional disks for your servers. Currently only supported for the VMware platform._
