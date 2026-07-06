@@ -2846,3 +2846,75 @@ Optional arguments: None
 
 Description: Get a list of available Block Storage tiers.
 
+### blockstorage/create
+
+Url: `https://api.glesys.com/blockstorage/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***projectkey*** , ***datacenter*** , ***tier*** , ***name*** , ***size***
+
+Optional arguments: None
+
+Description: Create a new Block Storage volume in a project.
+
+### blockstorage/edit
+
+Url: `https://api.glesys.com/blockstorage/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid*** , ***name***
+
+Optional arguments: None
+
+Description: Rename a Block Storage volume.
+
+### blockstorage/resize
+
+Url: `https://api.glesys.com/blockstorage/resize`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid*** , ***size***
+
+Optional arguments: None
+
+Description: Grow a Block Storage volume. The volume must be attached to a server.
+
+### blockstorage/attach
+
+Url: `https://api.glesys.com/blockstorage/attach`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid*** , ***serverid***
+
+Optional arguments: None
+
+Description: Attach a Block Storage volume to a server.
+
+### blockstorage/detach
+
+Url: `https://api.glesys.com/blockstorage/detach`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Detach a Block Storage volume from its server.
+
+### blockstorage/delete
+
+Url: `https://api.glesys.com/blockstorage/delete`
+
+Method: Only Https **POST**
+
+Required arguments: ***volumeid***
+
+Optional arguments: None
+
+Description: Delete a Block Storage volume. The volume must be detached first.
+
