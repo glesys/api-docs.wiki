@@ -614,6 +614,7 @@ Required arguments: ***plankey*** , ***engine*** , ***engineversion*** , ***data
 Optional arguments: ***allowlist***
 
 Description: Create a new database instance.
+        Valid values for `engine` and `engineversion` are mysql (8.4) and postgresql (18).
 
 ### database/delete
 
