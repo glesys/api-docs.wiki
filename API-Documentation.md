@@ -2930,3 +2930,101 @@ Optional arguments: None
 
 Description: Delete a Block Storage volume. The volume must be detached first.
 
+## Shipment module
+
+_missing_
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### shipment/list
+
+Url: `https://api.glesys.com/shipment/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+### shipment/create
+
+Url: `https://api.glesys.com/shipment/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***trackingid*** , ***datacenter***
+
+Optional arguments: None
+
+Description: TODO
+
+### shipment/cancel
+
+Url: `https://api.glesys.com/shipment/cancel`
+
+Method: Only Https **POST**
+
+Required arguments: ***key***
+
+Optional arguments: None
+
+Description: TODO
+
+## Remotehands module
+
+_missing_
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### remotehands/list
+
+Url: `https://api.glesys.com/remotehands/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: TODO
+
+### remotehands/create
+
+Url: `https://api.glesys.com/remotehands/create`
+
+Method: Only Https **POST**
+
+Required arguments: ***servicekeys*** , ***instructions*** , ***executionoption***
+
+Optional arguments: ***trackingids***
+
+Description: TODO
+
+### remotehands/cancel
+
+Url: `https://api.glesys.com/remotehands/cancel`
+
+Method: Only Https **POST**
+
+Required arguments: ***key***
+
+Optional arguments: None
+
+Description: TODO
+
