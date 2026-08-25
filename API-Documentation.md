@@ -1361,6 +1361,31 @@ Optional arguments: None
 
 Description: Fetch a list of all known countries and territories.
 
+## Colocationrack module
+
+_Colocation rack overview._
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### colocationrack/list
+
+Url: `https://api.glesys.com/colocationrack/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List the colocation racks tied to the project.
+
 ## Customer module
 
 _Manage the current customer._
