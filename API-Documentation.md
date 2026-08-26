@@ -2987,7 +2987,19 @@ Url: `https://api.glesys.com/shipment/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***trackingid*** , ***datacenter***
+Required arguments: ***datacenter***
+
+Optional arguments: ***trackingid***
+
+Description: TODO
+
+### shipment/edit
+
+Url: `https://api.glesys.com/shipment/edit`
+
+Method: Only Https **POST**
+
+Required arguments: ***key*** , ***trackingid***
 
 Optional arguments: None
 
@@ -3038,7 +3050,7 @@ Method: Only Https **POST**
 
 Required arguments: ***servicekeys*** , ***instructions*** , ***executionoption***
 
-Optional arguments: ***trackingids***
+Optional arguments: ***trackingids*** , ***shipmentkeys***
 
 Description: TODO
 
