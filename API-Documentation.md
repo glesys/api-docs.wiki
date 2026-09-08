@@ -289,11 +289,11 @@ Url: `https://api.glesys.com/server/listbackups`
 
 Method: Both Https **POST** and **GET**
 
-Required arguments: ***serverid***
+Required arguments: None
 
-Optional arguments: None
+Optional arguments: ***serverid*** , ***projectkey***
 
-Description: List available backups for a server.
+Description: List available backups. Supply 'serverid' to list the backups for a single server, or 'projectkey' to list every backup in a project, including backups belonging to deleted servers. At least one of 'serverid' or 'projectkey' is required.
 
 ### server/console
 
