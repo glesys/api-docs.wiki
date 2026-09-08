@@ -2884,13 +2884,25 @@ Optional arguments: None
 
 Description: Get a list of available Block Storage tiers.
 
+### blockstorage/estimatedcost
+
+Url: `https://api.glesys.com/blockstorage/estimatedcost`
+
+Method: Only Https **POST**
+
+Required arguments: None
+
+Optional arguments: ***volumeid*** , ***projectkey*** , ***tier*** , ***sizeingib***
+
+Description: Estimate cost for a Block Storage volume, new or existing.
+
 ### blockstorage/create
 
 Url: `https://api.glesys.com/blockstorage/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***projectkey*** , ***datacenter*** , ***tier*** , ***name*** , ***size***
+Required arguments: ***projectkey*** , ***datacenter*** , ***tier*** , ***name*** , ***sizeingib***
 
 Optional arguments: None
 
@@ -2914,7 +2926,7 @@ Url: `https://api.glesys.com/blockstorage/resize`
 
 Method: Only Https **POST**
 
-Required arguments: ***volumeid*** , ***size***
+Required arguments: ***volumeid*** , ***sizeingib***
 
 Optional arguments: None
 
