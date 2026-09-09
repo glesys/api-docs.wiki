@@ -2801,11 +2801,11 @@ Url: `https://api.glesys.com/privatenetwork/editsegment`
 
 Method: Only Https **POST**
 
-Required arguments: ***id*** , ***name***
+Required arguments: ***id***
 
-Optional arguments: None
+Optional arguments: ***name*** , ***routable***
 
-Description: Update the name of a network segment.
+Description: Update the name or routing state of a private network segment.
 
 ### privatenetwork/deletesegment
 
