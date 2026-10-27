@@ -1529,64 +1529,11 @@ Description: Get an url that needs to be visited to add a new payment card for a
 
 ## Vpn module
 
-_Set up and handle VPN-accounts._
+__
 
 *Authentication:*
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-### vpn/listusers
-
-Url: `https://api.glesys.com/vpn/listusers`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List all vpn-users on this account
-
-### vpn/createuser
-
-Url: `https://api.glesys.com/vpn/createuser`
-
-Method: Only Https **POST**
-
-Required arguments: ***username*** , ***password***
-
-Optional arguments: None
-
-Description: Create a new vpn-user. Usernames has to be prefixed with your accountname, ex: clxxxxx_vpnuser.
-
-### vpn/deleteuser
-
-Url: `https://api.glesys.com/vpn/deleteuser`
-
-Method: Only Https **POST**
-
-Required arguments: ***username***
-
-Optional arguments: None
-
-Description: Delete a vpn-user from this account.
-
-### vpn/edituser
-
-Url: `https://api.glesys.com/vpn/edituser`
-
-Method: Only Https **POST**
-
-Required arguments: ***username***
-
-Optional arguments: ***password*** , ***enabled***
-
-Description: Enable/disable and change password for an vpn-user.
+Not required. 
 
 ## Loadbalancer module
 
@@ -2075,47 +2022,11 @@ Description: Confirm signup.
 
 ## Api module
 
-_Information about the Glesys API, such as service information._
+__
 
 *Authentication:*
 
 Not required. 
-
-### api/maintenance
-
-Url: `https://api.glesys.com/api/maintenance`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Get a list of Glesys services that are in maintenance mode.
-
-### api/serviceinfo
-
-Url: `https://api.glesys.com/api/serviceinfo`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Deprecated. Please use https://www.glesys-status.com/api/v1/status instead.
-
-### api/listfunctions
-
-Url: `https://api.glesys.com/api/listfunctions`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: List all functions in the api
 
 ## Sshkey module
 
@@ -2229,40 +2140,11 @@ Description: Delete a network adapter.
 
 ## Networkcircuit module
 
-_View information about your network circuits._
+__
 
 *Authentication:*
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-### networkcircuit/details
-
-Url: `https://api.glesys.com/networkcircuit/details`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***networkcircuitid***
-
-Optional arguments: None
-
-Description: Show information of a specific network circuit, including a verbose view of the billing.
-
-### networkcircuit/list
-
-Url: `https://api.glesys.com/networkcircuit/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Get a list of all network circuits in this project.
+Not required. 
 
 ## Network module
 
@@ -2436,52 +2318,11 @@ Description: List all available plans.
 
 ## Project module
 
-_Manage your projects._
+__
 
 *Authentication:*
 
-* apikey: no
-* user login
-    * username: yes
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-### project/edit
-
-Url: `https://api.glesys.com/project/edit`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***name*** , ***color***
-
-Description: Edit a project.
-
-### project/rename
-
-Url: `https://api.glesys.com/project/rename`
-
-Method: Only Https **POST**
-
-Required arguments: ***name***
-
-Optional arguments: None
-
-Description: Rename a project.
-
-### project/delete
-
-Url: `https://api.glesys.com/project/delete`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Request to delete a project.
+Not required. 
 
 ## Objectstorage module
 
@@ -2837,136 +2678,11 @@ deprecated; for existing private networks they mirror `current`, for new private
 
 ## Blockstorage module
 
-_Manage your Block Storage volumes._
+__
 
 *Authentication:*
 
-* apikey: yes
-* user login
-    * username: no
-    * cloudaccount: yes
-    * customernumber: no
-* anonymous: no
-
-### blockstorage/list
-
-Url: `https://api.glesys.com/blockstorage/list`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***projectkey***
-
-Optional arguments: None
-
-Description: Get a list of Block Storage volumes for a project.
-
-### blockstorage/details
-
-Url: `https://api.glesys.com/blockstorage/details`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: ***volumeid***
-
-Optional arguments: None
-
-Description: Get details for a Block Storage volume.
-
-### blockstorage/listtiers
-
-Url: `https://api.glesys.com/blockstorage/listtiers`
-
-Method: Both Https **POST** and **GET**
-
-Required arguments: None
-
-Optional arguments: None
-
-Description: Get a list of available Block Storage tiers.
-
-### blockstorage/estimatedcost
-
-Url: `https://api.glesys.com/blockstorage/estimatedcost`
-
-Method: Only Https **POST**
-
-Required arguments: None
-
-Optional arguments: ***volumeid*** , ***projectkey*** , ***tier*** , ***sizeingib***
-
-Description: Estimate cost for a Block Storage volume, new or existing.
-
-### blockstorage/create
-
-Url: `https://api.glesys.com/blockstorage/create`
-
-Method: Only Https **POST**
-
-Required arguments: ***projectkey*** , ***datacenter*** , ***tier*** , ***name*** , ***sizeingib***
-
-Optional arguments: None
-
-Description: Create a new Block Storage volume in a project.
-
-### blockstorage/edit
-
-Url: `https://api.glesys.com/blockstorage/edit`
-
-Method: Only Https **POST**
-
-Required arguments: ***volumeid*** , ***name***
-
-Optional arguments: None
-
-Description: Rename a Block Storage volume.
-
-### blockstorage/resize
-
-Url: `https://api.glesys.com/blockstorage/resize`
-
-Method: Only Https **POST**
-
-Required arguments: ***volumeid*** , ***sizeingib***
-
-Optional arguments: None
-
-Description: Grow a Block Storage volume. The volume must be attached to a server.
-
-### blockstorage/attach
-
-Url: `https://api.glesys.com/blockstorage/attach`
-
-Method: Only Https **POST**
-
-Required arguments: ***volumeid*** , ***serverid***
-
-Optional arguments: None
-
-Description: Attach a Block Storage volume to a server.
-
-### blockstorage/detach
-
-Url: `https://api.glesys.com/blockstorage/detach`
-
-Method: Only Https **POST**
-
-Required arguments: ***volumeid***
-
-Optional arguments: None
-
-Description: Detach a Block Storage volume from its server.
-
-### blockstorage/delete
-
-Url: `https://api.glesys.com/blockstorage/delete`
-
-Method: Only Https **POST**
-
-Required arguments: ***volumeid***
-
-Optional arguments: None
-
-Description: Delete a Block Storage volume. The volume must be detached first.
+Not required. 
 
 ## Shipment module
 
