@@ -3054,6 +3054,18 @@ Optional arguments: None
 
 Description: TODO
 
+### remotehands/details
+
+Url: `https://api.glesys.com/remotehands/details`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***key***
+
+Optional arguments: None
+
+Description: TODO
+
 ### remotehands/create
 
 Url: `https://api.glesys.com/remotehands/create`
