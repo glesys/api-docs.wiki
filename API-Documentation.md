@@ -628,6 +628,20 @@ Optional arguments: None
 
 Description: Delete a database instance.
 
+### database/restore
+
+Url: `https://api.glesys.com/database/restore`
+
+Method: Only Https **POST**
+
+Required arguments: ***sourceid*** , ***name***
+
+Optional arguments: ***targettime*** , ***plankey*** , ***datacenterkey***
+
+Description: Restore a database instance to a point in time.
+        Creates a new database instance from the backups of the source instance.
+        Omit `targettime` to restore to the latest possible time.
+
 ### database/updateallowlist
 
 Url: `https://api.glesys.com/database/updateallowlist`
