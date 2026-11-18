@@ -1043,6 +1043,54 @@ Optional arguments: None
 
 Description: Generate auth-code for a domain.
 
+### domain/enablednssec
+
+Url: `https://api.glesys.com/domain/enablednssec`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Enable DNSSEC on a domain. Signing keys are generated and the DNSSEC records of the domain are returned. If the domain is registered through Glesys the keys are published to the registry automatically. Otherwise, publish the returned records at your registrar.
+
+### domain/disablednssec
+
+Url: `https://api.glesys.com/domain/disablednssec`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname***
+
+Optional arguments: None
+
+Description: Disable DNSSEC on a domain. If the domain is registered through Glesys, the keys are removed from the registry automatically. Otherwise, remove the records at your registrar.
+
+### domain/adddnssecrecord
+
+Url: `https://api.glesys.com/domain/adddnssecrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***domainname*** , ***dnskey*** , ***flags*** , ***algorithm***
+
+Optional arguments: None
+
+Description: Add a custom DNSSEC record to a domain. The domain must have an active registration through Glesys. The DNSKEY must be valid base64-encoded data. Flags must be 256 (ZSK) or 257 (KSK). Maximum 10 custom records per domain.
+
+### domain/deletednssecrecord
+
+Url: `https://api.glesys.com/domain/deletednssecrecord`
+
+Method: Only Https **POST**
+
+Required arguments: ***recordid***
+
+Optional arguments: None
+
+Description: Delete a custom DNSSEC record from a domain. Only user-added records can be deleted. System-managed records must be removed by disabling DNSSEC. Get the recordid from domain/details.
+
 ## Archive module
 
 _Manage archive volumes. Get information about archive volumes and create or edit volumes._
