@@ -614,7 +614,7 @@ Required arguments: ***plankey*** , ***engine*** , ***engineversion*** , ***data
 Optional arguments: ***allowlist***
 
 Description: Create a new database instance.
-        Valid values for `engine` and `engineversion` are mysql (8.4) and postgresql (18).
+        Use /database/listengines to get the valid values for `engine` and `engineversion`.
 
 ### database/delete
 
@@ -704,6 +704,19 @@ Required arguments: None
 Optional arguments: None
 
 Description: Get a list of available databases plans.
+
+### database/listengines
+
+Url: `https://api.glesys.com/database/listengines`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: Get a list of database engines
+        and the versions that can be used to create a database.
 
 ### database/estimatedcost
 
