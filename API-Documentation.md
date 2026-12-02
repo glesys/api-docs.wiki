@@ -1005,7 +1005,7 @@ Required arguments: ***domainname*** , ***host*** , ***type*** , ***data***
 
 Optional arguments: ***ttl***
 
-Description: Adds a dns record to a domain
+Description: Adds a dns record to a domain. See https://docs.glesys.com/products/connectivity/domains-and-dns/how-tos/manage-dns-records for the data format of each record type.
 
 ### domain/deleterecord
 
