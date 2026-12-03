@@ -3141,6 +3141,18 @@ Optional arguments: None
 
 Description: TODO
 
+### remotehands/downloadattachment
+
+Url: `https://api.glesys.com/remotehands/downloadattachment`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: ***attachmentid***
+
+Optional arguments: None
+
+Description: Get a short-lived URL to download an attachment. Files still being scanned for malware, or that were blocked, can't be downloaded.
+
 ### remotehands/create
 
 Url: `https://api.glesys.com/remotehands/create`
@@ -3152,6 +3164,18 @@ Required arguments: ***servicekeys*** , ***instructions*** , ***executionoption*
 Optional arguments: ***trackingids*** , ***shipmentkeys*** , ***title***
 
 Description: TODO
+
+### remotehands/addattachment
+
+Url: `https://api.glesys.com/remotehands/addattachment`
+
+Method: Only Https **POST**
+
+Required arguments: ***key*** , ***filename*** , ***contenttype*** , ***sizeinbytes***
+
+Optional arguments: None
+
+Description: Add a file to a pending or in-progress remote hands request. The response contains an uploadurl to PUT the file to before uploadurlexpiresat, with contenttype as its Content-Type. PNG, JPEG, PDF and XLSX, up to 10 MiB each and 10 per request.
 
 ### remotehands/cancel
 
