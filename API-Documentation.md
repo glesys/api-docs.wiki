@@ -225,12 +225,11 @@ Method: Only Https **POST**
 
 Required arguments: ***serverid***
 
-Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***transfer*** , ***hostname*** , ***description*** , ***bandwidth*** , ***backupschedules***
+Optional arguments: ***disksize*** , ***memorysize*** , ***cpucores*** , ***hostname*** , ***description*** , ***backupschedules***
 
 Description: Edit the configuration of a server.
-        You can change such parameters as amount of cpu cores, memory, hdd and transfer.
+        You can change such parameters as amount of cpu cores, memory and hdd.
         Most arguments are optional so you can change all, none or just a few of the parameters at a time.
-        If transfer is supplied as an argument, it will automatically be converted to bandwidth to keep backwards compatibility.
         To edit backup for KVM supply a new or empty schedule. Supported frequencies are 'daily' and 'weekly'.
         Update: `{ "backupschedules": [{ "frequency": "daily", "numberofimagestokeep": 7 }] }`
         Delete: `{ "backupschedules": [] }`
