@@ -954,7 +954,7 @@ Required arguments: ***domainname***
 
 Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum***
 
-Description: Edit soa for a domain in our dns-system
+Description: Edit SOA for a domain in our DNS system. Omitted fields keep their current values.
 
 ### domain/delete
 
