@@ -835,10 +835,9 @@ Method: Only Https **POST**
 
 Required arguments: ***domainname***
 
-Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum*** , ***createrecords***
+Optional arguments: ***primarynameserver*** , ***responsibleperson*** , ***ttl*** , ***refresh*** , ***retry*** , ***expire*** , ***minimum*** , ***createrecords*** , ***stripwww***
 
-Description: Add a domain to our dns-system. Some default records will be created on the domain.
-        If the optional argument create_records is set to 0, only NS and SOA records will be created by default.
+Description: Add a domain to our DNS system. Some default records will be created on the domain. If the optional argument create_records is set to 0, only NS and SOA records will be created by default. A leading www. is removed from the domain name, so www.example.com adds example.com. Set the optional argument stripwww to no to add the name as sent, with www.example.com as its own zone.
 
 ### domain/register
 
