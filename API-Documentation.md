@@ -1459,6 +1459,31 @@ Optional arguments: None
 
 Description: List the colocation racks tied to the project.
 
+## Colocationsuite module
+
+_Colocation suite overview. A suite is a cage or room that one customer rents and fills with its own racks._
+
+*Authentication:*
+
+* apikey: yes
+* user login
+    * username: no
+    * cloudaccount: yes
+    * customernumber: no
+* anonymous: no
+
+### colocationsuite/list
+
+Url: `https://api.glesys.com/colocationsuite/list`
+
+Method: Both Https **POST** and **GET**
+
+Required arguments: None
+
+Optional arguments: None
+
+Description: List the active colocation suites of the project, with the space and site of each suite.
+
 ## Customer module
 
 _Manage the current customer._
@@ -3072,11 +3097,11 @@ Url: `https://api.glesys.com/shipment/create`
 
 Method: Only Https **POST**
 
-Required arguments: ***datacenter***
+Required arguments: None
 
-Optional arguments: ***trackingid***
+Optional arguments: ***site*** , ***datacenter*** , ***trackingid***
 
-Description: TODO
+Description: Register a shipment to a Glesys site. Exactly one of site and datacenter is required. We recommend site. Use FAL4.SE, STO1.SE or OUL16.FI as site, in upper or lower case. Datacenter accepts dc-fbg1 and dc-sto1.
 
 ### shipment/edit
 
